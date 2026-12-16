@@ -23404,7 +23404,7 @@ stat,bline,schar102,0,6,1,4,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 stat,bline,michc101,0,7,1,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,bline,tresm101,0,8,1,3,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
 stat,bline,grovo101,0,9,1,3,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0
-stat,bline,boror101,1,1,1,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+stat,bline,boror101,1,1,1,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 stat,bline,mayoe101,1,2,1,3,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,bline,cullr101,1,3,1,2,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0
 stat,bline,yorkr101,1,4,1,3,0,1,0,0,0,2,0,0,0,0,0,0,0,1,1,0
@@ -49833,8 +49833,8 @@ stat,pline,jonee102,1,3,3,0,3,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 stat,dline,caseg101,0,1,7,27,1,0,0,0,0,0
 stat,dline,myatg102,0,1,9,27,3,0,0,0,0,0
 stat,dline,vaugf102,0,1,4,27,1,1,0,0,0,0
-stat,dline,clifh101,0,1,5,27,1,0,1,1,0,0
-stat,dline,binkg101,0,1,3,27,11,1,0,1,0,0
+stat,dline,clifh101,0,1,5,27,1,1,1,1,0,0
+stat,dline,binkg101,0,1,3,27,11,0,0,1,0,0
 stat,dline,torrg101,0,1,6,27,1,4,0,0,0,0
 stat,dline,ferrr101,0,1,2,27,4,1,0,0,0,0
 stat,dline,zardj101,0,1,8,27,4,0,0,0,0,0
@@ -49854,7 +49854,7 @@ stat,dline,byrnm101,1,1,7,3,1,0,0,0,0,0
 stat,phline,byrnm101,8,1,1,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0
 stat,phline,schuj103,9,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 event,dpline,1,schul101,stepv101,mcqug101
-event,dpline,0,binkg101,clifh101
+event,dpline,0,clifh101,binkg101
 event,dpline,1,mcqug101,stepv101,mcqug101
 event,hrline,1,byrnm101,niggj101,8,0,1
 line,0,5,0,0,0,0,0,0,1,0

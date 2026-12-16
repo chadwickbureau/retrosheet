@@ -7649,7 +7649,7 @@ stat,dline,bonht101,0,1,1,18,0,1,0,0,0,0
 stat,dline,zubeb101,0,1,1,6,0,0,0,0,0,0
 stat,dline,finnl101,1,1,3,27,15,0,0,0,0,0
 stat,dline,metkg101,1,1,8,27,3,0,0,0,0,0
-stat,dline,fox-p102,1,1,9,27,1,1,0,0,0,0
+stat,dline,fox-p102,1,1,9,27,1,0,0,0,0,0
 stat,dline,johnb102,1,1,7,27,2,1,0,0,0,0
 stat,dline,taboj101,1,1,5,27,0,6,0,0,0,0
 stat,dline,buchj101,1,1,4,27,1,4,0,0,0,0
@@ -24500,7 +24500,7 @@ stat,bline,metrc101,1,3,1,4,1,2,0,0,0,0,0,0,0,0,0,1,0,0,1,0
 stat,bline,yorkr101,1,4,1,3,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
 stat,bline,higgm101,1,5,1,4,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,bline,cramd102,1,6,1,4,0,2,0,0,0,1,0,0,0,0,0,0,0,0,0,0
-stat,bline,rossd101,1,7,1,4,0,2,0,0,0,1,0,0,0,0,0,0,0,0,1,0
+stat,bline,rossd101,1,7,1,4,0,2,0,0,0,1,0,0,0,0,0,0,0,0,0,0
 stat,bline,swifb102,1,8,1,4,0,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0
 stat,bline,gorsj101,1,9,1,2,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0
 stat,bline,hostc101,1,9,2,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
@@ -38643,7 +38643,7 @@ stat,dline,etten101,1,1,3,27,9,1,1,1,0,0
 stat,dline,crosf103,1,1,6,27,5,3,0,0,0,0
 stat,dline,grimo101,1,1,5,27,1,3,0,1,0,0
 stat,dline,garbm101,1,1,2,27,3,2,0,0,0,0
-stat,dline,beveb101,1,1,1,26,0,0,0,0,0,0
+stat,dline,beveb101,1,1,1,26,0,1,0,0,0,0
 stat,dline,johnj103,1,1,1,1,0,0,0,0,0,0
 stat,phline,guerm102,7,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,phline,lefeb101,9,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -50247,8 +50247,8 @@ stat,dline,chrim102,1,1,5,27,1,2,2,0,0,0
 stat,dline,mancf101,1,1,2,27,4,0,0,0,0,0
 stat,dline,muncb101,1,1,1,27,0,1,0,0,0,0
 stat,phline,rossd101,9,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-event,dpline,0,orenj101,gorsj101
-event,dpline,0,gorsj101,richp101,higgm101,yorkr101,mayoe101,higgm101
+event,dpline,0,yorkr101,orenj101,gorsj101
+event,dpline,0,gorsj101,richp101,higgm101,mayoe101,higgm101
 line,0,0,0,0,0,0,0,1,0,0
 line,1,0,3,0,0,1,0,1,2
 stat,tline,0,9,7,2,0
@@ -53623,11 +53623,11 @@ stat,pline,carra101,0,2,6,0,8,3,2,0,0,2,2,0,0,0,0,0,0,0,0
 stat,pline,kramj101,1,1,27,0,35,8,2,0,0,2,2,1,0,1,0,0,0,0,0
 stat,dline,caseg101,0,1,7,24,3,1,0,0,0,0
 stat,dline,myatg102,0,1,4,24,1,3,0,1,0,0
-stat,dline,kuhej101,0,1,3,24,4,0,0,0,0,0
+stat,dline,kuhej101,0,1,3,24,4,0,0,1,0,0
 stat,dline,spens101,0,1,8,24,6,0,1,0,0,0
 stat,dline,torrg101,0,1,5,24,4,1,1,1,0,0
 stat,dline,ortir101,0,1,9,24,1,0,0,0,0,0
-stat,dline,ferrr101,0,1,2,24,4,2,0,1,0,0
+stat,dline,ferrr101,0,1,2,24,4,1,0,0,0,0
 stat,dline,sullj104,0,1,6,24,1,2,0,1,0,0
 stat,dline,haefm101,0,1,1,18,0,1,0,1,0,0
 stat,dline,carra101,0,1,1,6,0,0,0,0,0,0
@@ -53641,7 +53641,7 @@ stat,dline,mcqug101,1,1,3,27,15,0,0,0,0,0
 stat,dline,haywr102,1,1,2,27,1,1,0,0,0,0
 stat,dline,kramj101,1,1,1,27,1,2,0,0,0,0
 stat,phline,lefeb101,7,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
-event,dpline,0,haefm101,ferrr101,torrg101
+event,dpline,0,haefm101,torrg101,kuhej101
 event,dpline,0,sullj104,myatg102
 event,hpline,0,haefm101,chrim102
 event,sbline,1,laabc101,haefm101,ferrr101,5

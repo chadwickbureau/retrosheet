@@ -10979,14 +10979,14 @@ stat,dline,dantf101,0,1,2,27,4,1,0,0,0,0
 stat,dline,gregh102,0,1,1,23,0,2,0,0,0,0
 stat,dline,bukec101,0,1,1,1,0,0,0,0,0,0
 stat,dline,kingc101,0,1,1,3,0,0,0,0,0,0
-stat,dline,culld101,1,1,6,27,7,2,1,0,0,0
-stat,dline,holmt101,1,1,9,27,1,1,0,0,0,0
+stat,dline,culld101,1,1,6,27,6,2,1,0,0,0
+stat,dline,holmt101,1,1,9,27,1,0,0,0,0,0
 stat,dline,workc101,1,1,5,27,2,2,0,0,0,0
-stat,dline,medwj101,1,1,7,27,4,0,0,0,0,0
+stat,dline,medwj101,1,1,7,27,4,1,0,0,0,0
 stat,dline,gillc102,1,1,8,27,3,2,0,0,0,0
-stat,dline,mackj101,1,1,3,27,6,2,1,1,0,0
+stat,dline,mackj101,1,1,3,27,6,1,1,1,0,0
 stat,dline,masip101,1,1,2,27,3,1,0,0,0,0
-stat,dline,drewf101,1,1,4,24,0,1,1,0,0,0
+stat,dline,drewf101,1,1,4,24,1,1,1,0,0,0
 stat,dline,wietw101,1,1,4,3,1,1,0,1,0,0
 stat,dline,coopm101,1,1,1,18,0,0,0,0,0,0
 stat,dline,hutci101,1,1,1,3,0,1,0,0,0,0
@@ -11121,7 +11121,7 @@ line,1,2,0,0,0,0,0,2,0
 stat,tline,0,7,2,2,0
 stat,tline,1,5,1,0,0
 com,""Suspend=19450804,,1,4,43""
-com,""suspended,19440804,BOS08,curfew""
+com,""suspended,19450804,BOS08,curfew""
 com,""umpchange,8,umphome,balll901""
 com,""umpchange,8,ump1b,mageg901""
 com,""umpchange,8,ump3b,stewb901""
@@ -51335,7 +51335,7 @@ stat,bline,verbe101,0,7,1,5,0,1,1,0,0,1,0,0,0,0,0,1,0,0,0,0
 stat,bline,marim101,0,8,1,5,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,bline,burkk101,0,9,1,5,0,0,0,0,0,0,0,0,0,0,0,4,0,0,1,0
 stat,bline,handl101,1,1,1,3,0,2,0,0,0,0,0,0,0,1,0,0,0,0,0,0
-stat,bline,giona101,1,2,1,4,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0
+stat,bline,giona101,1,2,1,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 stat,bline,barrj106,1,3,1,4,0,2,0,1,0,0,0,0,0,0,0,1,0,0,0,0
 stat,bline,ellib103,1,4,1,3,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
 stat,bline,dahlb101,1,5,1,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -51372,7 +51372,6 @@ stat,dline,sewer101,1,1,1,24,1,1,0,0,0,0
 stat,dline,rescx101,1,1,1,3,0,0,0,0,0,0
 stat,phline,wanel101,8,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,phline,saltj101,8,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-event,csline,1,giona101,burkk101,odeak101,6
 event,dpline,1,coscp101,barnv102,dahlb101
 event,dpline,0,verbe101,marim101,sandr102
 event,dpline,1,dahlb101,barnv102,coscp101
@@ -63915,9 +63914,9 @@ start,verbe101,"Emil Verban",1,7,4
 start,crumg101,"Gene Crumling",1,8,2
 start,donnb101,"Blix Donnelly",1,9,1
 stat,bline,piccn101,0,1,1,5,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
-stat,bline,wasdj101,0,2,1,3,1,2,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+stat,bline,wasdj101,0,2,1,3,1,2,0,0,0,0,0,0,0,1,0,0,0,1,0,0
 stat,bline,chapb102,0,2,2,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-stat,bline,lupit101,0,3,1,4,0,3,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+stat,bline,lupit101,0,3,1,4,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,bline,tripc101,0,4,1,4,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 stat,bline,semia101,0,5,1,3,0,1,0,0,0,1,0,0,1,0,0,1,0,0,0,0
 stat,bline,powej106,0,6,1,4,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -63962,7 +63961,7 @@ stat,dline,verbe101,1,1,4,27,6,2,2,0,0,0
 stat,dline,crumg101,1,1,2,27,4,1,0,1,0,0
 stat,dline,donnb101,1,1,1,27,0,1,0,0,0,0
 stat,phline,montr101,7,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-event,csline,0,lupit101,donnb101,crumg101,4
+event,csline,0,wasdj101,donnb101,crumg101,4
 event,dpline,1,crumg101,kurow101
 event,hpline,1,donnb101,semia101
 event,sbline,1,schor101,barrd101,semia101,3

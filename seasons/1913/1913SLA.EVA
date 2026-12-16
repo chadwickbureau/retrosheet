@@ -62,7 +62,7 @@ play,1,1,stovg101,??,,63
 play,2,0,morig101,??,,S/89
 play,2,0,dealc102,00,,7/F
 play,2,0,loudb101,??,,SB2
-play,2,0,loudb101,??,,S9/THH.2-H;B-1
+play,2,0,loudb101,??,,S9.2-H
 play,2,0,stano101,??,,7/F
 play,2,0,mullg102,??,,6/P
 play,2,1,austj101,??,,63
@@ -340,7 +340,7 @@ play,2,0,bortb101,??,,7
 play,2,0,mattw101,??,,W
 play,2,0,weavb101,??,,HR/9.1-H
 play,2,0,schar103,??,,W
-play,2,0,langf101,??,,FC4.1X3(4E6);B-1
+play,2,0,langf101,??,,FC4.1X3(4E6)
 play,2,0,rathm101,??,,S9.3-H(UR);1-2
 play,2,0,lordh101,??,,E7/F.2X3(765);1-2
 play,2,0,colls101,??,,S6.2XH(6342);1-2
@@ -391,7 +391,7 @@ play,7,1,stovg101,??,,S9
 play,7,1,austj101,??,,S9.1-3
 play,7,1,walsd101,??,,NP
 sub,compp101,"Pete Compton",1,7,11
-play,7,1,compp101,??,,S8.3-H;1-2;BX1(83)
+play,7,1,compp101,??,,S8.3-H;1-2;BX2(83)
 play,7,1,agnes101,??,,NP
 sub,walke101,"Ernie Walker",1,8,11
 play,7,1,walke101,??,,63.2-3
@@ -2118,7 +2118,7 @@ play,8,0,morgr101,??,,64(1)/FO.B-2(E4/TH)
 play,8,0,ainse101,??,,63
 play,8,1,johnj106,??,,W
 play,8,1,willg103,??,,S/BG.1-2
-play,8,1,pratd101,??,,S1/BG.2-H(NR);1-H(NR);B-1(E1/TH)
+play,8,1,pratd101,??,,S1/BG.2-H(E1/TH)(NR);1-H(NR)
 play,8,1,brieb101,??,,D7.1-H
 play,8,1,austj101,??,,NP
 sub,gallb103,"Bert Gallia",0,9,1
@@ -5500,8 +5500,8 @@ info,ump1b,hildg101
 info,ump2b,(none)
 info,ump3b,(none)
 info,scorer,"208,56,410"
-info,translator,"Cliff Blau"
-info,inputter,"Cliff Blau"
+info,translator,"Cliff Blau/Thress"
+info,inputter,"Cliff Blau/Thress"
 info,inputtime,2025/02/27 4:15PM
 info,howscored,unknown
 info,pitches,none
@@ -5535,11 +5535,11 @@ start,austj101,"Jimmy Austin",1,6,5
 start,lavad101,"Doc Lavan",1,7,6
 start,agnes101,"Sam Agnew",1,8,2
 start,weilc101,"Carl Weilman",1,9,1
-play,1,0,bushd102,??,,S
-play,1,0,vitto101,??,,54(1)3/GDP#
-play,1,0,craws101,??,,99
+play,1,0,bushd102,??,,S8
+play,1,0,vitto101,??,,54(1)3/GDP
+play,1,0,craws101,??,,6/P
 play,1,1,shotb101,??,,W
-play,1,1,brieb101,??,,7/F
+play,1,1,brieb101,??,,7/L
 play,1,1,pratd101,??,,S8.1-2
 play,1,1,willg103,??,,WP.2-3;1-2
 play,1,1,willg103,??,,S7/P.3-H;2-3;B-2(TH)
@@ -5551,16 +5551,16 @@ play,2,0,gaind101,??,,S8
 play,2,0,stano101,??,,13.1-2
 play,2,0,highh101,??,,WP.2-3
 play,2,0,highh101,??,,D7.3-H
-play,2,0,loudb101,??,,8/F
-play,2,1,agnes101,??,,99
+play,2,0,loudb101,??,,8/L
+play,2,1,agnes101,??,,8/F
 play,2,1,weilc101,??,,K
-play,2,1,shotb101,??,,S
-play,2,1,brieb101,??,,S.1-2#
-play,2,1,pratd101,??,,99
-play,3,0,hallm101,??,,99
-play,3,0,bushd102,??,,99
-play,3,0,vitto101,??,,99
-play,3,1,willg103,??,,S
+play,2,1,shotb101,??,,S8
+play,2,1,brieb101,??,,S8.1-2
+play,2,1,pratd101,??,,63
+play,3,0,hallm101,??,,63
+play,3,0,bushd102,??,,53
+play,3,0,vitto101,??,,7/F
+play,3,1,willg103,??,,S8
 play,3,1,johnj106,??,,W.1-2
 play,3,1,austj101,??,,1(B)6(2)/DP/BP
 play,3,1,lavad101,??,,CS2(26)
@@ -5568,7 +5568,7 @@ play,4,0,craws101,??,,63
 play,4,0,veacb101,??,,D9
 play,4,0,gaind101,??,,4/P
 play,4,0,stano101,??,,S7.2-H;B-2(TH)
-play,4,0,highh101,??,,D7.2-H#
+play,4,0,highh101,??,,D7.2-H
 play,4,0,loudb101,??,,S8.2-H
 play,4,0,hallm101,??,,63
 play,4,1,lavad101,??,,W
@@ -5579,50 +5579,50 @@ play,4,1,shotb101,??,,WP.2-H(E2/TH)(UR)
 play,4,1,shotb101,??,,W
 play,4,1,brieb101,??,,SB2
 play,4,1,brieb101,??,,7/F
-play,5,0,bushd102,??,,99
-play,5,0,vitto101,??,,99
-play,5,0,craws101,??,,99
-play,5,1,pratd101,??,,99
-play,5,1,willg103,??,,99
-play,5,1,johnj106,??,,99
-play,6,0,veacb101,??,,S
-play,6,0,gaind101,??,,S.1-3
+play,5,0,bushd102,??,,63
+play,5,0,vitto101,??,,9/L
+play,5,0,craws101,??,,63
+play,5,1,pratd101,??,,63
+play,5,1,willg103,??,,31
+play,5,1,johnj106,??,,3/G
+play,6,0,veacb101,??,,S9
+play,6,0,gaind101,??,,S9.1-3
 play,6,0,stano101,??,,D7.3-H;1-H(E7)(NR)
 play,6,0,highh101,??,,NP
 sub,allim102,"Mack Allison",1,9,1
 play,6,0,highh101,??,,S7.2-3
 play,6,0,loudb101,??,,7/SF.3-H
 play,6,0,hallm101,??,,6(1)3/GDP
-play,6,1,austj101,??,,D
+play,6,1,austj101,??,,D8
 play,6,1,lavad101,??,,W
 play,6,1,agnes101,??,,64(1)3/GDP.2-3
-play,6,1,allim102,??,,CSH(2)
-play,7,0,bushd102,??,,99
-play,7,0,vitto101,??,,99
-play,7,0,craws101,??,,99
+play,6,1,allim102,??,,CSH(12)
+play,7,0,bushd102,??,,63
+play,7,0,vitto101,??,,13
+play,7,0,craws101,??,,43
 play,7,1,allim102,??,,K
-play,7,1,shotb101,??,,99
-play,7,1,brieb101,??,,99
-play,8,0,veacb101,??,,99
-play,8,0,gaind101,??,,T9
+play,7,1,shotb101,??,,43
+play,7,1,brieb101,??,,3/G
+play,8,0,veacb101,??,,7/L
+play,8,0,gaind101,??,,T8
 play,8,0,stano101,??,,53
 play,8,0,highh101,??,,63
-play,8,1,pratd101,??,,99
-play,8,1,willg103,??,,99
+play,8,1,pratd101,??,,9/F
+play,8,1,willg103,??,,43
 play,8,1,johnj106,??,,W
-play,8,1,austj101,??,,99
+play,8,1,austj101,??,,8/L
 play,9,0,loudb101,??,,W
-play,9,0,hallm101,??,,46(1)3/GDP#
-play,9,0,bushd102,??,,99
+play,9,0,hallm101,??,,64(1)3/GDP
+play,9,0,bushd102,??,,63
 play,9,1,lavad101,??,,K
 play,9,1,agnes101,??,,NP
 sub,stovg101,"George Stovall",1,8,11
-play,9,1,stovg101,??,,9/F
+play,9,1,stovg101,??,,9/L
 play,9,1,allim102,??,,NP
 sub,compp101,"Pete Compton",1,9,11
 play,9,1,compp101,??,,HR/9
 play,9,1,shotb101,??,,W
-play,9,1,brieb101,??,,4(1)/FO#
+play,9,1,brieb101,??,,64(1)/FO
 data,er,hallm101,4
 data,er,weilc101,7
 data,er,allim102,0
@@ -8107,10 +8107,7 @@ sub,mcalb101,"Bill McAllester",1,8,2
 play,9,0,hooph101,??,,D
 play,9,0,englc103,??,,23/SH.2-3
 play,9,0,speat101,??,,W
-play,9,0,lewid101,??,,SB2
-play,9,0,lewid101,??,,CSH(262)
-com,"previous two plays actually one continuous play"
-com,"$Attempted double-steal"
+play,9,0,lewid101,??,,SB2.3XH(262)
 play,9,0,lewid101,??,,K
 play,9,1,pratd101,??,,9
 play,9,1,willg103,??,,8
@@ -8409,9 +8406,9 @@ info,umphome,mcgre901
 info,ump1b,connt901
 info,ump2b,(none)
 info,ump3b,(none)
-info,scorer,"208,96,99,606,65"
-info,translator,"Cliff Blau/RWood"
-info,inputter,"Cliff Blau/RWood"
+info,scorer,"208,96,99,606,65,73"
+info,translator,"Cliff Blau/RWood/Thress"
+info,inputter,"Cliff Blau/RWood/Thress"
 info,inputtime,2025/03/17 4:01PM
 info,howscored,unknown
 info,pitches,none
@@ -8451,7 +8448,6 @@ play,1,0,creeb101,??,,S7.1-2
 play,1,0,hartr102,??,,PB.2-3;1-2
 play,1,0,hartr102,??,,S8/L.3-H;2-H
 play,1,0,peckr101,??,,S4.1-2
-com,"Cincinnati hit"
 play,1,0,knigj102,??,,3/FL
 play,1,0,zeidr101,??,,3/FL
 play,1,1,shotb101,??,,K
@@ -8462,7 +8458,7 @@ play,2,0,fordr101,??,,4/L
 play,2,0,maisf101,??,,3/P
 play,2,1,willg103,??,,S7
 play,2,1,austj101,??,,53/SH/DP.1X3(36)
-com,"Williams over-ran 2nd base"
+com,"$Williams over-ran 2nd base"
 play,2,1,brieb101,??,,3/FL
 play,3,0,cookd101,??,,8/L
 play,3,0,creeb101,??,,3/G
@@ -8484,14 +8480,14 @@ play,5,0,maisf101,??,,S7.1-2
 play,5,0,cookd101,??,,7/F
 play,5,0,creeb101,??,,D9.2-H;1-H
 play,5,0,hartr102,??,,2/FL
-play,5,1,willg103,??,,99
-play,5,1,austj101,??,,99
-play,5,1,brieb101,??,,S#
-play,5,1,johnj106,??,,99
-play,6,0,peckr101,??,,99
-play,6,0,knigj102,??,,99
-play,6,0,zeidr101,??,,S#
-play,6,0,sweej102,??,,99
+play,5,1,willg103,??,,8/F
+play,5,1,austj101,??,,3/FL
+play,5,1,brieb101,??,,S
+play,5,1,johnj106,??,,13
+play,6,0,peckr101,??,,63
+play,6,0,knigj102,??,,9/F
+play,6,0,zeidr101,??,,S6
+play,6,0,sweej102,??,,3/L
 play,6,1,alexw101,??,,S
 play,6,1,mitcr101,??,,43.1-2
 play,6,1,shotb101,??,,S9.2XH(92)

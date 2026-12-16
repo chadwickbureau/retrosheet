@@ -5064,7 +5064,7 @@ stat,bline,shotb101,0,2,1,4,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0
 stat,bline,pratd101,0,3,1,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,bline,walkt101,0,4,1,4,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,bline,learj101,0,5,1,4,1,2,0,0,0,0,0,0,0,0,0,1,0,0,0,0
-stat,bline,willg103,0,6,1,3,0,0,0,0,0,0,0,0,0,1,0,1,0,1,1,0
+stat,bline,willg103,0,6,1,3,0,0,0,0,0,0,0,0,0,1,0,1,0,0,1,0
 stat,bline,howai101,0,7,1,3,0,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0
 stat,bline,mille103,0,8,1,3,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,bline,jameb103,0,9,1,3,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
@@ -5097,7 +5097,6 @@ stat,dline,janvh101,1,1,4,27,0,4,0,0,0,0
 stat,dline,hobld101,1,1,3,27,14,3,0,1,0,0
 stat,dline,cadyh101,1,1,2,27,5,2,0,0,0,0
 stat,dline,shore101,1,1,1,27,0,3,0,0,0,0
-event,csline,0,willg103,shore101,cadyh101,2
 event,dpline,0,walkt101,learj101
 event,dpline,0,walkt101,learj101,austj101
 event,dpline,1,scote101,hobld101
@@ -21766,7 +21765,7 @@ stat,bline,jackj101,1,3,1,4,2,2,0,0,0,2,0,0,0,0,0,0,0,0,0,0
 stat,bline,lajon101,1,4,1,2,1,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0
 stat,bline,kirkj101,1,5,1,3,0,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0
 stat,bline,woodr103,1,6,1,3,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
-stat,bline,wambb101,1,7,1,3,0,1,0,0,0,2,0,1,0,0,0,0,0,0,0,0
+stat,bline,wambb101,1,7,1,3,0,1,0,0,0,3,0,1,0,0,0,0,0,0,0,0
 stat,bline,eganb101,1,8,1,4,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,bline,mitcw101,1,9,1,4,1,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,pline,dubuj101,0,1,24,0,38,12,0,1,0,7,5,3,1,0,0,0,0,2,1
@@ -47870,7 +47869,7 @@ start,coomj101,"Jack Coombs",1,9,1
 stat,bline,acosm101,0,1,1,3,2,1,0,1,0,1,0,0,0,2,0,0,0,0,0,0
 stat,bline,foste103,0,2,1,4,1,2,1,0,0,0,0,0,0,1,0,0,0,0,0,0
 stat,bline,moeld101,0,3,1,4,1,2,0,0,0,0,0,0,1,0,0,1,1,1,0,0
-stat,bline,gandc101,0,4,1,3,1,1,1,0,0,3,0,1,0,1,0,0,0,1,0,0
+stat,bline,gandc101,0,4,1,3,1,1,1,0,0,3,0,1,0,1,0,0,0,0,0,0
 stat,bline,shanh101,0,5,1,5,0,1,0,0,0,1,0,0,0,0,0,1,1,0,0,0
 stat,bline,morgr101,0,6,1,4,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0
 stat,bline,henrj101,0,7,1,3,1,1,0,0,0,0,1,0,0,0,0,0,1,0,0,0
@@ -47919,7 +47918,6 @@ stat,phline,smitw103,5,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
 stat,phline,schaw101,9,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 event,csline,0,moeld101,coomj101,lappj101,3
 event,csline,1,lappj101,ayerd101,henrj101,3
-event,csline,0,gandc101,pennh101,lappj101,7
 event,csline,1,rochb101,shawj101,henrj101,7
 event,csline,0,morgr101,pennh101,lappj101,9
 event,dpline,0,morgr101,mcbrg101,gandc101
@@ -54533,7 +54531,7 @@ start,agnes101,"Sam Agnew",1,8,2
 start,baumg101,"George Baumgardner",1,9,1
 stat,bline,leibn101,0,1,1,3,1,1,0,0,0,0,0,0,0,2,0,0,1,0,0,0
 stat,bline,chapr101,0,2,1,3,1,1,0,0,0,1,1,0,0,1,0,0,1,0,0,0
-stat,bline,jackj101,0,3,1,5,1,2,0,0,0,1,0,0,0,0,0,1,1,1,0,0
+stat,bline,jackj101,0,3,1,5,1,2,0,0,0,1,0,0,0,0,0,1,1,0,0,0
 stat,bline,lajon101,0,4,1,4,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,bline,granj104,0,5,1,3,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0
 stat,bline,turnt105,0,6,1,4,0,2,0,0,0,2,0,0,0,0,0,0,1,0,0,0
@@ -54573,7 +54571,6 @@ stat,dline,agnes101,1,1,2,27,4,2,0,0,0,0
 stat,dline,baumg101,1,1,1,27,0,2,0,0,0,0
 stat,phline,jenkj102,9,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,phline,mille103,9,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
-event,csline,0,jackj101,baumg101,agnes101,4
 event,sbline,0,turnt105,baumg101,agnes101,3
 event,sbline,0,granj104,baumg101,agnes101,3
 event,sbline,0,chapr101,baumg101,agnes101,4

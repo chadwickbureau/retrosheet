@@ -485,7 +485,7 @@ stat,bline,stanj106,1,9,6,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,pline,romme101,0,1,27,0,37,10,2,1,0,3,2,0,0,3,0,0,0,0,0
 stat,pline,ruffr101,1,1,18,0,27,9,3,0,2,5,5,2,0,2,0,0,0,1,2
 stat,pline,gastm101,1,2,3,0,4,0,0,0,0,0,0,1,0,0,0,0,0,1,0
-stat,pline,durhe101,1,3,6,0,12,4,2,0,0,2,2,1,0,0,0,0,0,0,0
+stat,pline,durhe101,1,3,6,0,12,4,2,0,0,2,0,1,0,0,0,0,0,0,0
 stat,dline,bishm102,0,1,4,27,2,6,0,0,0,0
 stat,dline,haasm101,0,1,8,27,2,0,0,0,0,0
 stat,dline,cochm101,0,1,2,27,4,0,0,0,0,0
@@ -521,7 +521,7 @@ event,hrline,0,dykej101,ruffr101,6,0,2
 line,0,1,0,0,0,0,4,0,2,0
 line,1,0,0,2,0,0,1,0,0,0
 stat,tline,0,9,2,1,0
-stat,tline,1,7,7,2,0
+stat,tline,1,7,5,2,0
 id,BOS192904300
 version,3
 info,visteam,PHA
@@ -2375,7 +2375,7 @@ info,fieldcond,unknown
 info,precip,unknown
 info,sky,unknown
 info,timeofgame,107
-info,attendance,9000
+info,attendance,0
 info,wp,lyont102
 info,lp,russj103
 info,save,
@@ -5551,7 +5551,7 @@ info,fieldcond,unknown
 info,precip,unknown
 info,sky,unknown
 info,timeofgame,128
-info,attendance,20000
+info,attendance,0
 info,wp,thomm101
 info,lp,macfd101
 info,save,
@@ -6114,7 +6114,7 @@ line,0,0,0,0,0,0,0,1,0,2
 line,1,0,0,0,1,0,1,0,1,1
 stat,tline,0,10,4,2,0
 stat,tline,1,6,2,1,0
-com,""ej,mcgob101,P,hildg101,Balls and strikes""
+com,""ej,mcgob101,P,hildg101,Called third strike""
 id,BOS192909082
 version,3
 info,visteam,SLA
@@ -6569,7 +6569,7 @@ stat,bline,gasta101,1,9,5,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
 stat,bline,gastm101,1,9,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,pline,sorrv101,0,1,18,0,28,9,0,0,0,2,2,3,0,4,0,0,0,0,0
 stat,pline,pruda101,0,2,4,0,10,4,0,0,1,3,3,2,0,0,0,0,0,0,0
-stat,pline,pagep101,0,3,6,0,10,4,1,0,0,3,3,1,0,1,0,1,0,0,1
+stat,pline,pagep101,0,3,6,0,10,4,1,0,0,3,2,1,0,1,0,1,0,0,1
 stat,pline,ruffr101,1,1,20,0,31,8,1,1,2,7,3,2,0,0,0,1,0,2,0
 stat,pline,baynb101,1,2,4,0,4,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,pline,carre101,1,3,3,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -6612,7 +6612,7 @@ event,hrline,1,todtp101,pruda101,8,0,0
 event,sbline,0,alexd101,ruffr101,hevij102,2
 line,0,0,0,0,0,1,0,6,0,0,0
 line,1,1,0,0,1,0,0,0,3,2,1
-stat,tline,0,4,8,1,0
+stat,tline,0,4,7,1,0
 stat,tline,1,12,3,1,0
 id,BOS192909120
 version,3
@@ -10727,7 +10727,7 @@ stat,bline,walse102,1,9,1,1,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0
 stat,bline,hunnb101,1,9,2,4,2,2,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 stat,pline,white102,0,1,22,0,29,4,0,0,1,2,2,4,0,5,0,0,0,0,0
 stat,pline,vange101,0,2,11,0,13,3,0,1,1,1,1,0,0,2,0,0,0,0,0
-stat,pline,yde-e101,0,3,3,2,6,3,0,0,0,2,2,1,0,0,0,0,0,0,0
+stat,pline,yde-e101,0,3,3,2,6,3,0,0,0,2,1,1,0,0,0,0,0,0,0
 stat,pline,barnf101,0,4,1,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,pline,billj102,0,5,3,0,6,2,0,0,0,1,1,1,1,0,0,0,0,0,0
 stat,pline,walse102,1,1,24,0,36,6,2,0,1,3,2,5,0,5,0,1,0,1,2
@@ -10784,7 +10784,7 @@ event,sbline,1,kammw101,barnf101,phile102,13
 event,sbline,1,hunnb101,billj102,phile102,14
 line,0,0,1,1,0,0,1,0,0,0,0,0,1,1,0
 line,1,0,0,1,0,0,0,0,1,1,0,0,1,1,1
-stat,tline,0,18,6,1,0
+stat,tline,0,18,5,1,0
 stat,tline,1,10,4,1,0
 id,CHA192905280
 version,3
@@ -14378,7 +14378,7 @@ stat,bline,kerrj102,1,7,1,4,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,bline,bergm103,1,8,1,3,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
 stat,bline,lyont102,1,9,1,4,0,3,1,0,0,1,0,0,0,0,0,1,0,0,0,0
 stat,pline,pennh101,0,1,25,0,36,9,2,0,0,3,3,3,0,3,0,0,0,3,0
-stat,pline,lyont102,1,1,27,0,36,6,2,0,0,2,2,4,0,3,0,0,0,0,1
+stat,pline,lyont102,1,1,27,0,36,6,2,0,0,2,1,4,0,3,0,0,0,0,1
 stat,dline,byrds101,0,1,9,25,3,0,0,0,0,0
 stat,dline,robeg101,0,1,5,25,0,2,0,0,0,0
 stat,dline,combe101,0,1,8,25,2,0,0,0,0,0
@@ -14405,7 +14405,7 @@ event,sbline,1,cissb101,pennh101,dickb101,4
 line,0,2,0,0,0,0,0,0,0,0
 line,1,0,0,0,0,1,1,0,0,1
 stat,tline,0,7,3,1,0
-stat,tline,1,8,2,2,0
+stat,tline,1,8,1,2,0
 id,CHA192908190
 version,3
 info,visteam,NYA
@@ -15452,7 +15452,7 @@ stat,bline,mckah101,1,9,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
 stat,bline,clanb101,1,9,2,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,bline,adkig101,1,9,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,pline,ogdej101,0,1,27,0,32,4,1,0,0,2,1,1,0,2,0,0,0,0,1
-stat,pline,mckah101,1,1,24,0,37,8,3,0,0,6,5,7,0,1,1,0,0,2,1
+stat,pline,mckah101,1,1,24,0,37,8,3,0,0,6,3,7,0,1,1,0,0,2,1
 stat,pline,adkig101,1,2,3,0,4,2,1,0,0,1,1,0,0,0,0,0,0,0,0
 stat,dline,bluel101,0,1,3,27,12,1,0,1,0,0
 stat,dline,mcgob101,0,1,9,27,1,0,0,0,0,0
@@ -15488,7 +15488,7 @@ event,sbline,1,cissb101,ogdej101,schaw101,5
 line,0,0,2,0,0,1,0,2,1,1
 line,1,0,0,1,0,1,0,0,0,0
 stat,tline,0,7,1,1,0
-stat,tline,1,3,6,5,0
+stat,tline,1,3,4,5,0
 id,CHA192910030
 version,3
 info,visteam,DET
@@ -15661,7 +15661,7 @@ stat,bline,autrc102,1,8,1,5,1,3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
 stat,bline,henrd101,1,9,1,3,3,1,0,0,0,1,0,0,0,2,0,0,1,0,0,0
 stat,pline,herra101,0,1,21,5,38,15,2,2,0,10,8,3,0,2,0,0,0,0,0
 stat,pline,sorrv101,0,2,3,0,9,3,0,0,0,4,2,2,0,0,0,0,0,0,0
-stat,pline,henrd101,1,1,27,0,40,10,3,1,0,6,5,1,0,0,0,0,0,0,1
+stat,pline,henrd101,1,1,27,0,40,10,3,1,0,6,4,1,0,0,0,0,0,0,1
 stat,dline,johnr102,0,1,9,24,1,0,1,0,0,0
 stat,dline,riceh101,0,1,8,24,2,0,1,0,0,0
 stat,dline,gehrc101,0,1,4,24,2,0,0,0,0,0
@@ -15691,7 +15691,7 @@ event,sbline,0,riceh101,henrd101,autrc102,7
 line,0,0,1,0,0,0,1,2,0,2
 line,1,0,0,0,5,0,1,0,8
 stat,tline,0,7,10,0,0
-stat,tline,1,9,5,1,0
+stat,tline,1,9,4,1,0
 id,CHA192910050
 version,3
 info,visteam,DET
@@ -18782,7 +18782,7 @@ line,1,0,0,0,0,1,2,4,0,0
 stat,tline,0,11,7,0,0
 stat,tline,1,8,4,2,0
 com,""umpchange,7,ump1b,owenb901""
-com,""umpchange,7,ump2b,(None)""
+com,""umpchange,7,ump3b,(None)""
 id,CLE192907021
 version,3
 info,visteam,CHA
@@ -20887,7 +20887,7 @@ info,fieldcond,unknown
 info,precip,unknown
 info,sky,unknown
 info,timeofgame,123
-info,attendance,28000
+info,attendance,0
 info,wp,shauj101
 info,lp,pennh101
 info,save,
@@ -20991,7 +20991,7 @@ info,fieldcond,unknown
 info,precip,unknown
 info,sky,unknown
 info,timeofgame,123
-info,attendance,29000
+info,attendance,28000
 info,wp,heimf101
 info,lp,miljj101
 info,save,
@@ -21822,7 +21822,7 @@ stat,bline,miljj101,1,9,2,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 stat,bline,shofm101,1,9,3,2,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 stat,pline,pipgg101,0,1,6,2,14,6,3,1,0,4,4,2,0,2,0,0,0,0,0
 stat,pline,pennh101,0,2,12,0,19,6,1,1,0,6,3,1,0,2,0,0,0,1,0
-stat,pline,sherr102,0,3,6,0,9,2,0,0,0,1,1,1,0,1,0,0,0,0,0
+stat,pline,sherr102,0,3,6,0,9,2,0,0,0,1,0,1,0,1,0,0,0,0,0
 stat,pline,shauj101,1,1,8,0,14,6,0,1,1,3,3,0,0,2,0,0,0,0,0
 stat,pline,miljj101,1,2,5,0,11,4,0,1,0,3,2,2,0,0,0,0,0,0,0
 stat,pline,shofm101,1,3,14,0,20,3,0,0,0,1,1,3,0,4,1,0,0,0,0
@@ -21860,7 +21860,7 @@ event,hpline,1,shofm101,lazzt101
 event,hrline,0,ruthb101,shauj101,3,2,2
 line,0,0,0,3,0,3,1,0,0,0
 line,1,2,1,1,0,4,2,0,1
-stat,tline,0,11,8,3,0
+stat,tline,0,11,7,3,0
 stat,tline,1,7,6,0,0
 id,CLE192908130
 version,3
@@ -22152,7 +22152,7 @@ stat,dline,sewej101,1,1,5,27,1,2,0,0,0,0
 stat,dline,avere101,1,1,8,27,3,0,1,0,0,0
 stat,dline,fonsl101,1,1,3,27,12,1,0,2,0,0
 stat,dline,falkb101,1,1,7,27,3,0,0,0,0,0
-stat,dline,hodaj101,1,1,4,27,2,7,0,2,0,0
+stat,dline,hodaj101,1,1,4,27,2,6,0,2,0,0
 stat,dline,gardr102,1,1,6,21,1,2,0,1,0,0
 stat,dline,tavej101,1,1,6,6,0,2,0,0,0,0
 stat,dline,sewel101,1,1,2,21,2,0,0,0,0,0
@@ -23198,7 +23198,7 @@ info,fieldcond,unknown
 info,precip,unknown
 info,sky,unknown
 info,timeofgame,128
-info,attendance,20000
+info,attendance,0
 info,wp,millj109
 info,lp,grays102
 info,save,
@@ -23241,7 +23241,7 @@ stat,bline,sewej101,1,6,1,1,0,1,1,0,0,0,2,0,0,1,0,0,0,0,0,0
 stat,bline,hodaj101,1,7,1,4,0,3,0,0,0,0,0,0,0,0,0,0,0,1,0,0
 stat,bline,sewel101,1,8,1,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,bline,millj109,1,9,1,3,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
-stat,pline,grays102,0,1,24,0,35,12,2,0,0,2,2,4,0,3,0,1,0,2,0
+stat,pline,grays102,0,1,24,0,35,12,2,0,0,2,1,4,0,3,0,1,0,2,0
 stat,pline,millj109,1,1,27,0,36,7,2,0,0,1,0,3,0,0,0,0,0,0,0
 stat,dline,bluel101,0,1,3,24,7,0,0,1,0,0
 stat,dline,mcnee101,0,1,9,24,0,1,0,0,0,0
@@ -23272,7 +23272,7 @@ event,dpline,0,kresr101,orouf101,melis101,orouf101
 event,dpline,1,millj109,tavej101,fonsl101
 line,0,0,0,0,0,0,0,0,1,0
 line,1,0,0,0,0,0,2,0,0
-stat,tline,0,8,2,3,0
+stat,tline,0,8,1,3,0
 stat,tline,1,9,0,3,0
 id,CLE192909022
 version,3
@@ -23517,7 +23517,7 @@ stat,bline,metza101,0,1,1,4,1,3,2,0,0,0,0,0,0,1,0,0,0,0,0,0
 stat,bline,clanb101,0,2,1,4,2,2,0,0,0,2,0,1,0,0,0,0,0,0,0,0
 stat,bline,reync102,0,3,1,4,0,2,0,0,0,2,0,0,0,1,0,0,0,0,0,0
 stat,bline,hoffd102,0,4,1,5,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
-stat,bline,kammw101,0,5,1,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+stat,bline,kammw101,0,5,1,5,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
 stat,bline,cissb101,0,6,1,5,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,bline,kerrj102,0,7,1,5,1,2,0,0,0,1,0,0,0,0,0,0,0,1,0,0
 stat,bline,bergm103,0,8,1,3,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0
@@ -23539,7 +23539,7 @@ stat,bline,hausj101,1,9,4,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
 stat,bline,hardm101,1,9,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,pline,walse102,0,1,20,0,33,7,2,1,0,5,5,7,0,0,1,0,0,1,2
 stat,pline,mckah101,0,2,6,0,11,3,1,0,1,4,1,1,0,0,0,0,0,0,0
-stat,pline,hollk101,1,1,19,0,29,9,1,1,0,5,5,1,0,0,0,0,0,0,1
+stat,pline,hollk101,1,1,19,0,29,9,1,1,0,5,3,1,0,0,0,0,0,0,1
 stat,pline,browc103,1,2,3,0,8,5,2,0,0,2,2,0,0,0,0,0,0,1,0
 stat,pline,miljj101,1,3,2,0,3,0,0,0,0,0,0,1,0,1,0,0,0,0,0
 stat,pline,hardm101,1,4,3,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -23576,7 +23576,7 @@ event,hrline,1,myatg101,mckah101,9,2,2
 line,0,2,1,0,0,0,0,2,2,0
 line,1,0,0,0,0,1,2,2,1,3
 stat,tline,0,9,6,2,0
-stat,tline,1,9,7,0,0
+stat,tline,1,9,5,0,0
 id,CLE192909280
 version,3
 info,visteam,SLA
@@ -23946,18 +23946,18 @@ stat,dline,jamic101,0,1,7,24,4,0,0,0,0,0
 stat,dline,sewel101,0,1,2,24,0,0,1,0,0,0
 stat,dline,hudlw101,0,1,1,24,0,4,0,0,0,0
 stat,dline,riceh101,1,1,8,27,2,0,0,0,0,0
-stat,dline,gehrc101,1,1,4,27,5,7,0,3,0,0
+stat,dline,gehrc101,1,1,4,27,4,7,0,3,0,0
 stat,dline,heilh101,1,1,9,27,4,0,0,0,0,0
 stat,dline,alexd101,1,1,3,27,8,0,0,3,0,0
 stat,dline,mcmam101,1,1,5,27,1,1,0,0,0,0
 stat,dline,johnr102,1,1,7,27,3,0,0,0,0,0
 stat,dline,phile102,1,1,2,27,1,0,0,0,0,0
-stat,dline,schuh105,1,1,6,27,3,6,0,3,0,0
+stat,dline,schuh105,1,1,6,27,4,6,0,3,0,0
 stat,dline,yde-e101,1,1,1,27,0,1,1,0,0,0
 stat,phline,hodaj101,9,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 event,dpline,0,tavej101,lindc104,fonsl101
 event,dpline,1,gehrc101,schuh105,alexd101
-event,dpline,1,schuh105,gehrc101,alexd101
+event,dpline,1,gehrc101,schuh105,alexd101
 event,dpline,1,gehrc101,schuh105,alexd101
 event,sbline,1,gehrc101,hudlw101,sewel101,1
 event,sbline,1,gehrc101,hudlw101,sewel101,5
@@ -26006,10 +26006,10 @@ stat,pline,blant101,0,2,12,0,22,9,1,0,0,7,7,2,0,1,0,0,0,0,1
 stat,pline,uhleg101,1,1,27,0,36,8,2,0,0,4,3,0,0,3,0,0,0,0,1
 stat,dline,mostj101,0,1,8,24,5,0,0,0,0,0
 stat,dline,metza101,0,1,7,24,5,0,1,0,0,0
-stat,dline,kammw101,0,1,5,24,4,1,0,0,0,0
+stat,dline,kammw101,0,1,5,24,4,2,0,0,0,0
 stat,dline,clanb101,0,1,3,24,6,0,0,0,0,0
 stat,dline,reync102,0,1,9,24,0,0,0,0,0,0
-stat,dline,hunnb101,0,1,4,24,2,2,0,0,0,0
+stat,dline,hunnb101,0,1,4,24,2,3,0,0,0,0
 stat,dline,cissb101,0,1,6,24,0,2,0,0,0,0
 stat,dline,croub101,0,1,2,24,2,1,0,0,0,0
 stat,dline,adkig101,0,1,1,12,0,0,0,0,0,0
@@ -31157,20 +31157,20 @@ stat,pline,pagep101,1,1,15,0,21,7,1,2,0,4,3,2,0,1,0,0,0,0,1
 stat,dline,jamic101,0,1,7,15,1,0,0,0,0,0
 stat,dline,tavej101,0,1,6,15,1,1,0,0,0,0
 stat,dline,avere101,0,1,8,15,1,0,0,0,0,0
-stat,dline,fonsl101,0,1,3,15,7,0,0,0,0,0
+stat,dline,fonsl101,0,1,3,15,6,0,0,0,0,0
 stat,dline,morge102,0,1,9,15,0,0,0,0,0,0
-stat,dline,sewej101,0,1,5,15,0,2,0,0,0,0
+stat,dline,sewej101,0,1,5,15,1,1,0,0,0,0
 stat,dline,hodaj101,0,1,4,15,2,5,0,0,0,0
 stat,dline,sewel101,0,1,2,15,3,1,0,0,0,0
 stat,dline,hollk101,0,1,1,15,0,0,0,0,0,0
 stat,dline,johnr102,1,1,7,15,0,0,0,0,0,0
 stat,dline,riceh101,1,1,8,15,2,0,0,0,0,0
-stat,dline,gehrc101,1,1,4,15,2,2,0,1,0,0
+stat,dline,gehrc101,1,1,4,15,3,2,0,1,0,0
 stat,dline,heilh101,1,1,9,15,2,0,0,0,0,0
 stat,dline,alexd101,1,1,3,15,4,0,0,1,0,0
 stat,dline,mcmam101,1,1,5,15,1,0,0,0,0,0
 stat,dline,hargp101,1,1,2,15,2,2,0,0,0,0
-stat,dline,wuesy101,1,1,6,15,2,3,1,1,0,0
+stat,dline,wuesy101,1,1,6,15,1,3,1,1,0,0
 stat,dline,pagep101,1,1,1,15,0,2,0,0,0,0
 event,csline,0,avere101,pagep101,hargp101,3
 event,csline,1,heilh101,hollk101,sewel101,4
@@ -33801,7 +33801,7 @@ stat,dline,orouf101,0,1,5,27,0,1,0,0,0,0
 stat,dline,melis101,0,1,4,27,3,6,0,1,0,0
 stat,dline,schaw101,0,1,2,27,4,1,0,0,0,0
 stat,dline,blaeg101,0,1,1,27,1,1,0,0,0,0
-stat,dline,combe101,1,1,8,27,4,0,0,0,0,0
+stat,dline,combe101,1,1,8,27,3,0,0,0,0,0
 stat,dline,robeg101,1,1,5,18,1,0,1,0,0,0
 stat,dline,laryl101,1,1,5,9,0,0,0,0,0,0
 stat,dline,gehrl101,1,1,3,27,5,0,0,1,0,0
@@ -33809,7 +33809,7 @@ stat,dline,dursc101,1,1,7,27,5,0,0,0,0,0
 stat,dline,lazzt101,1,1,4,27,3,3,0,1,0,0
 stat,dline,byrds101,1,1,9,27,3,0,1,0,0,0
 stat,dline,dickb101,1,1,2,27,4,1,0,0,0,0
-stat,dline,durol101,1,1,6,27,1,2,0,1,0,0
+stat,dline,durol101,1,1,6,27,2,2,0,1,0,0
 stat,dline,thomm101,1,1,1,7,0,0,0,0,0,0
 stat,dline,heimf101,1,1,1,20,1,1,0,0,0,0
 stat,phline,koenm101,9,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -34609,7 +34609,7 @@ info,fieldcond,unknown
 info,precip,unknown
 info,sky,unknown
 info,timeofgame,142
-info,attendance,65000
+info,attendance,0
 info,wp,grovl101
 info,lp,pennh101
 info,save,
@@ -34814,7 +34814,7 @@ info,fieldcond,unknown
 info,precip,unknown
 info,sky,unknown
 info,timeofgame,130
-info,attendance,70000
+info,attendance,0
 info,wp,walbr101
 info,lp,heimf101
 info,save,
@@ -35885,9 +35885,9 @@ stat,dline,bluel101,0,1,3,24,8,0,0,0,0,0
 stat,dline,mcnee101,0,1,9,24,2,0,0,0,0,0
 stat,dline,manuh101,0,1,7,24,2,0,0,0,0,0
 stat,dline,schuf101,0,1,8,24,4,1,0,0,0,0
-stat,dline,kresr101,0,1,6,24,2,3,0,0,0,0
+stat,dline,kresr101,0,1,6,24,1,4,0,0,0,0
 stat,dline,orouf101,0,1,5,24,1,1,2,0,0,0
-stat,dline,brano101,0,1,4,24,3,4,1,0,0,0
+stat,dline,brano101,0,1,4,24,4,4,1,0,0,0
 stat,dline,schaw101,0,1,2,24,2,1,0,0,0,0
 stat,dline,grays102,0,1,1,6,0,0,0,0,0,0
 stat,dline,stewl101,0,1,1,18,0,2,0,0,0,0
@@ -36504,8 +36504,8 @@ stat,dline,fonsl101,0,1,3,27,10,1,1,1,0,0
 stat,dline,falkb101,0,1,7,27,4,0,0,0,0,0
 stat,dline,hodaj101,0,1,4,27,1,1,0,0,0,0
 stat,dline,gardr102,0,1,6,27,4,4,0,1,0,0
-stat,dline,sewel101,0,1,2,27,1,1,0,0,0,0
-stat,dline,shauj101,0,1,1,21,0,1,0,0,0,0
+stat,dline,sewel101,0,1,2,27,1,2,0,0,0,0
+stat,dline,shauj101,0,1,1,21,0,0,0,0,0,0
 stat,dline,hudlw101,0,1,1,6,0,1,0,0,0,0
 stat,dline,combe101,1,1,8,27,4,0,0,0,0,0
 stat,dline,robeg101,1,1,5,27,1,1,0,0,0,0
@@ -36779,7 +36779,7 @@ info,fieldcond,unknown
 info,precip,unknown
 info,sky,unknown
 info,timeofgame,137
-info,attendance,18000
+info,attendance,0
 info,wp,hadlb101
 info,lp,welle101
 info,save,marbf101
@@ -36887,7 +36887,7 @@ info,fieldcond,unknown
 info,precip,unknown
 info,sky,unknown
 info,timeofgame,105
-info,attendance,20000
+info,attendance,18000
 info,wp,heimf101
 info,lp,burkb102
 info,save,
@@ -38341,7 +38341,7 @@ info,fieldcond,unknown
 info,precip,unknown
 info,sky,unknown
 info,timeofgame,120
-info,attendance,12000
+info,attendance,0
 info,wp,blaeg101
 info,lp,rhodg101
 info,save,
@@ -38786,10 +38786,10 @@ stat,dline,sewel101,0,1,2,27,2,1,0,0,0,0
 stat,dline,miljj101,0,1,1,25,1,2,0,0,0,0
 stat,dline,ferrw101,0,1,1,2,0,0,0,0,0,0
 stat,dline,combe101,1,1,8,27,4,0,0,0,0,0
-stat,dline,laryl101,1,1,5,27,0,6,0,0,0,0
+stat,dline,laryl101,1,1,5,27,0,5,0,0,0,0
 stat,dline,ruthb101,1,1,9,27,3,0,1,0,0,0
 stat,dline,dickb101,1,1,2,27,2,1,0,0,0,0
-stat,dline,lazzt101,1,1,4,27,4,1,0,0,0,0
+stat,dline,lazzt101,1,1,4,27,4,2,0,0,0,0
 stat,dline,gehrl101,1,1,3,27,7,1,0,0,0,0
 stat,dline,dursc101,1,1,7,27,4,1,0,0,0,0
 stat,dline,koenm101,1,1,6,27,3,1,0,0,0,0
@@ -42070,13 +42070,13 @@ stat,bline,earng101,1,9,1,2,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 stat,pline,hudlw101,0,1,13,0,21,7,0,0,0,1,1,1,0,3,0,0,0,0,0
 stat,pline,earng101,1,1,15,0,18,4,0,0,0,0,0,0,0,1,0,0,0,0,0
 stat,dline,jamic101,0,1,7,13,0,0,0,0,0,0
-stat,dline,fonsl101,0,1,3,13,6,0,0,0,0,0
+stat,dline,fonsl101,0,1,3,13,5,0,0,0,0,0
 stat,dline,avere101,0,1,8,13,0,0,0,0,0,0
 stat,dline,sewej101,0,1,5,13,2,2,0,0,0,0
 stat,dline,falkb101,0,1,9,13,0,0,0,0,0,0
 stat,dline,myatg101,0,1,2,13,3,0,0,0,0,0
-stat,dline,lindc104,0,1,4,13,2,1,0,0,0,0
-stat,dline,tavej101,0,1,6,13,0,4,0,0,0,0
+stat,dline,lindc104,0,1,4,13,3,0,0,0,0,0
+stat,dline,tavej101,0,1,6,13,0,5,0,0,0,0
 stat,dline,hudlw101,0,1,1,13,0,1,0,0,0,0
 stat,dline,bishm102,1,1,4,15,0,1,0,0,0,0
 stat,dline,haasm101,1,1,8,15,3,0,0,0,0,0
@@ -43516,7 +43516,7 @@ stat,dline,falkb101,0,1,7,27,2,0,0,0,0,0
 stat,dline,hodaj101,0,1,4,27,3,1,0,1,0,0
 stat,dline,gardr102,0,1,6,27,4,3,0,1,0,0
 stat,dline,sewel101,0,1,2,27,2,2,0,0,0,0
-stat,dline,ferrw101,0,1,1,27,0,4,0,0,0,0
+stat,dline,ferrw101,0,1,1,27,0,3,0,0,0,0
 stat,dline,bishm102,1,1,4,27,3,2,0,0,0,0
 stat,dline,haasm101,1,1,8,27,5,0,0,0,0,0
 stat,dline,cochm101,1,1,2,27,1,2,0,0,0,1
@@ -44346,7 +44346,7 @@ stat,dline,riceh101,0,1,8,24,3,0,1,0,0,0
 stat,dline,gehrc101,0,1,4,24,3,2,0,1,0,0
 stat,dline,heilh101,0,1,9,24,1,0,0,0,0,0
 stat,dline,alexd101,0,1,3,24,8,1,0,2,0,0
-stat,dline,mcmam101,0,1,5,24,0,3,0,1,0,0
+stat,dline,mcmam101,0,1,5,24,0,4,0,1,0,0
 stat,dline,hargp101,0,1,2,24,4,1,0,0,0,0
 stat,dline,wuesy101,0,1,6,24,3,3,0,1,0,0
 stat,dline,sorrv101,0,1,1,18,1,0,0,0,0,0
@@ -44828,7 +44828,7 @@ info,fieldcond,unknown
 info,precip,unknown
 info,sky,unknown
 info,timeofgame,95
-info,attendance,20000
+info,attendance,0
 info,wp,crowg102
 info,lp,shorb102
 info,save,
@@ -45034,7 +45034,7 @@ info,fieldcond,unknown
 info,precip,unknown
 info,sky,unknown
 info,timeofgame,123
-info,attendance,40000
+info,attendance,0
 info,wp,pipgg101
 info,lp,ehmkh101
 info,save,
@@ -47013,7 +47013,7 @@ stat,bline,millr108,1,7,1,2,1,1,0,0,0,0,0,0,0,2,0,0,0,0,0,0
 stat,bline,cronj103,1,8,1,2,1,1,0,0,0,1,1,0,0,1,0,0,0,0,0,0
 stat,bline,walbr101,1,9,1,3,0,2,0,0,0,1,0,0,0,1,0,1,0,0,0,0
 stat,pline,herra101,0,1,21,0,33,8,2,0,0,4,4,7,0,3,0,0,0,0,0
-stat,pline,carro101,0,2,3,0,6,2,0,0,0,1,1,0,0,0,0,0,0,1,1
+stat,pline,carro101,0,2,3,0,6,2,0,0,0,1,0,0,0,0,0,0,0,1,1
 stat,pline,walbr101,1,1,27,0,42,4,2,0,0,4,4,9,0,2,0,0,0,1,0
 stat,dline,johnr102,0,1,9,24,1,1,0,0,0,0
 stat,dline,gehrc101,0,1,4,24,5,2,0,1,0,0
@@ -47050,7 +47050,7 @@ event,sbline,0,riceh101,walbr101,perkc101,5
 event,sbline,1,burng102,herra101,haywr101,6
 line,0,0,0,3,0,0,0,0,1,0
 line,1,0,0,0,1,1,2,0,1
-stat,tline,0,11,5,1,0
+stat,tline,0,11,4,1,0
 stat,tline,1,10,4,0,0
 id,PHA192909200
 version,3
@@ -48440,7 +48440,7 @@ stat,bline,bluel101,1,1,1,4,1,0,0,0,0,0,0,0,0,1,0,2,0,0,0,0
 stat,bline,orouf101,1,2,1,5,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,bline,manuh101,1,3,1,3,0,1,0,0,0,1,0,0,0,2,0,0,0,1,0,0
 stat,bline,schuf101,1,4,1,3,0,2,0,0,0,0,0,0,0,2,0,0,0,0,0,0
-stat,bline,kresr101,1,5,1,4,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+stat,bline,kresr101,1,5,1,4,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0
 stat,bline,mcgob101,1,6,1,4,1,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0
 stat,bline,melis101,1,7,1,4,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,bline,ferrr101,1,8,1,3,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
@@ -58394,7 +58394,7 @@ info,fieldcond,unknown
 info,precip,unknown
 info,sky,unknown
 info,timeofgame,115
-info,attendance,10000
+info,attendance,0
 info,wp,browl101
 info,lp,gastm101
 info,save,
@@ -62031,7 +62031,7 @@ info,fieldcond,unknown
 info,precip,unknown
 info,sky,cloudy
 info,timeofgame,113
-info,attendance,4000
+info,attendance,2000
 info,wp,crowg102
 info,lp,thomm101
 info,save,

@@ -20489,7 +20489,7 @@ start,turnt105,"Terry Turner",1,7,4
 start,smits101,"Syd Smith",1,8,2
 start,younc102,"Cy Young",1,9,1
 stat,bline,hooph101,0,1,1,5,3,2,1,0,0,0,0,0,0,1,0,0,0,0,0,0
-stat,bline,gardl101,0,2,1,3,1,3,0,0,0,1,0,0,1,2,0,0,1,1,0,0
+stat,bline,gardl101,0,2,1,3,1,3,0,0,0,1,0,0,1,2,0,0,1,0,0,0
 stat,bline,speat101,0,3,1,4,2,1,1,0,0,0,0,0,1,1,0,0,0,0,0,0
 stat,bline,lewid101,0,4,1,5,0,1,0,0,0,2,1,0,0,0,0,1,0,0,0,0
 stat,bline,englc103,0,5,1,5,1,2,0,0,0,3,0,0,0,0,0,0,1,0,0,0
@@ -20535,7 +20535,6 @@ stat,dline,kahlg101,1,1,1,20,0,1,0,0,0,0
 stat,phline,eastt101,9,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,phline,lajon101,9,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,phline,fishg101,9,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-event,csline,0,gardl101,younc102,smits101,2
 event,csline,1,birmj101,woodj108,carrb101,2
 event,dpline,0,yerks101,wagnh103,englc103
 event,hpline,1,kahlg101,speat101
@@ -21505,7 +21504,7 @@ line,0,3,0,1,2,1,0,0,1,1
 line,1,1,1,0,0,0,0,0,2,1
 stat,tline,0,7,5,0,0
 stat,tline,1,8,5,1,0
-com,""ej,balln101,P,mullj901,Fair/foul call ""
+com,""ej,balln101,P,mullj901,Fair/foul call""
 id,CLE191108220
 version,3
 info,visteam,BOS
@@ -26112,7 +26111,7 @@ stat,dline,morig101,1,1,5,27,0,3,0,0,0,0
 stat,dline,oleac101,1,1,4,27,2,4,0,0,0,0
 stat,dline,stano101,1,1,2,27,8,2,1,1,0,0
 stat,dline,covit101,1,1,1,6,0,0,0,0,0,0
-stat,dline,workr101,1,1,1,15,0,1,0,0,0,0
+stat,dline,workr101,1,1,1,15,0,0,0,0,0,0
 stat,dline,wille103,1,1,1,6,0,1,0,0,0,0
 stat,phline,mullg102,7,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,prline,schab103,7,1,0,0,0
@@ -30886,15 +30885,15 @@ start,gaind101,"Del Gainer",1,6,3
 start,morig101,"George Moriarty",1,7,5
 start,stano101,"Oscar Stanage",1,8,2
 start,donob101,"Bill Donovan",1,9,1
-stat,bline,butch101,0,1,1,5,0,1,0,0,0,0,1,0,0,0,0,1,0,0,0,0
+stat,bline,butch101,0,1,1,5,0,1,0,0,0,0,1,0,0,0,0,2,0,0,0,0
 stat,bline,olsoi101,0,2,1,4,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0
-stat,bline,jackj101,0,3,1,4,1,1,0,0,0,0,0,0,0,1,0,-1,0,0,0,0
+stat,bline,jackj101,0,3,1,4,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0
 stat,bline,lajon101,0,4,1,5,0,1,1,0,0,1,0,0,0,0,0,1,0,0,1,0
 stat,bline,birmj101,0,5,1,4,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0
-stat,bline,granj104,0,5,2,1,0,0,0,0,0,0,0,0,0,0,0,-1,0,0,0,0
-stat,bline,balln101,0,6,1,5,0,0,0,0,0,0,0,0,0,0,0,-1,1,0,0,0
-stat,bline,turnt105,0,7,1,5,0,0,0,0,0,0,0,0,0,0,0,-1,0,0,0,0
-stat,bline,eastt101,0,8,1,5,0,0,0,0,0,0,0,0,0,0,0,-1,0,0,0,0
+stat,bline,granj104,0,5,2,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+stat,bline,balln101,0,6,1,5,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0
+stat,bline,turnt105,0,7,1,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+stat,bline,eastt101,0,8,1,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,bline,blanf102,0,9,1,5,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 stat,bline,bushd102,1,1,1,3,0,0,0,0,0,0,1,0,1,1,0,-1,0,0,0,0
 stat,bline,cobbt101,1,2,1,6,1,3,0,0,0,0,0,0,0,0,0,-1,3,1,0,0
@@ -34233,7 +34232,7 @@ stat,dline,coomj101,0,1,1,18,0,3,0,0,0,0
 stat,dline,bendc101,0,1,1,9,1,0,0,0,0,0
 stat,dline,danib101,1,1,8,27,3,0,0,0,0,0
 stat,dline,wolth101,1,1,9,27,0,0,0,0,0,0
-stat,dline,hartr102,1,1,5,27,2,3,0,0,0,0
+stat,dline,hartr102,1,1,5,27,2,4,0,0,0,0
 stat,dline,creeb101,1,1,7,27,1,0,0,0,0,0
 stat,dline,knigj102,1,1,6,27,1,1,0,0,0,0
 stat,dline,chash101,1,1,3,27,10,0,0,0,0,0
@@ -42109,7 +42108,7 @@ stat,dline,jameb103,0,1,1,24,0,3,1,0,0,0
 stat,dline,lordb101,1,1,7,27,2,1,0,1,0,0
 stat,dline,oldrr101,1,1,8,27,0,0,0,0,0,0
 stat,dline,colle101,1,1,4,27,1,3,0,1,0,0
-stat,dline,bakef102,1,1,5,27,3,4,0,0,0,0
+stat,dline,bakef102,1,1,5,27,3,4,0,1,0,0
 stat,dline,barrj104,1,1,6,27,1,4,0,2,0,0
 stat,dline,murpd106,1,1,9,27,1,0,0,0,0,0
 stat,dline,mcins101,1,1,3,27,11,1,0,0,0,0
@@ -42121,7 +42120,7 @@ stat,phline,strua102,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,phline,lajon101,9,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 event,csline,0,fishg101,plane101,thomi101,6
 event,csline,0,granj104,plane101,thomi101,9
-event,dpline,1,lordb101,lappj101,colle101,plane101,barrj104,plane101
+event,dpline,1,lordb101,lappj101,colle101,plane101,bakef102,barrj104,plane101
 event,dpline,1,thomi101,barrj104
 event,dpline,0,balln101,stovg101,smits101
 event,hpline,1,morgc102,olsoi101
@@ -51060,8 +51059,8 @@ stat,dline,melop101,1,1,9,12,0,0,0,0,0,0
 stat,dline,lapof101,1,1,4,27,5,7,0,2,0,0
 stat,dline,hogaw101,1,1,7,27,2,0,0,0,0,0
 stat,dline,stepj104,1,1,2,27,4,0,1,0,0,0
-stat,dline,crisd101,1,1,3,6,3,2,0,1,0,0
-stat,dline,crisd101,1,2,1,9,0,0,0,0,0,0
+stat,dline,crisd101,1,1,3,6,3,0,0,1,0,0
+stat,dline,crisd101,1,2,1,9,0,2,0,0,0,0
 stat,dline,georl101,1,1,1,12,1,1,0,0,0,0
 stat,dline,wallb101,1,1,6,27,1,6,0,2,0,0
 stat,dline,nelsr104,1,1,1,6,0,1,0,0,0,0

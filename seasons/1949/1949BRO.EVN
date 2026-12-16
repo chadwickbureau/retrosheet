@@ -78,7 +78,8 @@ play,4,0,marsw101,21,CBBX,S9/L
 play,4,0,coopw102,11,BCX,D7/L.1-3
 play,4,0,kerrb101,01,CX,S8/G.2-H;3-H
 play,4,0,jansl101,32,LBLBBC,K
-play,4,0,rignb101,00,X,S9.1-2;BX1(943)
+play,4,0,rignb101,00,X,S9.1-2;BX2(943)
+com,"Rigney thrown out returning to 1st when Kerr stopped at 2nd"
 play,4,0,lockw101,20,BBX,6
 play,4,1,robij103,22,CBSBX,HR/7
 play,4,1,furic101,30,BBBB,W
@@ -3486,7 +3487,7 @@ play,3,0,steve101,00,X,D7/L.1-H;2-H(UR)
 play,3,0,basgm101,30,BBBB,W
 play,3,0,fitze101,00,,NP
 sub,palie101,"Erv Palica",1,9,1
-play,3,0,fitze101,02,.SFX,4(B)6(1)/LDP
+play,3,0,fitze101,02,.SFX,4(B)6(2)/LDP
 play,3,1,edwab101,22,BCCFFBX,8
 play,3,1,mikse101,01,FX,2/FL/BP
 play,3,1,palie101,22,SFBBC,K
@@ -3826,8 +3827,10 @@ play,5,1,robij103,30,IIII,IW
 play,5,1,hodgg101,12,SBCFX,S8/G.3-H;2-H;1-3;B-2(E8)
 play,5,1,furic101,32,CBBBFC,K
 play,5,1,snidd101,31,BBFBB,W
-play,5,1,campr102,00,3,PO1(E1).3-H(UR);2X3(343)#
-com,"DWS: fielding credit invented"
+play,5,1,campr102,00,3,PO3(E1).3-H(UR);2X3(52464)
+com,"Pitcher made wild pickoff throw to 3rd allowing"
+com,"Robinson to score; Hodges caught in rundown"
+com,"between 2nd and 3rd"
 play,6,0,chesb101,22,.FBSBS,K
 play,6,0,rojes101,00,X,9/L
 play,6,0,castp102,00,X,13
@@ -5754,8 +5757,8 @@ play,5,1,hattj101,02,LCS,K
 play,5,1,reesp101,00,X,S7/G
 play,5,1,hermg101,22,CBCBX,43.1-2
 play,5,1,snidd101,11,CBX,63
-play,6,0,walkh102,32,BBCFBX,D7/L
-play,6,0,lowrp101,10,BX,S8/G.2X3(85)
+play,6,0,walkh102,32,BBCFBX,D8/L78.BX3(85)
+play,6,0,lowrp101,10,BX,S8/G
 play,6,0,hattg101,10,BX,S9/L.1-2
 play,6,0,coopw102,32,BFBFFFBFX,54(1)3/GDP
 play,6,1,robij103,11,CBX,53
@@ -5908,7 +5911,8 @@ play,4,1,olmol101,00,X,S7/G
 play,4,1,browt103,11,FBX,64(1)/FO
 play,4,1,campr102,11,FBX,S7/G.1-2
 play,4,1,newcd101,01,CX,E3/G.1-3;2-H(NR)
-play,4,1,reesp101,01,CX,S9/G.3-H(UR);1X2(94)
+play,4,1,reesp101,01,CX,S9/G.3-H(UR);1X3(94)
+com,"Newcombe rounded 2nd too far"
 play,4,1,cox-b101,00,X,64(1)/FO
 play,5,0,klust101,00,X,S7/L
 play,5,0,adamb103,32,BBBCFFB,W.1-2
@@ -6832,7 +6836,7 @@ play,6,1,hermg101,02,CSX,S8/G.1-3
 play,6,1,snidd101,11,SB,NP
 sub,mccuc101,"Clyde McCullough",0,8,2
 play,6,1,snidd101,12,SB.SS,K
-play,6,1,robij103,01,FX,3(B)2(3)/GDP
+play,6,1,robij103,01,FX,3/G/DP.3XH(32)
 play,7,0,kiner101,22,FBBCX,7
 play,7,0,westw102,00,X,13
 play,7,0,basgm101,32,BCBSFFBX,S1
@@ -7726,8 +7730,10 @@ play,2,1,hodgg101,12,FCBX,53
 play,2,1,hermg101,02,CFX,S9/L
 play,2,1,cox-b101,00,X,S8/G.1-3
 play,2,1,edwab101,10,BX,9
-play,2,1,newcd101,01,SC,OA.1XH(2E5)(UR);3-H(UR)#
-com,"The E5 occurred during an unspecified rundown"
+play,2,1,newcd101,01,SC,OA.3XH(21E5)(UR);1-H(UR)
+com,"$On attempted double steal runner from 3rd escaped"
+com,"rundown when 3bman made wild throw home allowing"
+com,"both runners to score"
 play,2,1,newcd101,12,SCBFX,31
 play,3,0,stane101,21,BFBX,2/FL
 play,3,0,flete101,30,BBBB,W
@@ -8267,9 +8273,10 @@ play,9,1,snidd101,02,CFX,3/G
 play,9,1,robij103,00,X,8/L
 play,9,1,hermg101,02,CCFFFX,D9
 play,9,1,hodgg101,30,BBBB,W
-play,9,1,jorgs101,21,BBCX,S9/L.1-2;2XH(94)#
-com,"Hermanski was retired in an unspecified rundown"
-com,"fielding credit invented; posible missing assists"
+play,9,1,jorgs101,21,BBCX,S9/L.2XH(96252);1-3
+com,"$Hermanski initially headed back to 3rd after rounding"
+com,"it but Hodges was advancing to 3rd so Hermanski tried"
+com,"to score and was tagged out in rundown"
 data,er,donnb101,2
 data,er,rowes101,3
 data,er,konsj101,0
@@ -8517,7 +8524,7 @@ play,4,0,riced101,21,BSBX,63
 play,4,0,glavt101,22,BFBSX,E5/G.2-H(NR)(UR)
 play,4,0,wilkt101,22,SBBFC,K
 play,4,1,robij103,00,X,D9/L
-play,4,1,hodgg101,01,CX,FC6/DP.BX1(63);2X3(35)
+play,4,1,hodgg101,01,CX,53/DP.2X3(36)
 play,4,1,browt103,00,,NP
 sub,rackm101,"Marv Rackley",1,6,11
 play,4,1,rackm101,21,.BFBX,D9/G
@@ -10973,7 +10980,8 @@ start,roe-p101,"Preacher Roe",1,9,1
 play,1,0,rignb101,12,CFFBX,53
 play,1,0,lockw101,21,BFBX,D9
 play,1,0,gords101,22,CBFFBX,8
-play,1,0,thomb105,22,CCBFBX,S8/L.2-3;BX1(83)
+play,1,0,thomb105,22,CCBFBX,S8/L.2-3;BX2(83)
+com,"Bobby Thomson rounded 1st too far"
 play,1,1,reesp101,32,CBBCBB,W
 play,1,1,mikse101,22,FBBFFFX,6
 play,1,1,furic101,00,X,64(1)3/GDP

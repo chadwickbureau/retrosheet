@@ -13592,7 +13592,7 @@ stat,bline,frenc101,1,1,1,3,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 stat,bline,paynf101,1,1,2,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
 stat,bline,zeidr101,1,2,1,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,bline,lordh101,1,3,1,3,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0
-stat,bline,melop101,1,4,1,3,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0
+stat,bline,melop101,1,4,1,3,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 stat,bline,bowsr101,1,5,1,2,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
 stat,bline,chouf101,1,6,1,3,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 stat,bline,colls101,1,7,1,3,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
@@ -13623,7 +13623,6 @@ stat,phline,dougp102,9,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,phline,paynf101,9,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
 event,csline,0,north101,walse101,sullb102,1
 event,csline,1,lordh101,nelsr104,killb101,4
-event,csline,1,melop101,nelsr104,killb101,5
 event,dpline,0,nelsr104,truef101
 event,dpline,0,killb101,corrr101,killb101
 event,dpline,0,stong101,mcdoj102
@@ -30437,15 +30436,15 @@ stat,bline,mcbrg101,0,6,1,2,1,1,0,0,0,0,1,0,0,1,0,-1,0,0,0,0
 stat,bline,ralsd101,0,7,1,4,1,3,1,0,0,0,0,0,0,0,0,-1,0,0,0,0
 stat,bline,ainse101,0,8,1,4,0,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0
 stat,bline,moyee101,0,9,1,3,0,1,0,0,0,2,0,0,0,0,0,-1,0,0,0,0
-stat,bline,joned104,1,1,1,4,0,0,0,0,0,1,0,0,0,0,0,-1,0,0,0,0
-stat,bline,oleac101,1,2,1,4,0,1,0,0,0,1,0,0,0,0,0,-1,0,0,0,0
-stat,bline,cobbt101,1,3,1,4,1,1,0,0,1,1,0,0,0,0,0,-1,0,0,0,0
-stat,bline,craws101,1,4,1,4,0,0,0,0,0,0,0,0,0,0,0,-1,0,0,0,0
-stat,bline,morig101,1,5,1,3,0,0,0,0,0,0,0,0,0,1,0,-1,0,0,0,0
-stat,bline,lathc101,1,6,1,2,1,0,0,0,0,0,0,0,0,2,0,-1,0,1,0,0
-stat,bline,jonet103,1,7,1,2,1,0,0,0,0,0,0,0,0,2,0,-1,0,0,0,0
-stat,bline,schmb102,1,8,1,3,0,0,0,0,0,0,0,0,0,0,0,-1,0,0,0,0
-stat,bline,donob101,1,9,1,2,1,1,0,0,0,0,0,0,0,1,0,-1,0,0,0,0
+stat,bline,joned104,1,1,1,4,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+stat,bline,oleac101,1,2,1,4,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+stat,bline,cobbt101,1,3,1,4,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0
+stat,bline,craws101,1,4,1,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+stat,bline,morig101,1,5,1,3,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+stat,bline,lathc101,1,6,1,2,1,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0
+stat,bline,jonet103,1,7,1,2,1,0,0,0,0,0,0,0,0,2,0,1,0,0,0,0
+stat,bline,schmb102,1,8,1,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+stat,bline,donob101,1,9,1,2,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0
 stat,pline,moyee101,0,1,24,0,34,3,0,0,1,4,1,6,0,1,0,0,0,0,0
 stat,pline,donob101,1,1,27,0,35,9,1,0,0,3,2,2,0,2,1,0,0,1,0
 stat,dline,milac101,0,1,8,24,3,0,0,0,0,0
@@ -30467,7 +30466,6 @@ stat,dline,jonet103,1,1,3,27,5,2,0,1,0,0
 stat,dline,schmb102,1,1,2,27,3,4,0,0,0,0
 stat,dline,donob101,1,1,1,27,2,1,0,0,0,0
 event,csline,0,somej101,donob101,schmb102,1
-event,csline,1,lathc101,moyee101,ainse101,2
 event,csline,0,elbek101,donob101,schmb102,8
 event,csline,0,somej101,donob101,schmb102,8
 event,dpline,1,oleac101,jonet103
@@ -31804,7 +31802,7 @@ stat,bline,colle101,0,3,1,5,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 stat,bline,bakef102,0,4,1,5,2,2,1,0,0,1,0,0,0,0,0,1,1,0,0,0
 stat,bline,davih101,0,5,1,4,1,1,1,0,0,0,1,0,0,0,0,1,0,0,0,0
 stat,bline,murpd106,0,6,1,5,0,2,0,0,0,2,0,0,0,0,0,1,1,0,0,0
-stat,bline,barrj104,0,7,1,5,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0
+stat,bline,barrj104,0,7,1,5,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0
 stat,bline,livip101,0,8,1,4,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 stat,bline,bendc101,0,9,1,4,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,bline,hempc101,1,1,1,5,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
@@ -31838,7 +31836,6 @@ stat,dline,sweej102,1,1,2,33,3,2,0,0,0,1
 stat,dline,quinj102,1,1,1,33,0,10,0,0,0,0
 event,csline,1,knigj102,bendc101,livip101,4
 event,csline,1,austj101,bendc101,livip101,4
-event,csline,0,barrj104,quinj102,sweej102,7
 event,dpline,1,hempc101,austj101
 event,sbline,0,murpd106,quinj102,sweej102,2
 event,sbline,0,hartt102,quinj102,sweej102,3
@@ -45565,7 +45562,7 @@ stat,bline,schwa102,0,7,1,3,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0
 stat,bline,killb101,0,8,1,3,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 stat,bline,bailb101,0,9,1,3,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0
 stat,bline,lordb101,1,1,1,4,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-stat,bline,oldrr101,1,2,1,4,0,1,0,0,0,0,0,0,0,0,0,1,0,1,0,0
+stat,bline,oldrr101,1,2,1,4,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 stat,bline,colle101,1,3,1,3,1,1,0,0,0,0,0,0,0,1,0,0,1,0,0,0
 stat,bline,bakef102,1,4,1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
 stat,bline,mcins101,1,4,2,3,0,2,0,0,0,0,0,0,0,0,0,0,1,1,0,0
@@ -45584,7 +45581,7 @@ stat,dline,hartr102,0,1,5,24,2,1,0,1,0,0
 stat,dline,wallb101,0,1,6,24,1,4,0,0,0,0
 stat,dline,schwa102,0,1,8,24,3,0,0,0,0,0
 stat,dline,killb101,0,1,2,24,2,1,1,0,0,0
-stat,dline,bailb101,0,1,1,24,0,4,1,0,0,0
+stat,dline,bailb101,0,1,1,24,0,3,1,0,0,0
 stat,dline,lordb101,1,1,7,27,3,0,0,0,0,0
 stat,dline,oldrr101,1,1,8,27,1,0,0,0,0,0
 stat,dline,colle101,1,1,4,27,3,1,0,1,0,0
@@ -45596,7 +45593,6 @@ stat,dline,barrj104,1,1,6,27,2,2,0,0,0,0
 stat,dline,thomi101,1,1,2,27,11,2,0,1,0,0
 stat,dline,bendc101,1,1,1,27,0,0,0,0,0,0
 event,csline,1,mcins101,bailb101,killb101,3
-event,csline,1,oldrr101,bailb101,killb101,7
 event,csline,0,schwa102,bendc101,thomi101,8
 event,dpline,0,hartr102,truef101,newnp101
 event,dpline,1,thomi101,colle101

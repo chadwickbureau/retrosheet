@@ -3890,7 +3890,7 @@ stat,dline,litwd101,0,1,7,30,4,0,0,0,0,0
 stat,dline,coopw102,0,1,2,30,9,1,0,0,0,0
 stat,dline,kurow101,0,1,5,30,0,1,0,0,0,0
 stat,dline,sandr102,0,1,3,18,5,0,0,0,0,0
-stat,dline,hoppj102,0,1,3,12,1,1,0,1,0,0
+stat,dline,hoppj102,0,1,3,12,1,2,0,1,0,0
 stat,dline,marim101,0,1,6,30,4,2,0,1,0,0
 stat,dline,pollh101,0,1,1,30,0,0,0,0,0,0
 stat,dline,vauga101,1,1,5,30,4,2,0,0,0,0
@@ -5544,13 +5544,13 @@ stat,dline,freyl101,0,1,4,27,2,6,0,2,0,0
 stat,dline,crabe101,0,1,9,27,2,1,0,0,0,0
 stat,dline,haasb102,0,1,8,24,0,0,0,0,0,0
 stat,dline,willw101,0,1,6,3,0,0,0,0,0,0
-stat,dline,mccof101,0,1,3,27,12,0,0,3,0,0
-stat,dline,tipte101,0,1,7,27,2,1,0,1,0,0
+stat,dline,mccof101,0,1,3,27,11,0,0,3,0,0
+stat,dline,tipte101,0,1,7,27,2,0,0,0,0,0
 stat,dline,mesns101,0,1,5,27,0,0,0,0,0,0
 stat,dline,mille104,0,1,6,24,2,4,0,1,0,0
 stat,dline,clayd101,0,1,8,3,0,0,0,0,0,0
 stat,dline,muelr101,0,1,2,27,7,0,0,0,0,0
-stat,dline,waltb102,0,1,1,24,0,3,0,0,0,0
+stat,dline,waltb102,0,1,1,24,1,3,0,1,0,0
 stat,dline,shouc101,0,1,1,3,0,0,0,0,0,0
 stat,dline,walkd101,1,1,9,27,1,0,0,0,0,0
 stat,dline,vauga101,1,1,5,12,0,3,0,1,0,0
@@ -5572,7 +5572,7 @@ stat,prline,coonj101,9,1,0,0,0
 event,dpline,0,freyl101,mccof101
 event,dpline,1,hermg101,vauga101,galaa101,barkr101
 event,dpline,0,mille104,freyl101,mccof101
-event,dpline,0,tipte101,mccof101
+event,dpline,0,waltb102,mccof101
 event,hpline,1,lohrb101,mccof101
 event,sbline,0,mille104,lohrb101,owenm101,9
 event,sbline,0,freyl101,lohrb101,owenm101,9
@@ -5847,7 +5847,7 @@ stat,bline,garmd101,0,9,3,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 stat,bline,white103,0,9,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,bline,odeak101,0,9,5,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,bline,bordf101,1,1,1,5,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0
-stat,bline,vauga101,1,2,1,4,0,2,0,0,0,1,0,0,0,0,0,0,1,0,0,0
+stat,bline,vauga101,1,2,1,4,0,2,0,0,0,1,0,0,0,0,0,0,1,1,0,0
 stat,bline,olmol101,1,3,1,4,2,2,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 stat,bline,galaa101,1,4,1,3,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
 stat,bline,hermb101,1,5,1,4,1,2,0,0,0,1,0,0,0,0,0,0,0,0,0,0
@@ -5881,6 +5881,7 @@ stat,dline,bragb101,1,1,2,27,5,0,0,0,0,0
 stat,dline,wyatw101,1,1,1,27,2,2,0,0,0,0
 stat,phline,garmd101,7,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 stat,phline,odeak101,9,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+event,csline,1,vauga101,coopm101,coopw102,5
 event,dpline,0,kurow101,sandr102
 event,dpline,0,marim101,sandr102
 event,dpline,0,kurow101,kleil101,sandr102
@@ -5967,7 +5968,7 @@ stat,dline,hoppj102,0,1,7,27,1,0,0,0,0,0
 stat,dline,marim101,0,1,6,27,2,6,0,2,0,0
 stat,dline,braza101,0,1,1,27,0,2,0,0,0,0
 stat,dline,bordf101,1,1,5,27,0,3,0,0,0,0
-stat,dline,hermb101,1,1,4,27,6,4,1,0,0,0
+stat,dline,hermb101,1,1,4,27,6,3,1,0,0,0
 stat,dline,schuh101,1,1,3,27,7,3,0,0,0,0
 stat,dline,olmol101,1,1,8,27,4,0,0,0,0,0
 stat,dline,galaa101,1,1,7,27,1,0,0,0,0,0
@@ -7119,7 +7120,7 @@ stat,dline,ruckj101,0,1,8,24,2,0,0,0,0,0
 stat,dline,medwj101,0,1,7,24,0,0,0,0,0,0
 stat,dline,lombe101,0,1,2,24,4,2,0,1,0,1
 stat,dline,gords101,0,1,3,24,13,0,0,2,0,0
-stat,dline,meadc101,0,1,9,24,1,1,0,1,0,0
+stat,dline,meadc101,0,1,9,24,1,0,0,1,0,0
 stat,dline,jurgb101,0,1,5,24,0,0,0,0,0,0
 stat,dline,chask101,0,1,1,10,0,0,0,0,0,0
 stat,dline,allej102,0,1,1,8,0,2,0,0,0,0
@@ -8827,7 +8828,7 @@ stat,dline,holmt101,1,1,8,30,3,0,0,0,0,0
 stat,dline,joose101,1,1,4,30,3,7,0,0,0,0
 stat,dline,workc101,1,1,9,30,2,1,0,1,0,0
 stat,dline,rossc103,1,1,7,30,2,0,1,0,0,0
-stat,dline,mccaj104,1,1,3,30,18,2,0,1,0,0
+stat,dline,mccaj104,1,1,3,30,18,3,0,1,0,0
 stat,dline,klutc101,1,1,2,30,2,1,0,1,0,0
 stat,dline,burnj101,1,1,5,30,0,2,0,0,0,0
 stat,dline,wietw101,1,1,6,30,0,7,0,1,0,0
@@ -11507,7 +11508,7 @@ start,javea101,"Al Javery",1,9,1
 stat,bline,freyl101,0,1,1,3,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0
 stat,bline,marsm102,0,2,1,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,bline,walkg101,0,3,1,4,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-stat,bline,mccof101,0,4,1,3,0,0,0,0,0,0,0,0,0,1,0,1,0,0,1,0
+stat,bline,mccof101,0,4,1,3,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0
 stat,bline,tipte101,0,5,1,4,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 stat,bline,mille104,0,6,1,4,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,bline,mesns101,0,7,1,4,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -16316,7 +16317,7 @@ stat,bline,hacks101,1,1,1,4,0,0,0,0,0,0,0,0,0,2,0,1,0,2,0,0
 stat,bline,stane101,1,2,1,3,0,1,0,0,0,0,0,0,0,3,0,1,0,0,0,0
 stat,bline,nichb101,1,3,1,6,0,3,0,0,0,0,0,0,0,0,0,2,0,0,0,0
 stat,bline,dalld101,1,4,1,5,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0
-stat,bline,beckh102,1,5,1,6,1,3,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+stat,bline,beckh102,1,5,1,6,1,3,0,0,0,0,0,0,0,0,0,0,0,1,1,0
 stat,bline,lowrp101,1,6,1,6,1,2,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 stat,bline,merul101,1,7,1,4,0,0,0,0,0,0,1,0,0,1,1,0,0,0,0,0
 stat,bline,hernc101,1,8,1,6,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0
@@ -16327,7 +16328,7 @@ stat,dline,browj107,0,1,4,40,3,7,0,1,0,0
 stat,dline,garmd101,0,1,9,40,0,1,0,0,0,0
 stat,dline,musis101,0,1,7,40,3,0,1,0,0,0
 stat,dline,sandr102,0,1,3,40,16,2,0,1,0,0
-stat,dline,odeak101,0,1,2,24,4,2,0,1,0,0
+stat,dline,odeak101,0,1,2,24,4,3,0,1,0,0
 stat,dline,coopw102,0,1,2,16,2,0,0,0,0,0
 stat,dline,walkh102,0,1,8,40,4,0,0,0,0,0
 stat,dline,kurow101,0,1,5,40,2,2,0,0,0,0
@@ -16344,6 +16345,7 @@ stat,dline,hernc101,1,1,2,42,3,2,0,1,0,0
 stat,dline,passc101,1,1,1,42,4,3,0,1,0,0
 stat,prline,adamb101,9,0,0,0,0
 event,csline,1,hacks101,lanim101,odeak101,3
+event,csline,1,beckh102,lanim101,odeak101,4
 event,csline,1,hacks101,lanim101,odeak101,5
 event,csline,0,musis101,passc101,hernc101,6
 event,dpline,0,odeak101,kleil101
@@ -35781,7 +35783,7 @@ stat,bline,hacks101,0,1,1,5,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,bline,stane101,0,2,1,5,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,bline,cavap101,0,3,1,4,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
 stat,bline,nichb101,0,4,1,4,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
-stat,bline,novil101,0,5,1,4,0,4,0,0,0,2,0,0,0,0,0,0,0,0,0,0
+stat,bline,novil101,0,5,1,4,0,4,0,0,0,2,0,0,0,0,0,0,0,1,0,0
 stat,bline,lowrp101,0,6,1,4,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,bline,mccuc101,0,7,1,4,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0
 stat,bline,merul101,0,8,1,3,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
@@ -35792,9 +35794,9 @@ stat,bline,ruckj101,1,3,1,5,1,2,1,0,1,2,0,0,0,0,0,0,0,0,0,0
 stat,bline,ott-m101,1,4,1,5,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0
 stat,bline,lombe101,1,5,1,4,1,2,0,0,1,1,0,0,0,1,1,1,0,0,0,0
 stat,bline,gords101,1,6,1,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
-stat,bline,maynb101,1,7,1,3,1,2,0,0,1,1,0,0,0,1,0,0,0,0,0,0
+stat,bline,maynb101,1,7,1,3,1,2,0,0,1,1,0,0,0,1,0,0,0,1,0,0
 stat,bline,orenj101,1,8,1,4,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
-stat,bline,meltc101,1,9,1,4,0,1,0,0,0,0,0,0,0,0,0,2,0,1,0,0
+stat,bline,meltc101,1,9,1,4,0,1,0,0,0,0,0,0,0,0,0,2,0,0,0,0
 stat,pline,derrp101,0,1,29,0,41,12,2,0,3,4,4,2,1,5,0,0,0,0,0
 stat,pline,meltc101,1,1,30,0,40,7,0,0,1,3,1,2,0,0,0,0,0,1,0
 stat,dline,hacks101,0,1,5,29,3,4,0,0,0,0
@@ -35815,7 +35817,8 @@ stat,dline,gords101,1,1,5,30,1,3,0,0,0,0
 stat,dline,maynb101,1,1,7,30,1,0,0,0,0,0
 stat,dline,orenj101,1,1,3,30,15,2,0,0,0,0
 stat,dline,meltc101,1,1,1,30,1,3,0,0,0,0
-event,csline,1,meltc101,derrp101,mccuc101,9
+event,csline,0,novil101,meltc101,lombe101,3
+event,csline,1,maynb101,derrp101,mccuc101,6
 event,dpline,0,stane101,merul101,cavap101
 event,hrline,1,maynb101,derrp101,4,0,0
 event,hrline,1,ruckj101,derrp101,5,1,0
@@ -36608,7 +36611,7 @@ stat,bline,sandr102,0,6,1,4,1,1,0,0,0,1,0,0,0,1,0,1,0,0,0,0
 stat,bline,hoppj102,0,7,1,4,1,2,1,0,0,0,0,0,0,1,0,0,0,0,0,0
 stat,bline,marim101,0,8,1,3,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0
 stat,bline,fallg101,0,8,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-stat,bline,mungr101,0,9,1,5,0,0,0,0,0,0,0,0,0,0,0,2,0,0,1,0
+stat,bline,mungr101,0,9,1,5,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0
 stat,bline,bartd101,1,1,1,5,0,1,0,0,0,0,0,0,0,0,0,2,0,0,0,0
 stat,bline,witem101,1,2,1,4,1,4,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,bline,ruckj101,1,3,1,2,0,1,0,0,0,0,0,0,0,2,0,0,0,0,0,0
@@ -37452,7 +37455,7 @@ stat,bline,obrit103,0,5,1,5,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,bline,flete101,0,6,1,4,1,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,bline,dimav101,0,7,1,3,1,1,0,0,1,3,0,0,0,1,0,1,0,0,0,0
 stat,bline,lopea102,0,8,1,3,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0
-stat,bline,hebew101,0,9,1,4,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0
+stat,bline,hebew101,0,9,1,4,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 stat,bline,bartd101,1,1,1,3,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0
 stat,bline,witem101,1,2,1,4,0,2,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 stat,bline,ruckj101,1,3,1,4,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -42210,7 +42213,7 @@ start,livim101,"Mickey Livingston",1,8,2
 start,kimbn101,"Newt Kimball",1,9,1
 stat,bline,vauga101,0,1,1,3,1,1,0,0,0,1,0,0,0,2,0,0,0,0,0,0
 stat,bline,wanep101,0,2,1,4,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
-stat,bline,camid102,0,3,1,4,0,1,1,0,0,1,0,0,0,1,0,1,0,0,0,0
+stat,bline,camid102,0,3,1,4,0,1,1,0,0,1,0,0,0,1,0,1,0,0,1,0
 stat,bline,walkd101,0,4,1,4,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0
 stat,bline,hermb101,0,5,1,4,2,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0
 stat,bline,galaa101,0,6,1,4,3,3,0,0,0,0,0,0,0,1,1,0,0,0,0,0
@@ -43970,7 +43973,7 @@ stat,dline,mille104,0,1,6,24,2,4,0,2,0,0
 stat,dline,haasb102,0,1,3,24,10,1,0,3,0,0
 stat,dline,lakea101,0,1,2,24,1,2,0,1,0,0
 stat,dline,starr101,0,1,1,24,0,0,0,0,0,0
-stat,dline,murtd101,1,1,4,24,7,2,0,0,0,0
+stat,dline,murtd101,1,1,4,24,7,3,0,0,0,0
 stat,dline,nortr101,1,1,9,24,1,0,0,0,0,0
 stat,dline,tripc101,1,1,7,24,3,0,0,0,0,0
 stat,dline,wasdj101,1,1,3,24,6,1,1,0,0,0
@@ -55906,7 +55909,7 @@ stat,bline,stonr101,0,9,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,bline,muelr101,0,9,5,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 stat,bline,browj107,1,1,1,3,1,1,0,0,0,0,0,0,0,1,0,1,0,0,0,0
 stat,bline,garmd101,1,2,1,4,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-stat,bline,musis101,1,3,1,4,1,2,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+stat,bline,musis101,1,3,1,4,1,2,1,0,0,1,0,0,0,0,0,0,0,1,0,0
 stat,bline,sandr102,1,4,1,4,1,2,2,0,0,1,0,0,0,0,0,0,0,0,0,0
 stat,bline,odeak101,1,5,1,4,1,2,1,0,0,2,0,0,0,0,0,0,0,0,0,0
 stat,bline,walkh102,1,6,1,3,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
@@ -55918,15 +55921,15 @@ stat,pline,shouc101,0,2,19,0,23,4,0,0,0,2,2,1,0,4,0,0,0,0,0
 stat,pline,stonr101,0,3,3,0,4,1,1,0,0,0,0,0,0,1,0,0,0,0,0
 stat,pline,pollh101,1,1,27,0,36,7,1,2,0,3,3,2,0,3,0,0,0,0,0
 stat,dline,freyl101,0,1,4,24,2,1,0,0,0,0
-stat,dline,mille104,0,1,6,24,4,0,0,0,0,0
+stat,dline,mille104,0,1,6,24,4,1,0,0,0,0
 stat,dline,kellf103,0,1,9,24,2,0,0,0,0,0
-stat,dline,mccof101,0,1,3,24,5,0,0,1,0,0
+stat,dline,mccof101,0,1,3,24,5,1,0,1,0,0
 stat,dline,walkg101,0,1,8,24,0,0,0,0,0,0
-stat,dline,haasb102,0,1,5,24,5,1,1,1,0,0
+stat,dline,haasb102,0,1,5,24,5,2,1,1,0,0
 stat,dline,tipte101,0,1,7,24,1,0,0,0,0,0
-stat,dline,depht101,0,1,2,24,5,0,0,0,0,0
+stat,dline,depht101,0,1,2,24,5,1,0,0,0,0
 stat,dline,ridde101,0,1,1,2,0,0,0,0,0,0
-stat,dline,shouc101,0,1,1,19,0,0,0,0,0,0
+stat,dline,shouc101,0,1,1,19,0,1,0,0,0,0
 stat,dline,stonr101,0,1,1,3,0,0,0,0,0,0
 stat,dline,browj107,1,1,4,27,2,1,0,0,0,0
 stat,dline,garmd101,1,1,9,27,2,0,0,0,0,0
@@ -55940,6 +55943,7 @@ stat,dline,pollh101,1,1,1,27,0,0,0,0,0,0
 stat,phline,brewc101,8,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 stat,phline,mesns101,9,0,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0
 stat,phline,muelr101,9,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+event,csline,1,musis101,shouc101,depht101,2
 event,dpline,0,haasb102,mccof101
 line,0,0,0,0,0,1,0,0,0,2
 line,1,4,2,0,0,0,0,0,0

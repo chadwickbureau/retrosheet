@@ -5481,16 +5481,16 @@ info,umphome,steld901
 info,ump1b,froeb901
 info,ump2b,davib902
 info,ump3b,kiblj901
-info,scorer,"Stephenson"
-info,inputter,"WS Larkin"
+info,scorer,"Stephenson + Wigley from tv"
+info,inputter,"WS Larkin + Wigley from tv"
 info,howscored,unknown
-info,pitches,none
-info,temp,0
+info,pitches,pitches
+info,temp,75
 info,winddir,unknown
-info,windspeed,-1
-info,fieldcond,unknown
-info,precip,unknown
-info,sky,unknown
+info,windspeed,0
+info,fieldcond,dry
+info,precip,none
+info,sky,dome
 info,timeofgame,167
 info,attendance,12243
 info,wp,dedmj001
@@ -5515,114 +5515,114 @@ start,bassk001,"Kevin Bass",1,6,8
 start,garnp001,"Phil Garner",1,7,5
 start,bailm001,"Mark Bailey",1,8,2
 start,scotm001,"Mike Scott",1,9,1
-play,1,0,washc001,,,K
-play,1,0,ramir001,,,S
-play,1,0,murpd001,,,64(1)3/GDP
-play,1,1,dorab001,,,S
-play,1,1,reync001,,,7
-play,1,1,walld001,,,53.1-2
-play,1,1,cruzj001,,,S.2-3
-play,1,1,mumpj001,,,53
-play,2,0,hornb001,,,HR
-play,2,0,harpt001,,,9
-play,2,0,oberk001,,,8
-play,2,0,hubbg001,,,8
-play,2,1,bassk001,,,K
-play,2,1,garnp001,,,D
-play,2,1,bailm001,,,S.2-3
-play,2,1,scotm001,,,K
-play,2,1,dorab001,,,W.1-2
-play,2,1,reync001,,,S.3-H;2-3;1-2
-play,2,1,walld001,,,8
-play,3,0,owenl001,,,9
-play,3,0,perep001,,,K
-play,3,0,washc001,,,43
-play,3,1,cruzj001,,,K
-play,3,1,mumpj001,,,7
-play,3,1,bassk001,,,2/FL
-play,4,0,ramir001,,,63
-play,4,0,murpd001,,,K
-play,4,0,hornb001,,,8
-play,4,1,garnp001,,,NP
+play,1,0,washc001,12,BFCC,K/C
+play,1,0,ramir001,00,X,S9/L9L
+play,1,0,murpd001,00,X,64(1)3/GDP/G6
+play,1,1,dorab001,00,X,S9/L89
+play,1,1,reync001,11,CBX,7/F7L
+play,1,1,walld001,00,>X,53/G5.1-2
+play,1,1,cruzj001,10,B>X,S6/G6.2-3
+play,1,1,mumpj001,12,BCFX,53/G56
+play,2,0,hornb001,11,BFX,HR/F7D
+play,2,0,harpt001,10,BX,9/F89D
+play,2,0,oberk001,32,BBBCFX,8/F8D
+play,2,0,hubbg001,11,FBX,8/F8XD
+play,2,1,bassk001,22,FSFBFBS,K
+play,2,1,garnp001,21,BBCX,D8/F78XD
+play,2,1,bailm001,00,X,S6/G6M.2-3
+play,2,1,scotm001,32,BF*B>LBC,K/C
+play,2,1,dorab001,30,BBBB,W.1-2
+play,2,1,reync001,12,SFBX,S9/L9.3-H;2-3;1-2
+play,2,1,walld001,10,BX,8/F8XD
+play,3,0,owenl001,01,FX,9/F89D
+play,3,0,perep001,22,BBCCS,K
+play,3,0,washc001,12,BFCFX,43/G4
+play,3,1,cruzj001,22,BFSBS,K
+play,3,1,mumpj001,22,BSSBX,7/F7
+play,3,1,bassk001,21,CBBX,2/FL/P2F
+play,4,0,ramir001,11,BCX,63/G6
+play,4,0,murpd001,12,CFBS,K
+play,4,0,hornb001,02,FSX,8/F8XD
+play,4,1,garnp001,00,,NP
 sub,shies001,"Steve Shields",0,9,1
-play,4,1,garnp001,,,63
-play,4,1,bailm001,,,43
-play,4,1,scotm001,,,W
-play,4,1,dorab001,,,SB2
-play,4,1,dorab001,,,W
-play,4,1,reync001,,,8
-play,5,0,harpt001,,,53
-play,5,0,oberk001,,,S
-play,5,0,hubbg001,,,CS2(26)
-play,5,0,hubbg001,,,K
-play,5,1,walld001,,,63
-play,5,1,cruzj001,,,31
-play,5,1,mumpj001,,,63
-play,6,0,owenl001,,,8
-play,6,0,shies001,,,NP
+play,4,1,garnp001,10,.BX,63/G6M
+play,4,1,bailm001,21,BCBX,43/G4
+play,4,1,scotm001,32,CBCBFBFFFB,W
+play,4,1,dorab001,11,FBB,SB2
+play,4,1,dorab001,31,FBB.BB,W
+play,4,1,reync001,21,CBBX,8/F8D
+play,5,0,harpt001,00,X,53/G5
+play,5,0,oberk001,12,CBSX,S8/G4M
+play,5,0,hubbg001,11,FBS,CS2(26)
+play,5,0,hubbg001,22,FBS.BS,K
+play,5,1,walld001,02,CLFX,63/G6
+play,5,1,cruzj001,31,BBBCX,31/G34
+play,5,1,mumpj001,01,SX,63/G6
+play,6,0,owenl001,01,FX,8/F8
+play,6,0,shies001,00,,NP
 sub,perrg001,"Gerald Perry",0,9,11
-play,6,0,perrg001,,,4
-play,6,0,washc001,,,43
-play,6,1,bassk001,,,NP
+play,6,0,perrg001,32,.SBBBFX,4/P4
+play,6,0,washc001,00,X,43/G4
+play,6,1,bassk001,00,,NP
 sub,campr001,"Rick Camp",0,9,1
-play,6,1,bassk001,,,43
-play,6,1,garnp001,,,7
-play,6,1,bailm001,,,W
-play,6,1,scotm001,,,64(1)/FO/G
-play,7,0,ramir001,,,4/FL
-play,7,0,murpd001,,,43
-play,7,0,hornb001,,,43
-play,7,1,dorab001,,,43
-play,7,1,reync001,,,43
-play,7,1,walld001,,,43
-play,8,0,harpt001,,,43
-play,8,0,oberk001,,,W
-play,8,0,hubbg001,,,8
-play,8,0,owenl001,,,64(1)/FO/G
-play,8,1,cruzj001,,,S
-play,8,1,mumpj001,,,46(1)3/GDP
-play,8,1,bassk001,,,9/FL
-play,9,0,campr001,,,NP
+play,6,1,bassk001,32,.CBBBSX,43/G4
+play,6,1,garnp001,21,BSBX,7/F78D
+play,6,1,bailm001,32,BBBCCFB,W
+play,6,1,scotm001,00,X,64(1)/FO/G56D
+play,7,0,ramir001,21,BFBX,4/FL/P3DF
+play,7,0,murpd001,11,FBX,43/G4
+play,7,0,hornb001,11,FBX,43/G4M
+play,7,1,dorab001,21,BBCX,43/G4
+play,7,1,reync001,10,BX,43/G34
+play,7,1,walld001,11,FBX,43/G34
+play,8,0,harpt001,02,CSX,43/G34
+play,8,0,oberk001,31,BBBCB,W
+play,8,0,hubbg001,11,CB1X,8/F8S
+play,8,0,owenl001,11,CB1X,64(1)/FO/G6M
+play,8,1,cruzj001,01,CX,S9/L9L
+play,8,1,mumpj001,11,BM11X,46(1)3/GDP/G4
+play,8,1,bassk001,22,CBFBX,9/FL/F9LF
+play,9,0,campr001,00,,NP
 sub,chamc001,"Chris Chambliss",0,9,11
-play,9,0,chamc001,,,43
-play,9,0,washc001,,,13
-play,9,0,ramir001,,,63
-play,9,1,garnp001,,,NP
+play,9,0,chamc001,01,.FX,43/G34
+play,9,0,washc001,10,BX,13/G13
+play,9,0,ramir001,21,BBCX,63/G6
+play,9,1,garnp001,00,,NP
 sub,dedmj001,"Jeff Dedmon",0,9,1
-play,9,1,garnp001,,,S
-play,9,1,bailm001,,,2/FL
-play,9,1,scotm001,,,NP
+play,9,1,garnp001,00,.X,S6/G56D
+play,9,1,bailm001,10,1BX,2/FL/BP/P2F
+play,9,1,scotm001,00,,NP
 sub,spilh001,"Harry Spilman",1,9,11
-play,9,1,spilh001,,,16(1)3/GDP
-play,10,0,murpd001,,,NP
+play,9,1,spilh001,00,.111X,16(1)3/GDP/G1
+play,10,0,murpd001,00,,NP
 sub,smitd001,"Dave Smith",1,9,1
-play,10,0,murpd001,,,W
-play,10,0,hornb001,,,8.1-2
-play,10,0,harpt001,,,W
-play,10,0,oberk001,,,7(B)764(2)/DP
-play,10,1,dorab001,,,K
-play,10,1,reync001,,,W
-play,10,1,walld001,,,31.1-2
-play,10,1,cruzj001,,,I
-play,10,1,mumpj001,,,43
-play,11,0,hubbg001,,,S
-play,11,0,owenl001,,,2/FL
-play,11,0,dedmj001,,,NP
+play,10,0,murpd001,32,.FBBBSB,W
+play,10,0,hornb001,11,1L1B1X,8/F8XD.1-2
+play,10,0,harpt001,30,BBBB,W
+play,10,0,oberk001,32,BBFFBFX,7(B)764(2)/DP/F78
+play,10,1,dorab001,22,BBCSS,K
+play,10,1,reync001,32,CSBBFBFB,W
+play,10,1,walld001,00,X,31/G34S.1-2
+play,10,1,cruzj001,30,IIII,I
+play,10,1,mumpj001,22,BBCSX,43/G34
+play,11,0,hubbg001,00,X,S7/G56
+play,11,0,owenl001,10,BX,2/FL/BP/P23F
+play,11,0,dedmj001,00,,NP
 sub,halla001,"Albert Hall",0,9,11
-play,11,0,halla001,,,T.1-H
-play,11,0,washc001,,,NP
+play,11,0,halla001,32,.B1BC1CFBX,T9/F89XD.1-H
+play,11,0,washc001,00,,NP
 sub,calhj001,"Jeff Calhoun",1,5,1
-play,11,0,washc001,,,NP
+play,11,0,washc001,00,.,NP
 sub,bassk001,"Kevin Bass",1,6,9
-play,11,0,washc001,,,NP
+play,11,0,washc001,00,..,NP
 sub,jonec001,"Chris Jones",1,9,8
-play,11,0,washc001,,,8/SF.3-H
-play,11,0,ramir001,,,K
-play,11,1,bassk001,,,NP
+play,11,0,washc001,00,...X,8/SF/F8D.3-H
+play,11,0,ramir001,12,BCFS,K
+play,11,1,bassk001,00,,NP
 sub,suttb001,"Bruce Sutter",0,9,1
-play,11,1,bassk001,,,S
-play,11,1,garnp001,,,64(1)3/GDP
-play,11,1,bailm001,,,K
+play,11,1,bassk001,12,.CCFBX,S9/L9
+play,11,1,garnp001,02,CFX,64(1)3/GDP/G6
+play,11,1,bailm001,32,BCBBCFS,K
 data,er,perep001,1
 data,er,shies001,0
 data,er,campr001,0
@@ -9480,9 +9480,9 @@ play,7,0,loped001,,,NP
 sub,smitd001,"Dave Smith",1,8,1
 play,7,0,loped001,,,NP
 sub,bailm001,"Mark Bailey",1,9,2
-play,7,0,loped001,,,POCS2(E1).1-1#
-play,7,0,loped001,,,OA.1X3(35)#
-com,"DWS: the previous two records are really one play"
+play,7,0,loped001,,,POCS2(E1)
+play,7,0,loped001,,,OA.2X3(35)
+com,"$Continuation of previous play"
 play,7,0,loped001,,,K
 play,7,1,bailm001,,,NP
 sub,merir001,"Ron Meridith",0,8,1
@@ -10517,7 +10517,7 @@ play,7,1,davig001,,,K
 play,7,1,pankj001,,,53
 play,8,0,gladd001,,,S
 play,8,0,trilm001,,,9
-play,8,0,deerr001,,,D7.1-H(E7)(NR);B-2
+play,8,0,deerr001,,,D7.1-H(E7)(NR)
 play,8,0,dried001,,,31.2-3
 play,8,0,wellb001,,,63
 play,8,1,mizej001,,,9
