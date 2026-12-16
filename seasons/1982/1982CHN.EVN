@@ -5039,20 +5039,20 @@ info,hometeam,CHN
 info,site,CHI11
 info,date,1982/06/20
 info,number,0
-info,starttime,0:00PM
+info,starttime,1:07PM
 info,daynight,day
 info,usedh,false
 info,umphome,marsr901
 info,ump1b,weyel901
 info,ump2b,wendh901
 info,ump3b,harrl901
-info,scorer,"Cubs"
-info,inputter,"Alan Boodman"
+info,scorer,"Cubs + Wigley from tv"
+info,inputter,"Alan Boodman + Wigley from tv"
 info,inputtime,1994/08/29 2:41PM
-info,howscored,unknown
-info,pitches,none
+info,howscored,tv
+info,pitches,pitches
 info,temp,70
-info,winddir,unknown
+info,winddir,tocf
 info,windspeed,18
 info,fieldcond,unknown
 info,precip,unknown
@@ -5081,100 +5081,102 @@ start,johnj002,"Jay Johnstone",1,6,9
 start,davij001,"Jody Davis",1,7,2
 start,bowal001,"Larry Bowa",1,8,6
 start,birdd101,"Doug Bird",1,9,1
-play,1,0,raint001,??,,63
-play,1,0,gatem101,??,,7
-play,1,0,dawsa001,??,,K
-play,1,1,willb101,??,,3/G
-play,1,1,sandr001,??,,D
-play,1,1,buckb001,??,,PO2(E2).2-3
-play,1,1,buckb001,??,,7
-play,1,1,durhl001,??,,W
-play,1,1,morek001,??,,4/P
-play,2,0,oliva001,??,,S
-play,2,0,cartg001,??,,5/FL
-play,2,0,cromw101,??,,S.1-3
-play,2,0,wallt001,??,,64(1)/FO.3-H
-play,2,0,speic001,??,,9
-play,2,1,johnj002,??,,8
-play,2,1,davij001,??,,S
-play,2,1,bowal001,??,,6/P
-play,2,1,birdd101,??,,K
-play,3,0,sands001,??,,D
-play,3,0,raint001,??,,13
-play,3,0,gatem101,??,,6/P
-play,3,0,dawsa001,??,,S.2-H
-play,3,0,oliva001,??,,HR.1-H
-play,3,0,cartg001,??,,D
-play,3,0,cromw101,??,,43
-play,3,1,willb101,??,,43
-play,3,1,sandr001,??,,S
-play,3,1,buckb001,??,,HR.1-H
-play,3,1,durhl001,??,,K
-play,3,1,morek001,??,,7
-play,4,0,wallt001,??,,9
-play,4,0,speic001,??,,43
-play,4,0,sands001,??,,8
-play,4,1,johnj002,??,,3/FL
-play,4,1,davij001,??,,53
-play,4,1,bowal001,??,,43
-play,5,0,raint001,??,,43
-play,5,0,gatem101,??,,T
-play,5,0,dawsa001,??,,E6.3-H(RBI)
-play,5,0,oliva001,??,,SB2
-play,5,0,oliva001,??,,S.2-H(UR)
-play,5,0,cartg001,??,,NP
+play,1,0,raint001,22,BCBFX,63/G6M
+play,1,0,gatem101,01,FX,7/F7
+play,1,0,dawsa001,02,FFS,K
+play,1,1,willb101,10,BX,3/G3
+play,1,1,sandr001,20,BBX,D9/F9DW
+play,1,1,buckb001,20,BBX,7
+play,1,1,durhl001,21,CBBN,OA.2-3(E2/TH)
+com,"$Carter returned the ball to Sanderson while pitcher had"
+com,"his back turned to home plate"
+play,1,1,durhl001,32,CBBN.FFFFBB,W
+play,1,1,morek001,21,BFBX,4/P4D
+play,2,0,oliva001,00,X,S7/P7LS
+play,2,0,cartg001,21,1BFBX,5/FL/P7LSF
+play,2,0,cromw101,20,1BB>X,S9/L9S.1-3
+play,2,0,wallt001,12,BCFX,64(1)/FO/G6.3-H
+play,2,0,speic001,00,X,9/F9D
+play,2,1,johnj002,32,CBFBBX,8/P8
+play,2,1,davij001,21,BBSX,S8/G6M
+play,2,1,bowal001,01,CX,6/P5D
+play,2,1,birdd101,22,SBBCS,K
+play,3,0,sands001,12,CBFX,D7/G5
+play,3,0,raint001,00,X,13/G13
+play,3,0,gatem101,21,FBBX,6/P56
+play,3,0,dawsa001,21,BF*BX,S7/F7L.2-H
+play,3,0,oliva001,12,BSFX,HR/F78XD.1-H
+play,3,0,cartg001,00,X,D7/G5
+play,3,0,cromw101,00,X,43/G4
+play,3,1,willb101,00,X,43/G34
+play,3,1,sandr001,11,CBX,S6/L6D
+play,3,1,buckb001,01,FX,HR/F9D.1-H
+play,3,1,durhl001,02,CCFS,K
+play,3,1,morek001,11,BCX,7/F78XD
+play,4,0,wallt001,01,FX,9/F9D
+play,4,0,speic001,11,BCX,43/G34
+play,4,0,sands001,10,BX,8/F8XD
+play,4,1,johnj002,21,BCBX,3/FL/P3F
+play,4,1,davij001,22,BFBCFX,53/G5
+play,4,1,bowal001,00,X,43/G34
+play,5,0,raint001,10,BX,43/G4
+play,5,0,gatem101,31,BBBCX,T8/F89D
+play,5,0,dawsa001,00,X,E6/G6.3-H(RBI)
+play,5,0,oliva001,10,11BB,SB2
+play,5,0,oliva001,20,11BB.X,S8/L4MD.2-H(UR)
+play,5,0,cartg001,00,,NP
 sub,prolm101,"Mike Proly",1,9,1
-play,5,0,cartg001,??,,S.1-2
-play,5,0,cromw101,??,,64(1)/FO.2-3
-play,5,0,wallt001,??,,HR.3-H(UR);1-H(TUR);B-H(TUR)
-play,5,0,speic001,??,,63
-play,5,1,prolm101,??,,43
-play,5,1,willb101,??,,K
-play,5,1,sandr001,??,,W
-play,5,1,buckb001,??,,D.1-H
-play,5,1,durhl001,??,,D.2-H
-play,5,1,morek001,??,,K
-play,6,0,sands001,??,,53
-play,6,0,raint001,??,,43
-play,6,0,gatem101,??,,W
-play,6,0,dawsa001,??,,4/P
-play,6,1,johnj002,??,,T
-play,6,1,davij001,??,,K
-play,6,1,bowal001,??,,S.3-H
-play,6,1,prolm101,??,,NP
+play,5,0,cartg001,00,.X,S7/L7S.1-2
+play,5,0,cromw101,10,BX,64(1)/FO/G6M.2-3
+play,5,0,wallt001,00,X,HR/F8XD.3-H(UR);1-H(TUR);B-H(TUR)
+play,5,0,speic001,20,BBX,63/G56
+play,5,1,prolm101,01,CX,43/G34
+play,5,1,willb101,22,FBBFFS,K
+play,5,1,sandr001,32,FBBFBB,W
+play,5,1,buckb001,11,FBX,D8/F78XDW.1-H
+play,5,1,durhl001,01,CX,D9/L9L.2-H
+play,5,1,morek001,02,FSS,K
+play,6,0,sands001,32,BBCSBX,53/G5
+play,6,0,raint001,00,X,43/G4
+play,6,0,gatem101,31,BBFBB,W
+play,6,0,dawsa001,22,CBS1B1X,4/P34D
+play,6,1,johnj002,00,X,T9/F9LD
+play,6,1,davij001,32,SBCFBBFS,K
+play,6,1,bowal001,10,BX,S3/G3D.3-H
+play,6,1,prolm101,00,,NP
 sub,brigd101,"Dan Briggs",1,9,11
-play,6,1,brigd101,??,,8
-play,6,1,willb101,??,,7
-play,7,0,oliva001,??,,NP
+play,6,1,brigd101,10,.BX,8/F8D
+play,6,1,willb101,00,X,7/F7D
+play,7,0,oliva001,00,,NP
 sub,tidrd001,"Dick Tidrow",1,9,1
-play,7,0,oliva001,??,,41
-play,7,0,cartg001,??,,S
-play,7,0,cromw101,??,,8
-play,7,0,wallt001,??,,K
-play,7,1,sandr001,??,,8
-play,7,1,buckb001,??,,3/G
-play,7,1,durhl001,??,,W
-play,7,1,morek001,??,,23/FL/P
-com,"$the ball popped from Gary Carter's glove into Al Oliver's"
-play,8,0,speic001,??,,S
-play,8,0,sands001,??,,CS2(24)
-play,8,0,sands001,??,,9
-play,8,0,raint001,??,,9
-play,8,1,johnj002,??,,K
-play,8,1,davij001,??,,K
-play,8,1,bowal001,??,,43
-play,9,0,gatem101,??,,9
-play,9,0,dawsa001,??,,HP
-play,9,0,oliva001,??,,6/P
-play,9,0,cartg001,??,,S.1-3
-play,9,0,cromw101,??,,S.1-3;3-H
-play,9,0,wallt001,??,,WP.1-2;3-H
-play,9,0,wallt001,??,,7
-play,9,1,tidrd001,??,,NP
+play,7,0,oliva001,10,.BX,41/G34
+play,7,0,cartg001,??,UX,S7/L7S
+play,7,0,cromw101,12,CBCX,8/F78D
+play,7,0,wallt001,12,*BCCS,K
+play,7,1,sandr001,10,BX,8/F8XD
+play,7,1,buckb001,10,BX,3/G3
+play,7,1,durhl001,32,BSFBBFFFB,W
+play,7,1,morek001,00,X,23/FL/P23F
+com,"$Ball popped from Gary Carter's glove into Al Oliver's"
+play,8,0,speic001,20,BBX,S8/G6M
+play,8,0,sands001,02,CLB,CS2(24)
+play,8,0,sands001,22,CLB.BFX,9/F9DW
+play,8,0,raint001,00,X,9/F9
+play,8,1,johnj002,22,CFBBFS,K
+play,8,1,davij001,22,BCCBS,K
+play,8,1,bowal001,01,CX,43/G4
+play,9,0,gatem101,10,BX,9/F9D
+play,9,0,dawsa001,32,BFBCBH,HP
+play,9,0,oliva001,00,1X,6/P7S
+play,9,0,cartg001,02,1SSX,S8/P8S.1-3
+play,9,0,cromw101,00,X,S8/F89.1-3;3-H
+play,9,0,wallt001,22,BFCBB,WP.1-2;3-H
+play,9,0,wallt001,32,BFCBB.X,7/F78S
+play,9,1,tidrd001,00,,NP
 sub,molib101,"Bob Molinaro",1,9,11
-play,9,1,molib101,??,,3/FL
-play,9,1,willb101,??,,K
-play,9,1,sandr001,??,,K/C
+play,9,1,molib101,22,.CFBBX,3/FL/P23F
+play,9,1,willb101,12,BFFS,K
+play,9,1,sandr001,12,CBCC,K/C
 data,er,sands001,5
 data,er,birdd101,5
 data,er,prolm101,2
@@ -10307,7 +10309,7 @@ info,ump1b,colon901
 info,ump2b,willc901
 info,ump3b,pullf901
 info,scorer,"Cubs + Wigley from YouTube WGN"
-info,inputter,"Alan Boodman + Wigley" 
+info,inputter,"Alan Boodman + Wigley"
 info,inputtime,1994/09/05 12:13PM
 info,howscored,tv
 info,pitches,pitches
@@ -12504,7 +12506,7 @@ play,4,1,sandr001,??,,K/C
 play,5,0,hodgr001,??,,5/P
 play,5,0,fostg001,??,,3/G
 play,5,0,kingd001,??,,S
-play,5,0,rajsg001,??,,D.1-H;BX2(8436)
+play,5,0,rajsg001,??,,D.1-H;BX3(8436)
 play,5,1,hallm001,??,,3/G
 play,5,1,buckb001,??,,6/P
 play,5,1,durhl001,??,,7

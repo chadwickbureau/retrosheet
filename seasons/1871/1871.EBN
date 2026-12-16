@@ -3803,14 +3803,17 @@ stat,dline,sutte101,1,1,5,27,1,2,1,0,0,0
 stat,dline,johnc105,1,1,4,27,3,3,2,1,0,0
 stat,dline,bassj101,1,1,6,27,2,5,1,0,0,0
 stat,pline,mcbrd101,0,1,27,0,46,13,0,3,2,10,6,0,-1,0,0,0,0,0,0
-stat,pline,prata101,1,1,3,0,10,4,-1,-1,-1,6,5,2,-1,0,0,1,0,0,0
-stat,pline,paboc101,1,2,24,0,39,12,-1,-1,-1,12,7,1,-1,0,0,0,0,0,0
+stat,pline,prata101,1,1,3,0,10,4,-1,-1,0,6,5,2,-1,0,0,1,0,0,0
+stat,pline,paboc101,1,2,24,0,39,12,-1,-1,0,12,7,1,-1,0,0,0,0,0,0
 line,1,0,0,0,0,1,5,0,1,3
 line,0,6,0,0,0,0,7,1,1,3
 stat,tline,0,4,6,0,0
 stat,tline,1,9,12,2,0
 event,dpline,1,whitd102,johnc105
 event,dpline,1,kimbg101,carlj102
+event,hrline,0,bechg101,paboc101,5,-1,-1
+event,hrline,0,meyel102,paboc101,7,-1,-1
+event,hrline,0,meyel102,paboc101,9,-1,-1
 id,CL1187107240
 version,3
 info,inputprogvers,"version 7RS(19) of 07/07/92"
@@ -5109,6 +5112,8 @@ line,0,0,1,1,0,1,0,0,0,0
 line,1,0,8,2,4,0,1,0,0,0
 stat,tline,0,7,4,0,0
 stat,tline,1,7,0,0,0
+com,"umpchange,2,umphome,maysu901"
+com,"umpchange,8,umphome,dawsm901"
 id,FW1187108290
 version,3
 info,inputprogvers,"version 7RS(19) of 07/07/92"

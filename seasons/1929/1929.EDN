@@ -67,12 +67,12 @@ play,2,1,marar101,??,,99
 play,2,1,taylz101,??,,W.2-3;1-2
 play,2,1,hearb101,??,,K
 play,2,1,richl103,??,,99
-play,3,0,suscg102,??,,HR
+play,3,0,suscg102,??,,HR/7
 play,3,0,mcgrb101,??,,99
-play,3,0,sothd101,??,,D
+play,3,0,sothd101,??,,D7
 play,3,0,odoul101,??,,W
 play,3,0,thomf106,??,,99(2)/FO.1-2
-play,3,0,whitp103,??,,D.2-H;1-3
+play,3,0,whitp103,??,,D7.2-H;1-3
 play,3,0,peelh101,??,,NP
 sub,cunnb104,"Bill Cunningham",1,9,1
 play,3,0,peelh101,??,,W
@@ -147,7 +147,6 @@ play,9,0,thomf106,??,,NP
 sub,delaa101,"Art Delaney",1,9,1
 presadj,delaa101,2
 play,9,0,thomf106,??,,FC.2X3(99);1-3;B-2
-com,"two runners at 3b"
 play,9,0,whitp103,??,,IW
 play,9,0,peelh101,??,,NP
 sub,hursd101,"Don Hurst",0,5,11
@@ -157,7 +156,10 @@ sub,jonep101,"Percy Jones",1,9,1
 play,9,0,kleic101,??,,NP
 sub,leriw101,"Walt Lerian",0,6,11
 play,9,0,leriw101,??,,94(1)/FO.3-H;2-H
-com,"Hurst thought RF caught ball"
+com,"$Lerian hit a long drive into RF corner that easily"
+com,"scored two runs. Hurst, runner on 1st, thought the"
+com,"ball had been caught and did not run and was forced"
+com,"at 2nd."
 play,9,0,fribb101,??,,W.1-2
 play,9,0,suscg102,??,,HP.2-3;1-2
 play,9,0,bengr101,??,,NP
@@ -174,14 +176,14 @@ sub,collp102,"Phil Collins",0,9,1
 play,9,1,marar101,??,,K
 play,9,1,taylz101,??,,NP
 sub,spoha101,"Al Spohrer",1,8,11
-play,9,1,spoha101,??,,S
+play,9,1,spoha101,??,,S5
 play,9,1,jonep101,??,,NP
 sub,barrr103,"R Barron",1,8,12
 play,9,1,jonep101,??,,NP
 sub,clare103,"Earl Clark",1,9,11
-play,9,1,clare103,??,,S.1-2
-play,9,1,richl103,??,,99
-play,9,1,maguf101,??,,99
+play,9,1,clare103,??,,S5.1-2
+play,9,1,richl103,??,,43.2-3;1-2
+play,9,1,maguf101,??,,4/P
 data,er,mcgrb101,5
 data,er,collp102,0
 data,er,hearb101,2
@@ -240,7 +242,6 @@ start,smitb110,"Bob Smith",1,7,6
 start,spoha101,"Al Spohrer",1,8,2
 start,cunnb104,"Bruce Cunningham",1,9,1
 play,1,0,rouse101,??,,99
-com,"Bob Smith, a pitcher, plays SS due to injuries to usual ones"
 play,1,0,leacf101,??,,99
 play,1,0,reesr102,??,,K
 play,1,1,clare103,??,,S
@@ -265,7 +266,7 @@ play,3,0,terrb101,??,,E6/G.2-H(UR);1-H(UR)
 play,3,0,cohea101,??,,99
 play,3,1,spoha101,??,,NP
 sub,fullc101,"Chick Fullis",0,1,8
-com,"Roush leaves game with an ailing leg"
+com,"$Roush left game with injured leg"
 play,3,1,spoha101,??,,S
 play,3,1,cunnb104,??,,64(1)3/GDP
 play,3,1,clare103,??,,99
@@ -278,7 +279,6 @@ play,4,1,maguf101,??,,99
 play,4,1,richl103,??,,99
 play,4,1,sislg101,??,,99
 play,5,0,reesr102,??,,S6
-com,"Throw in dirt, scored a hit since pitcher playing SS"
 play,5,0,ott-m101,??,,HR/9.1-H
 play,5,0,terrb101,??,,99
 play,5,0,cohea101,??,,S
@@ -377,7 +377,6 @@ start,welsj101,"Jimmy Welsh",1,6,8
 start,maguf101,"Freddie Maguire",1,7,4
 start,spoha101,"Al Spohrer",1,8,2
 start,seibs101,"Socks Seibold",1,9,1
-com,"2,400 Ladies Day guests"
 play,1,0,bartd101,??,,99
 play,1,0,wanel101,??,,S9
 play,1,0,wanep101,??,,99/F
@@ -411,7 +410,7 @@ play,3,1,dugaj101,??,,4/L
 play,3,1,richl103,??,,S
 play,3,1,marar101,??,,S.1-2
 play,3,1,sislg101,??,,7/DP/AP.2X2(756)
-com,"$Richbourg leaves second too soon and is out on appeal"
+com,"$Richbourg called out for leaving 2nd early"
 play,4,0,brame101,??,,NP
 sub,peerr101,"Red Peery",1,9,1
 play,4,0,brame101,??,,99
@@ -528,6 +527,7 @@ start,stepr101,"Riggs Stephenson",1,6,7
 start,grimc101,"Charlie Grimm",1,7,3
 start,gonzm101,"Mike Gonzalez",1,8,2
 start,malop103,"Pat Malone",1,9,1
+com,"$Morning game of morning-afternoon double-header"
 play,1,0,swane101,??,,K
 play,1,0,dresc101,??,,99
 play,1,0,walkc101,??,,S
@@ -627,7 +627,7 @@ play,8,1,grimc101,??,,S
 play,8,1,gonzm101,??,,NP
 sub,heatc101,"Cliff Heathcote",1,7,12
 play,8,1,gonzm101,??,,99
-com,"$Game called for rain"
+com,"$Game called due to rain"
 data,er,may-j102,4
 data,er,ash-k101,4
 data,er,rixee101,0
@@ -688,11 +688,10 @@ start,taylz101,"Zack Taylor",1,8,2
 start,bushg101,"Guy Bush",1,9,1
 play,1,0,richl103,??,,K
 play,1,0,marar101,??,,S1/G
-com,"Ball deflected off pitcher."
 play,1,0,sislg101,??,,S9.1-3
 play,1,0,belll101,??,,99/P
 play,1,0,harpg101,??,,W.1-2
-play,1,0,voylp101,??,,S/F9S.3-H;2-H;1-2
+play,1,0,voylp101,??,,S9/F9S.3-H;2-H;1-2
 play,1,0,maguf101,??,,D/L78.2-H;1-H
 play,1,0,spoha101,??,,99
 play,1,1,mcmin101,??,,99
@@ -736,7 +735,8 @@ play,5,0,voylp101,??,,99
 play,5,0,maguf101,??,,99
 play,5,1,mcmin101,??,,NP
 sub,gowdh101,"Hank Gowdy",0,8,2
-com,"$Spohrer replaced after taking foul tip off right hand."
+com,"$Spohrer left game after being injured by foul tip"
+com,"in previous inning"
 play,5,1,mcmin101,??,,99
 play,5,1,englw101,??,,99
 play,5,1,hornr101,??,,99
@@ -758,8 +758,7 @@ play,6,1,englw101,??,,S.2-H;1-3
 play,6,1,hornr101,??,,D9.3-H;1-H
 play,6,1,wilsh102,??,,S.2-3
 play,6,1,cuylk101,??,,9(B)2(3)/DP
-play,7,0,belll101,??,,D/F7DW
-com,"Off the wall."
+play,7,0,belll101,??,,D7/F7DW
 play,7,0,harpg101,??,,3/G.2-3
 play,7,0,voylp101,??,,W
 play,7,0,maguf101,??,,S7.3-H;1-2
@@ -1068,10 +1067,9 @@ play,6,1,lindf101,??,,S
 play,6,1,ott-m101,??,,W.1-2
 play,6,1,terrb101,??,,16(1)3/GDP
 play,7,0,delke101,??,,S6/L
+com,"$Jackson injured by line drive off knee"
 play,7,0,higha101,??,,NP
 sub,farrd101,"Doc Farrell",1,7,6
-com,"$Delker's line drive hit Jackson in the knee and he"
-com,"had to leave game"
 play,7,0,higha101,??,,PO1(99)
 play,7,0,higha101,??,,99
 play,7,0,bottj101,??,,S
@@ -1540,11 +1538,12 @@ play,7,0,swets101,??,,HP
 play,7,0,bartd101,??,,99
 play,7,1,whitp103,??,,8
 play,7,1,hursd101,??,,99/G
-play,7,1,willc103,??,,99
 com,"ej,bushd102,M,mccob104,Non-ejection of opponent (Threw bat)"
-com,"$Pirates manager Bush ejected by HP umpire McCormick for arguing"
-com,"that Hurst should have been ejected for throwing his bat after"
-com,"grounding out; During the argument Bush threw Hurst's bat"
+com,"$Pirates manager Donie Bush ejected by HP umpire"
+com,"McCormick for arguing Hurst should have been ejected"
+com,"for throwing his bat after grounding out (during"
+com,"argument Bush threw Hurst's bat)"
+play,7,1,willc103,??,,99
 play,8,0,wanel101,??,,W
 play,8,0,wanep101,??,,NP
 sub,smyth101,"Harry Smythe",1,9,1
@@ -1619,7 +1618,7 @@ start,orsae101,"Ernie Orsatti",1,6,9
 start,smite106,"Earl Smith",1,7,2
 start,gelbc101,"Charlie Gelbert",1,8,6
 start,sherb101,"Bill Sherdel",1,9,1
-com,"Regular start time at 3:20PM, delayed by 1 hr 13 minutes."
+com,"$Start of game delayed for one hour by rain"
 play,1,0,richl103,??,,99
 play,1,0,maguf101,??,,99
 play,1,0,sislg101,??,,99
@@ -1647,7 +1646,7 @@ play,4,0,sislg101,??,,6/L/DP.3X3(65)
 play,4,1,bottj101,??,,W
 play,4,1,hafec101,??,,K
 play,4,1,orsae101,??,,E3/G.1-2
-play,4,1,smite106,??,,D/F7D.2-H;1-H(UR)
+play,4,1,smite106,??,,D7/F7D.2-H;1-H(UR)
 play,4,1,gelbc101,??,,K
 play,4,1,sherb101,??,,99
 play,5,0,harpg101,??,,99
@@ -1662,7 +1661,6 @@ play,6,0,seibs101,??,,E4/G.B-1
 play,6,0,richl103,??,,S.1-2
 play,6,0,maguf101,??,,3/FL
 play,6,1,bottj101,??,,HR/F9D
-com,"Ball hit over pavilion roof."
 play,6,1,hafec101,??,,99
 play,6,1,orsae101,??,,D/89
 play,6,1,smite106,??,,PB.2-3
@@ -1674,7 +1672,6 @@ play,7,0,harpg101,??,,S
 play,7,0,clare103,??,,W.1-2
 play,7,0,belll101,??,,D/L78XDW.2-H;1-H
 play,7,0,marar101,??,,9/SF.2-H(NR)(E9/TH)(UR)
-com,"Orsatti's threw ball into the stands."
 play,7,0,spoha101,??,,8/L8D
 play,7,1,doutt101,??,,S
 play,7,1,delke101,??,,99/SH.1-2
@@ -1694,7 +1691,6 @@ play,9,0,dugaj101,??,,S.1-2
 play,9,0,clare103,??,,NP
 sub,coonj101,"Johnny Cooney",0,4,12
 play,9,0,clare103,??,,S1/BG/15.2-3;1-2
-com,"Perfectly placed bunt by Clark."
 play,9,0,belll101,??,,NP
 sub,johns101,"Syl Johnson",1,9,1
 play,9,0,belll101,??,,4/P8S
@@ -1756,8 +1752,7 @@ start,wilsj105,"Jimmie Wilson",1,7,2
 start,gelbc101,"Charlie Gelbert",1,8,6
 start,hainj101,"Jesse Haines",1,9,1
 play,1,0,richl103,??,,S
-play,1,0,maguf101,??,,FLE2
-com,"No info on Wilson error, but it likely (not certain) did not put a man on"
+play,1,0,maguf101,??,,FLE2#
 play,1,0,maguf101,??,,36(1)3/GDP
 play,1,0,welsj101,??,,99
 play,1,1,doutt101,??,,99
@@ -1793,8 +1788,7 @@ play,4,1,higha101,??,,99
 play,4,1,frisf101,??,,99
 play,4,1,bottj101,??,,99
 play,5,0,welsj101,??,,99
-play,5,0,sislg101,??,,E3/G
-com,"No info on Bottomley error, but it likely (not certain) put a man on"
+play,5,0,sislg101,??,,E3/G#
 play,5,0,harpg101,??,,S.1-2
 play,5,0,belll101,??,,9(B)3(1)/LDP
 play,5,1,hafec101,??,,99
@@ -1964,7 +1958,7 @@ sub,dails101,"Sam Dailey",0,9,1
 play,6,1,higha101,??,,99
 play,6,1,wilsj105,??,,99
 play,6,1,gelbc101,??,,99
-com,"$Game called for darkness"
+com,"$Game called on account of darkness"
 data,er,smyth101,4
 data,er,dails101,0
 data,er,mitcc102,3
@@ -2036,7 +2030,7 @@ play,2,0,hogas101,??,,NP
 sub,roetw101,"Wally Roettger",1,1,9
 play,2,0,hogas101,??,,NP
 sub,orsae101,"Ernie Orsatti",1,2,8
-com,"$Douthit hurt his hand diving for a ball in the first inning"
+com,"$Douthit injured hand diving for a ball in the first inning"
 play,2,0,hogas101,??,,K
 play,2,0,farrd101,??,,E6
 play,2,0,bentl101,??,,99

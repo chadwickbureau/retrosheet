@@ -75,7 +75,8 @@ play,3,1,myerb103,??,,W
 play,3,1,manuh101,??,,9
 play,4,0,finnl101,??,,5/FL
 play,4,0,cochm101,??,,E3.BX2(46)
-play,4,0,cramd102,??,,D8.BX2(86)
+play,4,0,cramd102,??,,D8.BX3(86)
+com,"$Cramer rounded 2nd too far"
 play,4,1,cronj101,??,,7
 play,4,1,goslg101,??,,9
 play,4,1,schuf101,??,,T7
@@ -765,8 +766,8 @@ play,1,1,manuh101,??,,S8.2-H
 play,1,1,goslg101,??,,W.1-2
 play,1,1,cronj101,??,,7
 play,1,1,schuf101,??,,5(2)/FO.1-2
-play,1,1,kuhej101,??,,T7/78.2-H;1-H;BX3(75)
-com,"$Joe Kuhel overslid 3B"
+play,1,1,kuhej101,??,,T7/78.2-H;1-H;BXH(75)
+com,"$Kuhel overslid 3rd"
 play,2,0,gehrl101,??,,W
 play,2,0,chapb102,??,,S8.1-3
 play,2,0,lazzt101,??,,E9/F.3-H;1-3;B-2(TH)
@@ -845,7 +846,7 @@ play,7,1,kuhej101,??,,43
 play,7,1,blueo102,??,,IW
 play,7,1,sewel101,??,,NP
 sub,harrd101,"Dave Harris",1,8,11
-play,7,1,harrd101,??,,E4/G.3-H;2-3;1-2
+play,7,1,harrd101,??,,E4/G.3-H(RBI);2-3;1-2
 play,7,1,crowg102,??,,8/FDP.3XH(82)
 play,8,0,sewej101,??,,NP
 sub,bergm103,"Moe Berg",1,8,2
@@ -959,16 +960,17 @@ play,3,1,kuhej101,??,,2/FL
 play,4,0,gehrl101,??,,S
 play,4,0,chapb102,??,,S9.1-3
 play,4,0,lazzt101,??,,64(1)/FO.3-H
-play,4,0,dickb101,??,,NP
-sub,kerrj102,"John Kerr",1,1,4
 com,"ej,chapb102,P,morig101,Fighting"
 com,"ej,myerb103,P,morig101,Fighting"
 com,"ej,walkd101,P,morig101,Fighting"
 com,"ej,white102,P,morig101,Fighting"
-com,"$Yankees Chapman and Walker ejected by HP umpire Moriarty"
-com,"along with Senators Myer and Whitehill after Chapman slid"
-com,"hard into Myer' game was delayed 20 minutes as both teams"
-com,"and several hundred fans joined the fray"
+com,"$Yankees Chapman and Dixie Walker (not in game)"
+com,"and Senators Myer and Earl Whitehill (not in game)"
+com,"ejected by HP umpire Moriarty for fighting. Chapman"
+com,"slid hard into Myer at 2nd base prompting a"
+com,"20-minute bench-clearing brawl."
+play,4,0,dickb101,??,,NP
+sub,kerrj102,"John Kerr",1,1,4
 play,4,0,dickb101,??,,S9.1-3
 play,4,0,crosf103,??,,T/78.3-H;1-H
 play,4,0,vanar101,??,,NP
@@ -1304,7 +1306,7 @@ play,3,0,avere101,??,,16(1)/FO
 play,3,0,cissb101,??,,9
 play,3,1,goslg101,??,,3/G
 play,3,1,cronj101,??,,8
-play,3,1,schuf101,??,,S/6D
+play,3,1,schuf101,??,,S6/6D
 play,3,1,travc101,??,,S8.1-3
 play,3,1,myerb103,??,,S8.1-3;3-H
 play,3,1,sewel101,??,,NP
@@ -1401,8 +1403,8 @@ play,10,0,avere101,??,,HP
 play,10,0,cissb101,??,,K/C
 com,"ej,cissb101,P,vangr901,Called third strike"
 com,"ej,peckr101,M,vangr901,Called third strike"
-com,"Bill Cissell and Indians Manager Roger Peckinpaugh ejected"
-com,"by HP umpire Roy Van Graflan"
+com,"$Cissell and Indians manager Roger Peckinpaugh ejected"
+com,"by HP umpire Van Graflan for arguing called third strike"
 play,10,0,morge102,??,,7
 play,10,0,kammw101,??,,53
 play,10,1,travc101,??,,NP
@@ -1978,7 +1980,7 @@ play,6,1,weavm101,??,,S3.2-3;1-2
 play,6,1,rices101,??,,D.3-H;2-H;1-3
 com,"ej,lyont102,P,owenb901,Call at 1B"
 com,"$Lyons ejected by 1B umpire Owens for arguing"
-com,"Weaver (previous batter) was out at 1B"
+com,"Weaver (previous batter) was out at 1st"
 play,6,1,manuh101,??,,NP
 sub,hevij101,"Joe Heving",0,9,1
 play,6,1,manuh101,??,,S.3-H;2-H
@@ -2464,7 +2466,7 @@ play,2,0,sheam102,??,,7/L.3-H
 play,2,0,hebew101,??,,S8.1-2
 play,2,0,levej101,??,,K/C
 play,2,1,harrd101,??,,S8
-play,2,1,bokeb101,??,,D/4.1-3
+play,2,1,bokeb101,??,,D9/4.1-3
 play,2,1,myerb103,??,,K/C
 play,2,1,sewel101,??,,9/F.3-H
 play,2,1,crowg102,??,,4/P
@@ -2481,7 +2483,7 @@ play,4,0,garmd101,??,,13/BG
 play,4,0,melis101,??,,63
 play,4,0,schaa103,??,,3/G
 play,4,1,bokeb101,??,,T/78
-play,4,1,myerb103,??,,S/4.3-H
+play,4,1,myerb103,??,,S9/4.3-H
 play,4,1,sewel101,??,,54(1)3/GDP
 play,4,1,crowg102,??,,3/G
 play,5,0,sheam102,??,,9/F
@@ -2491,7 +2493,7 @@ play,5,1,kuhej101,??,,D/89
 play,5,1,manuh101,??,,FC2/BG.2X3(2565)
 play,5,1,goslg101,??,,9/F
 play,5,1,cronj101,??,,S9.1-H(E5/TH)(NR)(UR)
-play,5,1,harrd101,??,,S/6.1-3
+play,5,1,harrd101,??,,S8/6.1-3
 play,5,1,bokeb101,??,,46(1)/FO
 play,6,0,burnj105,??,,K
 play,6,0,reync102,??,,2/FL
@@ -2590,7 +2592,7 @@ play,1,1,manuh101,??,,S8
 play,1,1,goslg101,??,,K/C
 play,1,1,cronj101,??,,SB2
 play,1,1,cronj101,??,,D8.2-H
-play,1,1,kuhej101,??,,S/5.2-H
+play,1,1,kuhej101,??,,S7/5.2-H
 play,1,1,myerb103,??,,D9.1-H
 play,1,1,bokeb101,??,,S8.2-H
 play,1,1,sewel101,??,,NP
@@ -2609,7 +2611,7 @@ play,3,0,schaa103,??,,K/C
 play,3,0,burnj105,??,,K
 play,3,1,goslg101,??,,7/F
 play,3,1,cronj101,??,,3/BG#
-play,3,1,kuhej101,??,,S/4
+play,3,1,kuhej101,??,,S9/4
 play,3,1,myerb103,??,,WP.1-3
 play,3,1,myerb103,??,,7/F
 play,4,0,reync102,??,,7/F
@@ -2641,7 +2643,7 @@ play,6,1,rices101,??,,63
 play,7,0,campb102,??,,K
 play,7,0,storl101,??,,W
 play,7,0,levej101,??,,S8.1-2
-play,7,0,crouj101,??,,S/4.2-H;1-2
+play,7,0,crouj101,??,,S9/4.2-H;1-2
 play,7,0,grays102,??,,NP
 sub,sheam102,"Merv Shea",0,9,11
 play,7,0,sheam102,??,,7/F.2-3
@@ -2652,7 +2654,7 @@ play,7,1,manuh101,??,,NP
 sub,knotj102,"Jack Knott",0,9,1
 play,7,1,manuh101,??,,53
 play,7,1,goslg101,??,,S
-com,"Game called due to rain"
+com,"$Game called due to rain"
 data,er,blaeg101,4
 data,er,grays102,0
 data,er,knotj102,0
@@ -2928,9 +2930,9 @@ play,7,1,sewel101,??,,9
 play,7,1,white102,??,,3
 play,8,0,ruthb101,??,,8
 play,8,0,gehrl101,??,,HR/9
-com,"ej,'Mike Martin',T,owenb901,[Trainer] Home run call"
-com,"$Washington manager Cronin and several players argued for"
-com,"twenty minutes that the ball was foul."
+com,"ej,'Mike Martin',T,owenb901,[Trainer] Fair/foul call"
+com,"$Washington manager Joe Cronin and several players argued"
+com,"for twenty minutes that Gehrig's home run was foul."
 com,"Washington formally protested the game, arguing that HP umpire"
 com,"Owens should have asked for help from 1B umpire Van Graflan;"
 com,"Washington trainer Mike Martin ejected by Owens"
@@ -2954,7 +2956,7 @@ sub,rices101,"Sam Rice",1,8,12
 play,9,1,white102,??,,NP
 sub,schuf101,"Fred Schulte",1,9,11
 play,9,1,schuf101,??,,5/FL
-com,"$Game 2 of scheduled doubleheader was postponed due to rain"
+com,"$Second game of scheduled double-header postponed by rain"
 data,er,vanar101,2
 data,er,white102,3
 id,WS1193305311
@@ -3017,11 +3019,11 @@ play,1,1,goslg101,??,,43
 play,2,0,gehrl101,??,,6
 play,2,0,chapb102,??,,D8/F8XDW.BX3(865)
 play,2,0,lazzt101,??,,HR/8
-play,2,0,dickb101,??,,S/G46
+play,2,0,dickb101,??,,S8/G46
 play,2,0,crosf103,??,,6
 play,2,1,cronj101,??,,NP
 sub,jorga101,"Art Jorgens",0,7,2
-com,"$Bill Dickey pulled a leg muscle running to 1B"
+com,"$Dickey injured leg running bases in top half of inning"
 play,2,1,cronj101,??,,K/C
 play,2,1,kuhej101,??,,31
 play,2,1,bokeb101,??,,K/C
@@ -3029,11 +3031,11 @@ play,3,0,ruffr101,??,,2/FL
 play,3,0,combe101,??,,S7
 play,3,0,sewej101,??,,7
 play,3,0,ruthb101,??,,3/G
-play,3,1,blueo102,??,,S/G46
+play,3,1,blueo102,??,,S8/G46
 play,3,1,sewel101,??,,D9.1-H
 play,3,1,crowg102,??,,K/BF
 play,3,1,rices101,??,,W
-play,3,1,manuh101,??,,T/89.2-H;1-H
+play,3,1,manuh101,??,,T8/89.2-H;1-H
 play,3,1,goslg101,??,,S8.3-H
 play,3,1,cronj101,??,,W.1-2
 play,3,1,kuhej101,??,,8.2-3;1-2
@@ -3568,7 +3570,7 @@ sub,andri101,"Ivy Andrews",0,9,1
 play,4,1,schuf101,??,,13
 play,5,0,cookd102,??,,63
 play,5,0,hodaj101,??,,53
-play,5,0,jolls101,??,,HR
+play,5,0,jolls101,??,,HR/7
 play,5,0,seedb101,??,,53
 play,5,1,kuhej101,??,,8
 play,5,1,blueo102,??,,7
@@ -3670,8 +3672,7 @@ play,1,0,alexd101,??,,99
 play,1,1,myerb103,??,,S
 play,1,1,manuh101,??,,8/F
 play,1,1,goslg101,??,,46(1)/FO
-play,1,1,cronj101,??,,T/F9D.1-H
-com,"Ball hit off the wall."
+play,1,1,cronj101,??,,T9/F9D.1-H
 play,1,1,schuf101,??,,13
 play,2,0,seedb101,??,,W
 play,2,0,werbb101,??,,54(1)3/GDP
@@ -3688,8 +3689,9 @@ play,3,1,manuh101,??,,99
 play,3,1,goslg101,??,,99
 play,4,0,hodaj101,??,,S
 play,4,0,ferrr101,??,,K/C
-com,"ej,ferrr101,P,summb901,Arguing called strike 3"
-com,"$Ferrell ejected by HP Summers for arguing called strike 3"
+com,"ej,ferrr101,P,summb901,Called third strike"
+com,"$Ferrell ejected by HP Summers for arguing"
+com,"called third strike"
 play,4,0,alexd101,??,,99
 play,4,0,seedb101,??,,99
 play,4,1,cronj101,??,,NP
@@ -3720,7 +3722,7 @@ play,6,1,sewel101,??,,99
 play,6,1,thomt103,??,,99
 play,7,0,goocj101,??,,99
 play,7,0,alexd101,??,,D9.B-3(E9/TH)
-play,7,0,seedb101,??,,S9.3-H;B-2(TH)
+play,7,0,seedb101,??,,S9.3-H
 play,7,0,werbb101,??,,99
 play,7,0,pipgg101,??,,99
 play,7,1,myerb103,??,,S
@@ -3729,13 +3731,11 @@ play,7,1,manuh101,??,,99
 play,7,1,goslg101,??,,99
 play,8,0,cookd102,??,,99
 play,8,0,olivt101,??,,4/F8S
-com,"Great catch by Myer."
 play,8,0,mcmam101,??,,99
 play,8,1,cronj101,??,,S
 play,8,1,schuf101,??,,SB2
 play,8,1,schuf101,??,,K
 play,8,1,kuhej101,??,,FC/TH3.2-3;B-1
-com,"Throw to third base was late."
 play,8,1,blueo102,??,,46(1)3/GDP
 play,9,0,hodaj101,??,,99
 play,9,0,goocj101,??,,3/G
@@ -4051,7 +4051,7 @@ play,5,1,kuhej101,??,,9
 play,6,0,willd107,??,,E5/TH
 play,6,0,mahar101,??,,S1.1-2
 play,6,0,bishm102,??,,13/SH.2-3;1-2
-play,6,0,cramd102,??,,7.3-H
+play,6,0,cramd102,??,,7.3-H(UR)
 play,6,0,johnb102,??,,E6.2-3
 play,6,0,colee102,??,,4
 play,6,1,blueo102,??,,7
@@ -4088,7 +4088,7 @@ data,er,walbr101,6
 data,er,mahar101,4
 data,er,grovl101,0
 data,er,thomt103,5
-data,er,russj103,1
+data,er,russj103,0
 id,WS1193307081
 version,1
 info,inputprogvers,"version 7RS(19) of 07/07/92"
@@ -4218,7 +4218,7 @@ play,9,0,ferrw101,??,,S8
 play,9,0,galam101,??,,S/78.1-2
 play,9,0,portd101,??,,4
 play,9,0,avere101,??,,5
-play,9,0,vosmj101,??,,S.2-3;1-2
+play,9,0,vosmj101,??,,S6.2-3;1-2
 play,9,0,kammw101,??,,K
 data,er,ferrw101,3
 data,er,crowg102,1
@@ -4476,7 +4476,7 @@ play,7,0,galam101,??,,3/G
 play,7,0,bossh101,??,,S8/F8S
 play,7,0,portd101,??,,S8/L8.1-3
 play,7,0,vosmj101,??,,8
-com,"$55min rain delay"
+com,"$55 minute rain delay"
 play,7,1,goslg101,??,,43
 play,7,1,cronj101,??,,9
 play,7,1,schuf101,??,,9
@@ -4562,20 +4562,17 @@ play,1,1,goslg101,??,,9/F
 play,1,1,cronj101,??,,HP
 play,1,1,schuf101,??,,2/FL
 play,2,0,haleo101,??,,HR/F7D
-com,"Into LF bleachers"
 play,2,0,kammw101,??,,63
 play,2,0,bossh101,??,,6/L
 play,2,0,spenr101,??,,S8
 play,2,0,cissb101,??,,64(1)/FO
 play,2,1,kuhej101,??,,S1
-com,"Off Harder's glove"
 play,2,1,blueo102,??,,S7.1-2
 play,2,1,sewel101,??,,14/SH.2-3;1-2
 play,2,1,stewl101,??,,31.3-H;2-3
 play,2,1,myerb103,??,,6/P
 play,3,0,hardm101,??,,5/FL
 play,3,0,galam101,??,,8/L
-com,"Schulte: running catch"
 play,3,0,portd101,??,,4/P
 play,3,1,manuh101,??,,8/F
 play,3,1,goslg101,??,,13
@@ -4609,14 +4606,12 @@ play,7,0,kammw101,??,,S8
 play,7,0,bossh101,??,,S8.1-3
 play,7,0,spenr101,??,,54(1)/FO/BG.3-H
 play,7,0,cissb101,??,,8/L89
-com,"Schulte: nice running catch"
 play,7,1,myerb103,??,,D9/9L
 play,7,1,manuh101,??,,14/SH.2-3
 play,7,1,goslg101,??,,W
 play,7,1,cronj101,??,,FC1/G.3XH(1);1-2;B-1
-com,"Harder tagged Myer"
+com,"$Harder tagged Myer between 3rd and home"
 play,7,1,schuf101,??,,7/F78XDW
-com,"Vosmik: running catch"
 play,8,0,hardm101,??,,43
 play,8,0,galam101,??,,7/F
 play,8,0,portd101,??,,43
@@ -4649,7 +4644,6 @@ play,11,0,vosmj101,??,,E6/G
 play,11,0,haleo101,??,,13
 play,11,1,blueo102,??,,13
 play,11,1,sewel101,??,,E6/TH1.B-1
-com,"Low throw"
 play,11,1,stewl101,??,,NP
 sub,boltc101,"Cliff Bolton",1,9,11
 play,11,1,boltc101,??,,NP
@@ -4774,7 +4768,6 @@ play,4,1,kuhej101,??,,S9/9L
 play,4,1,bergm103,??,,13
 play,5,0,berrc103,??,,S9
 play,5,0,millj109,??,,PO1(23)
-com,"$missed bunt attempt"
 play,5,0,millj109,??,,E4/BG
 play,5,0,swane101,??,,13/SH.1-2
 play,5,0,haasm101,??,,7
@@ -5059,7 +5052,7 @@ play,5,1,schuf101,??,,14(1)3/GDP
 play,5,1,kuhej101,??,,7/F7S
 play,6,0,berrc103,??,,S7/L7
 play,6,0,kimsc101,??,,S9/G3.1-3
-play,6,0,swane101,??,,S/G56.3-H;1-2
+play,6,0,swane101,??,,S7/G56.3-H;1-2
 play,6,0,haasm101,??,,6(B)4(2)/LDP
 play,6,0,kresr101,??,,CS2(24)
 play,6,1,blueo102,??,,53
@@ -5068,7 +5061,7 @@ play,6,1,thomt103,??,,13/SH.1-2
 play,6,1,myerb103,??,,W
 play,6,1,manuh101,??,,T/78.2-H;1-H
 play,6,1,goslg101,??,,7/L
-play,7,0,kresr101,??,,T/7L
+play,7,0,kresr101,??,,T7/7L
 play,7,0,simma101,??,,43.3-H
 play,7,0,appll101,??,,K
 play,7,0,dykej101,??,,S7
@@ -5179,7 +5172,7 @@ play,1,1,goslg101,??,,4/P
 play,2,0,simma101,??,,K
 play,2,0,appll101,??,,S9
 play,2,0,dykej101,??,,8
-play,2,0,hayej101,??,,S/7.1-3
+play,2,0,hayej101,??,,S7.1-3
 play,2,0,berrc103,??,,64(1)/FO
 play,2,1,schuf101,??,,7/L7D
 play,2,1,kuhej101,??,,43
@@ -5209,7 +5202,7 @@ play,6,0,kresr101,??,,4/P8S
 play,6,0,simma101,??,,S7
 play,6,0,appll101,??,,D9/9L.1-3
 play,6,0,dykej101,??,,13
-play,6,0,hayej101,??,,S/G46.3-H;2-H
+play,6,0,hayej101,??,,S8/G46.3-H;2-H
 play,6,0,berrc103,??,,13
 play,6,1,blueo102,??,,53
 play,6,1,sewel101,??,,6/P
@@ -5308,7 +5301,7 @@ play,1,1,harrd101,??,,S5/G.1-2
 play,1,1,schuf101,??,,S7.2-H;1-2
 play,1,1,kuhej101,??,,9/F
 play,2,0,melis101,??,,53
-play,2,0,levej101,??,,S/5/BG
+play,2,0,levej101,??,,S5/BG
 play,2,0,sheam102,??,,PO1(136)
 play,2,0,sheam102,??,,7/F
 play,2,1,blueo102,??,,7/F
@@ -5319,7 +5312,7 @@ play,3,0,schaa103,??,,13
 play,3,0,wests101,??,,K
 play,3,0,reync102,??,,4/P
 play,3,1,myerb103,??,,W
-play,3,1,manuh101,??,,S/3/BG.1-2
+play,3,1,manuh101,??,,S3/BG.1-2
 play,3,1,cronj101,??,,54/SH.2-3;1-2
 play,3,1,harrd101,??,,K
 play,3,1,schuf101,??,,IW
@@ -5552,7 +5545,7 @@ start,sewel101,"Luke Sewell",1,8,2
 start,russj103,"Jack Russell",1,9,1
 play,1,0,schaa103,??,,W
 play,1,0,wests101,??,,3/G.1-2
-play,1,0,reync102,??,,E6/G.2XH(6E2)(UR);B-3
+play,1,0,reync102,??,,E6/G.2XH(6E2)(NR)(UR);B-3
 play,1,0,campb102,??,,S7.3-H(UR)
 play,1,0,burnj105,??,,46(1)/FO
 play,1,0,melis101,??,,S8.1-3
@@ -5602,7 +5595,7 @@ play,6,1,cronj101,??,,T/78
 play,6,1,schuf101,??,,7/L.3-H
 play,6,1,kuhej101,??,,4/P
 play,7,0,blaeg101,??,,S7
-play,7,0,schaa103,??,,S/1/G.1-2
+play,7,0,schaa103,??,,S1/G.1-2
 play,7,0,wests101,??,,S7.2-H;1-2
 play,7,0,reync102,??,,15(2)/FO/BG.1-2
 play,7,0,campb102,??,,4/P
@@ -5611,7 +5604,7 @@ play,7,1,blueo102,??,,K
 play,7,1,sewel101,??,,3/FL
 play,7,1,russj103,??,,W
 play,7,1,myerb103,??,,D9.1-H
-play,7,1,goslg101,??,,S/4.2-3
+play,7,1,goslg101,??,,S4.2-3
 play,7,1,manuh101,??,,6/L
 play,8,0,melis101,??,,7/F
 play,8,0,levej101,??,,5/FL
@@ -5838,19 +5831,16 @@ play,1,1,manuh101,??,,8
 play,2,0,stonj102,??,,8
 play,2,0,fox-p102,??,,13
 play,2,0,doljf101,??,,43/BG
-com,"Myer: nice play on drag bunt"
 play,2,1,cronj101,??,,99
 play,2,1,schuf101,??,,W
 play,2,1,kuhej101,??,,99
 play,2,1,blueo102,??,,63/G6M
-com,"Rogell: great stop and throw"
 play,3,0,rogeb102,??,,99
 play,3,0,haywr101,??,,99
 play,3,0,bridt101,??,,W
 play,3,0,davih103,??,,99
 play,3,1,sewel101,??,,99
 play,3,1,crowg102,??,,7/F7L
-com,"Doljack: spectacular grab"
 play,3,1,myerb103,??,,99
 play,4,0,owenm102,??,,99
 play,4,0,gehrc101,??,,99
@@ -5859,18 +5849,14 @@ play,4,1,goslg101,??,,99
 play,4,1,manuh101,??,,99
 play,4,1,cronj101,??,,99
 play,5,0,fox-p102,??,,63/G6M
-com,"Cronin: nice play"
 play,5,0,doljf101,??,,99
 play,5,0,rogeb102,??,,63/G56
-com,"Cronin: Remarkable stop and throw"
 play,5,1,schuf101,??,,S7/L
 play,5,1,kuhej101,??,,4/P
 play,5,1,blueo102,??,,S7/L.1-2
 play,5,1,sewel101,??,,9/L89D
-com,"Stone: great running back-handed catch"
 play,5,1,crowg102,??,,43
 play,6,0,haywr101,??,,53/G56
-com,"Bluege: nice play"
 play,6,0,bridt101,??,,S9/G3L
 play,6,0,davih103,??,,3/G.1-2
 play,6,0,owenm102,??,,8/F
@@ -5885,7 +5871,6 @@ play,7,1,schuf101,??,,D7/G5L
 play,7,1,kuhej101,??,,13
 play,7,1,blueo102,??,,99/F
 play,8,0,doljf101,00,,D7/F7DW
-com,"Off LF bleacher screen; missed HR by 2'"
 play,8,0,rogeb102,??,,S9.2-H
 play,8,0,haywr101,??,,99/SH.1-2
 play,8,0,bridt101,??,,K
@@ -6292,8 +6277,8 @@ play,6,0,owenm102,??,,W
 play,6,0,gehrc101,??,,S.1-2
 play,6,0,stonj102,??,,S.2-H;1-2
 com,"ej,harrb106,M,mcgob901,Yelling at opposing pitcher"
-com,"$Tigers manager Harris ejected by HP umpire McGowan for"
-com,"continuing to yell at opposing pitcher"
+com,"$Tigers manager Bucky Harris ejected by HP umpire"
+com,"McGowan for continuing to yell at opposing pitcher"
 play,6,0,fox-p102,??,,S.2-H;1-2
 play,6,0,doljf101,??,,NP
 sub,thomt103,"Tommy Thomas",1,9,1
@@ -6781,7 +6766,7 @@ play,6,1,schuf101,??,,2/F
 play,6,1,kuhej101,??,,3/F
 play,7,0,dickb101,??,,43
 play,7,0,crosf103,??,,W
-play,7,0,vanar101,??,,S8.1-3(E8);B-1
+play,7,0,vanar101,??,,S8.1-3(E8)
 play,7,0,combe101,??,,43.3-H(UR);1-2
 play,7,0,sewej101,??,,43
 play,7,1,blueo102,??,,53
@@ -6798,7 +6783,6 @@ play,8,0,ruthb101,??,,NP
 sub,burkb102,"Bobby Burke",1,9,1
 play,8,0,ruthb101,??,,W
 play,8,0,gehrl101,??,,S5/BP.1-2
-com,"$Gehrig's sacrifice attempt went over Bluege's head for a hit."
 play,8,0,chapb102,??,,NP
 sub,thomt103,"Tommy Thomas",1,9,1
 play,8,0,chapb102,??,,FC1/SH.2-H(NR);1-H(NR);B-3(E1/TH)
@@ -6935,7 +6919,7 @@ play,5,1,myerb103,??,,5/FL
 play,5,1,manuh101,??,,13
 play,6,0,ruthb101,??,,D9
 play,6,0,gehrl101,??,,FC1/DP.2X3(156);BX2(63)
-com,"Ruth was trapped between 2nd & 3rd. Gehrig started"
+com,"$Ruth was trapped between 2nd & 3rd. Gehrig started"
 com,"for 2nd but then tried to return to 1st"
 play,6,0,chapb102,??,,63
 play,6,1,cronj101,??,,63
@@ -7102,8 +7086,8 @@ play,7,0,ferrr101,??,,99/SH.1-2
 play,7,0,hodaj101,??,,W
 play,7,0,jolls101,??,,S7.2-H;1-2
 play,7,0,seedb101,??,,99/F.2-3
-play,7,0,weilb101,??,,S.3-3;1-2
-com,"$Batted ball hit umpire; dead ball"
+play,7,0,weilb101,??,,S/UINT.3-3;1-2
+com,"$Groundball struck 1B umpire McGowan"
 play,7,0,warsr101,??,,7/F
 play,7,1,goslg101,??,,K
 play,7,1,cronj101,??,,99
@@ -7486,7 +7470,7 @@ play,1,1,manuh101,??,,CS2(26)
 play,1,1,manuh101,??,,W
 play,1,1,cronj101,??,,4
 play,1,1,harrd101,??,,3
-play,2,0,foxxj101,??,,HR
+play,2,0,foxxj101,??,,HR/7
 play,2,0,colee102,??,,S
 play,2,0,johnb102,??,,W.1-2
 play,2,0,higgm101,??,,T.2-H;1-H
@@ -7550,7 +7534,7 @@ play,7,0,colee102,??,,NP
 sub,russj103,"Jack Russell",1,9,1
 play,7,0,colee102,??,,31
 play,7,0,johnb102,??,,8
-play,7,0,higgm101,??,,HR
+play,7,0,higgm101,??,,HR/7
 play,7,0,willd107,??,,7
 play,7,1,harrd101,??,,53
 play,7,1,schuf101,??,,43
@@ -7982,7 +7966,7 @@ play,8,1,schuf101,??,,D7
 play,8,1,kuhej101,??,,W
 play,8,1,blueo102,??,,7/F
 play,8,1,sewel101,??,,5(2)/FO
-play,9,0,kresr101,??,,S/1/G
+play,9,0,kresr101,??,,S1/G
 play,9,0,hayej101,??,,NP
 sub,webbe101,"Earl Webb",0,7,11
 play,9,0,webbe101,??,,64(1)/FO
@@ -8089,7 +8073,6 @@ play,6,1,goslg101,??,,S8/8S
 play,6,1,manuh101,??,,K
 play,7,0,appll101,??,,W
 play,7,0,kresr101,??,,14(1)3/GDP
-com,"Weaver deflected it to Myer"
 play,7,0,hayej101,??,,13
 play,7,1,cronj101,??,,53
 play,7,1,schuf101,??,,7/F
@@ -8175,7 +8158,6 @@ start,kuhej101,"Joe Kuhel",1,6,3
 start,blueo102,"Ossie Bluege",1,7,5
 start,sewel101,"Luke Sewell",1,8,2
 start,crowg102,"General Crowder",1,9,1
-com,"Attendance figure of 9,000 included Ladies' Day guests."
 play,1,0,swane101,??,,3/FL
 play,1,0,haasm101,??,,T/L89XD
 play,1,0,dykej101,??,,8/F.3-H
@@ -8362,13 +8344,14 @@ play,4,0,kresr101,??,,4(1)3/GDP
 play,4,1,cronj101,??,,W
 play,4,1,schuf101,??,,SB2
 play,4,1,schuf101,??,,8.2-3
-play,4,1,kuhej101,??,,FC3.3-H;B-3
-com,"$Cronin was caught in a rundown and scored when nobody covered"
-com,"home and Cronin beat Dykes to the plate."
+play,4,1,kuhej101,??,,FC3/THH.3-H;B-3
+com,"$Cronin was caught in a rundown and scored when home plate"
+com,"was left uncovered (Cronin out-raced Dykes to the plate)."
 play,4,1,blueo102,??,,NP
 sub,wyatw101,"Whit Wyatt",0,9,1
-com,"$Durham was removed from the game for failing to cover home"
-com,"in the rundown on Kuhel's ground ball which allowed Cronin to score"
+com,"$Durham was removed from the game for failing to cover"
+com,"home in the rundown on Kuhel's groundball allowing Cronin"
+com,"to score"
 play,4,1,blueo102,??,,FC5.3XH(52516);B-2
 play,4,1,sewel101,??,,W
 play,4,1,white102,??,,K
@@ -8525,11 +8508,11 @@ play,2,1,myerb103,??,,163
 play,2,1,goslg101,??,,13
 play,2,1,manuh101,??,,W
 play,2,1,cronj101,??,,64(1)/FO
-play,3,0,spenr101,??,,S/8S
+play,3,0,spenr101,??,,S8/8S
 play,3,0,hildo101,??,,3/P
 play,3,0,portd101,??,,D/89.1-3
 play,3,0,knicb101,??,,K
-play,3,0,avere101,??,,T/89.2-H;3-H;BXH(862)
+play,3,0,avere101,??,,T8/89.2-H;3-H;BXH(862)
 play,3,1,schuf101,??,,S8
 play,3,1,kuhej101,??,,9
 play,3,1,blueo102,??,,9(B)3(1)/DP
@@ -8712,7 +8695,7 @@ play,8,0,avere101,??,,NP
 sub,cissb101,"Bill Cissell",0,2,12
 play,8,0,avere101,??,,3/G.1-2
 play,8,0,trosh101,??,,W
-play,8,0,haleo101,??,,S/9S.1-2;2-3
+play,8,0,haleo101,??,,S9/9S.1-2;2-3
 play,8,0,ferrw101,??,,8
 play,8,1,goslg101,??,,NP
 sub,cissb101,"Bill Cissell",0,2,6
@@ -9269,7 +9252,7 @@ play,8,0,burnj105,??,,8/F.2-3
 play,8,0,melis101,??,,W
 play,8,0,gullt101,??,,T7.3-H;1-H
 play,8,0,hemsr101,??,,K
-play,8,1,manuh101,??,,S/5/BG
+play,8,1,manuh101,??,,S5/BG
 play,8,1,cronj101,??,,54(1)/FO
 play,8,1,harrd101,??,,64(1)3/GDP
 play,9,0,grays102,??,,8/F
@@ -9364,17 +9347,17 @@ play,3,0,schaa103,??,,5/P
 play,3,1,myerb103,??,,2/FL
 play,3,1,goslg101,??,,6/P
 play,3,1,manuh101,??,,43
-play,4,0,wests101,??,,S/1
+play,4,0,wests101,??,,S8
 play,4,0,reync102,??,,D/78.1-3
 play,4,0,campb102,??,,43.3-H;2-3
 play,4,0,burnj105,??,,2/FL
 play,4,0,melis101,??,,7/F
 play,4,1,cronj101,??,,W
-play,4,1,schuf101,??,,S/3/BG.1-2
+play,4,1,schuf101,??,,S3/BG.1-2
 play,4,1,kuhej101,??,,54/SH.2-3;1-2
 play,4,1,blueo102,??,,FC5.3XH(52);2-3
 play,4,1,sewel101,??,,53
-play,5,0,gullt101,??,,S/1
+play,5,0,gullt101,??,,S8
 play,5,0,sheam102,??,,PO1(23)
 play,5,0,sheam102,??,,S8
 play,5,0,coffd101,??,,K
@@ -9388,7 +9371,7 @@ play,5,1,manuh101,??,,7/F
 play,6,0,reync102,??,,63
 play,6,0,campb102,??,,S8
 play,6,0,burnj105,??,,S9.1-3
-play,6,0,melis101,??,,S/7.3-H;1X3(85);B-2(TH)
+play,6,0,melis101,??,,S7.3-H;1X3(85);B-2(TH)
 play,6,0,gullt101,??,,W
 play,6,0,sheam102,??,,64(1)/FO
 play,6,1,cronj101,??,,9/F
@@ -9419,12 +9402,11 @@ play,8,1,manuh101,??,,53
 play,8,1,cronj101,??,,8/F
 play,8,1,schuf101,??,,W
 play,8,1,kuhej101,??,,4/P
-play,9,0,schaa103,??,,S/5/BG
+play,9,0,schaa103,??,,S5/BG
 play,9,0,wests101,??,,8/F
 play,9,0,reync102,??,,9/F
 play,9,0,campb102,??,,W.1-2
 play,9,0,burnj105,??,,43
-com,"pbp account ends here, rest deduced"
 play,9,1,bokeb101,??,,S8
 play,9,1,sewel101,??,,4/P
 play,9,1,thomt103,??,,NP
@@ -9530,13 +9512,13 @@ sub,gullt101,"Ted Gullic",0,7,3
 play,4,1,schuf101,??,,63
 play,4,1,kuhej101,??,,S1/BG
 play,4,1,bokeb101,??,,W.1-2
-play,4,1,sewel101,??,,FC6.2-H(NR);1-2(E6/TH)
+play,4,1,sewel101,??,,FC6.2-H(NR)(UR);1-2(E6/TH2)
 play,4,1,crowg102,??,,7/F
 play,4,1,myerb103,??,,W.2-3;1-2
 play,4,1,manuh101,??,,NP
 sub,braxg101,"Garland Braxton",0,9,1
-play,4,1,manuh101,??,,S9.3-H;2-H;1-2
-play,4,1,cronj101,??,,S8.2-H;1-2
+play,4,1,manuh101,??,,S9.3-H(UR);2-H(UR);1-2
+play,4,1,cronj101,??,,S8.2-H(UR);1-2
 play,4,1,harrd101,??,,8/F
 play,5,0,storl101,??,,K23
 play,5,0,melis101,??,,43
@@ -9581,7 +9563,7 @@ play,9,0,storl101,??,,4/P
 play,9,0,melis101,??,,53
 play,9,0,gullt101,??,,7/F
 data,er,welle101,5
-data,er,stilr103,6
+data,er,stilr103,2
 data,er,braxg101,0
 data,er,mcdoh101,0
 data,er,crowg102,5
@@ -9636,7 +9618,7 @@ start,kuhej101,"Joe Kuhel",1,6,3
 start,bokeb101,"Bob Boken",1,7,5
 start,sewel101,"Luke Sewell",1,8,2
 start,stewl101,"Lefty Stewart",1,9,1
-play,1,0,schaa103,??,,S/G1
+play,1,0,schaa103,??,,S1/G1
 play,1,0,wests101,??,,53/SH.1-2
 play,1,0,reync102,??,,4(B)6(2)/LDP
 play,1,1,myerb103,??,,5/FL
@@ -9896,11 +9878,11 @@ start,travc101,"Cecil Travis",1,7,5
 start,boltc101,"Cliff Bolton",1,8,2
 start,crowg102,"General Crowder",1,9,1
 play,1,0,bishm102,??,,S
-play,1,0,cramd102,??,,S.1-3#
-play,1,0,cochm101,??,,PO1(E2).1-2#
-play,1,0,cochm101,??,,D.3-H;2-H#
-play,1,0,foxxj101,??,,63.2-3#
-play,1,0,mcnae101,??,,7.3-H#
+play,1,0,cramd102,??,,S.1-2
+play,1,0,cochm101,??,,PO2(E2).2-3;1-2
+play,1,0,cochm101,??,,D7.3-H;2-H
+play,1,0,foxxj101,??,,63.2-3
+play,1,0,mcnae101,??,,7.3-H
 play,1,0,johnb102,??,,W
 play,1,0,higgm101,??,,SB2
 play,1,0,higgm101,??,,K

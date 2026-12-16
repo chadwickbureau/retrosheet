@@ -5323,9 +5323,9 @@ info,umphome,froeb901
 info,ump1b,kiblj901
 info,ump2b,harrl901
 info,ump3b,tatat901
-info,scorer,"HOU, CIN"
+info,scorer,"HOU, CIN, Wigley from audio"
 info,translator,"Clem Comly"
-info,inputter,"David W. Smith"
+info,inputter,"David W. Smith, Wigley from audio"
 info,inputtime,1996/07/02 3:48PM
 info,howscored,park
 info,pitches,none
@@ -5359,17 +5359,17 @@ start,cabee001,"Enos Cabell",1,6,5
 start,ashba001,"Alan Ashby",1,7,2
 start,reync001,"Craig Reynolds",1,8,6
 start,niekj001,"Joe Niekro",1,9,1
-play,1,0,colld001,??,,63
-play,1,0,kennj101,??,,S7
-play,1,0,grifk001,??,,K
-play,1,0,dried001,??,,D7/F8S.1-H
-play,1,0,knigr001,??,,S8/F8S.2-H
-play,1,0,fostg001,??,,WP.1-2
-play,1,0,fostg001,??,,W
-play,1,0,bencj101,??,,S7.2-H;1-2
-play,1,0,concd001,??,,S6/G6.2-3;1-2
-play,1,0,pastf001,??,,S1/G1.3-H;2-3;1-2
-play,1,0,colld001,??,,1/L
+play,1,0,colld001,31,BBBCX,63/G6M
+play,1,0,kennj101,11,BFX,S7/L7S
+play,1,0,grifk001,12,CFBS,K
+play,1,0,dried001,20,1B1BX,D87/F8S.1-H
+play,1,0,knigr001,01,FX,S8/F8S.2-H
+play,1,0,fostg001,11,CBB,WP.1-2
+play,1,0,fostg001,31,CBB.BB,W
+play,1,0,bencj101,01,SX,S7/L7S.2-H;1-2
+play,1,0,concd001,22,BBCFX,S6/G6M.2-3;1-2
+play,1,0,pastf001,00,X,S1/G1.3-H;2-3;1-2
+play,1,0,colld001,11,FBX,1/L1
 play,1,1,puhlt001,??,,S4
 play,1,1,walld001,??,,S9.1-3
 play,1,1,morgj001,??,,8/SF/F8XD.3-H
@@ -5440,13 +5440,13 @@ sub,humet001,"Tom Hume",0,9,1
 play,8,1,morgj001,??,,6/P
 play,8,1,cruzj001,??,,T8/F8XD.2-H;1-H
 play,8,1,cedec001,??,,43
-play,9,0,kennj101,??,,NP
+play,9,0,kennj101,00,,NP
 sub,sambj001,"Joe Sambito",1,3,1
-play,9,0,kennj101,??,,NP
+play,9,0,kennj101,00,.,NP
 sub,landr001,"Rafael Landestoy",1,9,4
-play,9,0,kennj101,??,,43
-play,9,0,grifk001,??,,K
-play,9,0,dried001,??,,3/G
+play,9,0,kennj101,12,..BFFX,43/G4
+play,9,0,grifk001,12,CCBS,K
+play,9,0,dried001,11,BCX,3/G3
 data,er,pastf001,5
 data,er,humet001,0
 data,er,niekj001,4
@@ -5639,12 +5639,12 @@ info,umphome,harrl901
 info,ump1b,tatat901
 info,ump2b,froeb901
 info,ump3b,kiblj901
-info,scorer,"HOU, CIN"
+info,scorer,"HOU, CIN, Wigley from audio"
 info,translator,"Clem Comly"
-info,inputter,"David W. Smith"
+info,inputter,"David W. Smith, Wigley from audio"
 info,inputtime,1996/07/02 4:06PM
 info,howscored,park
-info,pitches,none
+info,pitches,pitches
 info,temp,76
 info,winddir,unknown
 info,windspeed,0
@@ -5675,13 +5675,13 @@ start,howea001,"Art Howe",1,6,3
 start,pujol001,"Luis Pujols",1,7,2
 start,reync001,"Craig Reynolds",1,8,6
 start,ryann001,"Nolan Ryan",1,9,1
-play,1,0,colld001,??,,W
-play,1,0,concd001,??,,T9.1-H
-play,1,0,grifk001,??,,W
-play,1,0,dried001,??,,SB2
-play,1,0,dried001,??,,7/SF.3-H
-play,1,0,knigr001,??,,53
-play,1,0,geroc101,??,,7
+play,1,0,colld001,32,BBBCFB,W
+play,1,0,concd001,01,11CX,T9/F89XD.1-H
+play,1,0,grifk001,32,BSBBF*B,W
+play,1,0,dried001,??,X,7/SF.3-H
+play,1,0,knigr001,00,1K,SB2
+play,1,0,knigr001,01,1K.X,53/G5
+play,1,0,geroc101,01,FX,7/F78D
 play,1,1,landr001,??,,43
 play,1,1,puhlt001,??,,S9
 play,1,1,cruzj001,??,,BK.1-2
@@ -5720,14 +5720,14 @@ play,5,0,kennj101,??,,S8
 play,5,0,nolaj001,??,,S9.1-2
 play,5,0,sotom001,??,,35(2)/FO/BG.1-2
 play,5,0,colld001,??,,W.2-3;1-2
-play,5,0,concd001,??,,S9.3-H;2-3;1-2
-play,5,0,grifk001,??,,46(1)/FO.3-H;2-3
-play,5,0,dried001,??,,S6.3-H;1-2
-play,5,0,knigr001,??,,NP
+play,5,0,concd001,10,BX,S9/L89S.3-H;2-3;1-2
+play,5,0,grifk001,12,FBFX,46(1)/FO/G4.3-H;2-3
+play,5,0,dried001,00,X,S6/G6M.3-H;1-2
+play,5,0,knigr001,00,,NP
 sub,anduj001,"Joaquin Andujar",1,9,1
 com,"ej,virdb101,M,harrl901,Balls and strikes"
-com,"Astros Manager Bill Virdon ejected by HP umpire Lanny Harris"
-play,5,0,knigr001,??,,S8.2-H;1-2
+com,"$Astros Manager Bill Virdon ejected by HP umpire Lanny Harris"
+play,5,0,knigr001,31,BFBBX,S8/L6D.2-H;1-2
 play,5,0,geroc101,??,,K
 play,5,1,cedec001,??,,K
 play,5,1,cabee001,??,,K
@@ -5736,7 +5736,7 @@ play,6,0,kennj101,??,,S7
 play,6,0,nolaj001,??,,W.1-2
 play,6,0,sotom001,??,,14/SH.2-3;1-2
 play,6,0,colld001,??,,W
-play,6,0,concd001,??,,S8.3-H;2-H;1-2
+play,6,0,concd001,32,,S8.3-H;2-H;1-2
 play,6,0,grifk001,??,,NP
 sub,niemr001,"Randy Niemann",1,9,1
 play,6,0,grifk001,??,,POCS3(1561)
@@ -5787,25 +5787,25 @@ play,8,1,cabee001,??,,W
 play,8,1,howea001,??,,S8.2-H;1-2
 play,8,1,ashba001,??,,K
 play,8,1,reync001,??,,8
-play,9,0,dried001,??,,D9
-play,9,0,knigr001,??,,7
-play,9,0,geroc101,??,,S7.2-3
-play,9,0,kennj101,??,,NP
+play,9,0,dried001,00,X,D9/L9LD
+play,9,0,knigr001,11,CBX,7/F7D
+play,9,0,geroc101,21,BFBX,S7/G5.2-3
+play,9,0,kennj101,00,,NP
 sub,fostg001,"George Foster",0,7,11
-play,9,0,fostg001,??,,WP.3-H;1-2
-play,9,0,fostg001,??,,WP.2-3
-play,9,0,fostg001,??,,K
-play,9,0,nolaj001,??,,W
-play,9,0,humet001,??,,NP
+play,9,0,fostg001,00,B,WP.3-H;1-2
+play,9,0,fostg001,22,B.BCFB,WP.2-3
+play,9,0,fostg001,32,B.BCFB.FS,K
+play,9,0,nolaj001,30,BBBB,W
+play,9,0,humet001,00,,NP
 sub,oestr001,"Ron Oester",0,8,12
-play,9,0,humet001,??,,NP
+play,9,0,humet001,00,.,NP
 sub,spilh001,"Harry Spilman",0,9,11
-play,9,0,spilh001,??,,NP
+play,9,0,spilh001,00,..,NP
 sub,sambj001,"Joe Sambito",1,1,1
-play,9,0,spilh001,??,,NP
+play,9,0,spilh001,00,...,NP
 sub,bencj101,"Johnny Bench",0,9,11
-play,9,0,bencj101,32,FBBFFBFB,W.1-2
-play,9,0,colld001,21,BKBX,6/P6
+play,9,0,bencj101,32,....FBB11SFBFB,W.1-2
+play,9,0,colld001,21,BFBX,6/P6D
 data,er,leibc001,5
 data,er,sotom001,5
 data,er,humet001,2
@@ -12159,7 +12159,7 @@ sub,bergd001,"Dave Bergman",1,6,3
 play,8,0,colld001,??,,8
 play,8,0,grifk001,??,,8
 play,8,0,concd001,??,,D9
-play,8,0,fostg001,01,FB,WP.2-3
+play,8,0,fostg001,01,,WP.2-3
 play,8,0,fostg001,11,,NP
 sub,smitd001,"Dave Smith",1,9,1
 play,8,0,fostg001,32,,K

@@ -80,9 +80,9 @@ sub,wortr102,"Red Worthington",1,5,9
 play,3,0,jeffi101,??,,99
 play,3,0,chiol101,??,,99
 play,3,0,hanss101,??,,W
+com,"$Brandt left game with injured shoulder"
 play,3,0,bartd101,??,,NP
 sub,smitb110,"Bob Smith",1,9,1
-com,"$Brandt sprained shoulder muscle"
 play,3,0,bartd101,??,,99
 play,3,1,whitp103,??,,T
 play,3,1,spoha101,??,,99
@@ -376,7 +376,7 @@ play,6,0,camid102,??,,PO1(99)
 play,6,1,urbab101,??,,D78
 play,6,1,mcmam101,??,,E1/BG.2-3
 play,6,1,thomt105,??,,99(1)/FO.3-H
-play,6,1,bergw101,??,,HR/7.1-H
+play,6,1,bergw101,??,,HR/7.1-H(UR)
 play,6,1,moorr103,??,,W
 play,6,1,lee-h101,??,,6(1)3/GDP
 play,7,0,camid102,??,,W
@@ -405,7 +405,7 @@ play,9,0,todda101,??,,S.3-H
 play,9,0,waltb102,??,,NP
 sub,frinf101,"F Frink",0,6,12
 play,9,0,waltb102,??,,99
-data,er,holle101,6
+data,er,holle101,5
 data,er,grabr101,0
 data,er,rhemf101,3
 id,BSN193407012
@@ -1250,9 +1250,9 @@ play,7,1,hacks101,??,,99
 play,7,1,hermb101,??,,99
 play,7,1,kleic101,??,,S
 play,7,1,hermb102,??,,D7.1-H;BX3(765)
+com,"$Klein injured running bases"
 play,8,0,moore101,??,,NP
 sub,stait101,"Tuck Stainback",1,3,7
-com,"$Klein hurt leg running basese in previous inning"
 play,8,0,moore101,??,,NP
 sub,higha101,"Andy High",0,9,11
 play,8,0,higha101,??,,W
@@ -1352,7 +1352,7 @@ play,4,0,vauga101,??,,99
 play,4,0,trayp101,??,,99
 play,4,1,cavap101,??,,99
 play,4,1,stait101,??,,99
-play,4,1,hartg103,??,,HR
+play,4,1,hartg103,??,,HR/9
 play,4,1,jurgb101,??,,99
 play,5,0,suhrg101,??,,K
 play,5,0,thevt101,??,,99
@@ -1884,7 +1884,8 @@ start,wilsj105,"Jimmie Wilson",1,6,2
 start,jeffi101,"Irv Jeffries",1,7,4
 start,hopkm102,"Marty Hopkins",1,8,5
 start,moorc101,"Cy Moore",1,9,1
-com,"$First Sunday National League ever in Philadelphia"
+com,"$First Sunday National League game ever played"
+com,"in Philadelphia"
 play,1,0,freyl101,??,,W
 play,1,0,buchj101,??,,99
 play,1,0,tayld101,??,,64(1)3/GDP
@@ -2006,7 +2007,7 @@ play,9,1,jeffi101,??,,NP
 sub,chiol101,"Lou Chiozza",1,7,11
 play,9,1,chiol101,??,,99
 play,9,1,hopkm102,??,,NP
-sub,schuw101,"Wes Schulmerich",1,8,11 
+sub,schuw101,"Wes Schulmerich",1,8,11
 play,9,1,schuw101,??,,99
 play,9,1,pearf101,??,,NP
 sub,hendh101,"Harry Hendricks",1,9,11
@@ -2300,9 +2301,6 @@ play,8,0,lavac101,??,,9.3-H
 play,8,0,thevt101,??,,S7.2XH(72)
 play,8,1,bartd101,??,,S7
 play,8,1,moorj104,??,,46(1)/FO
-com,"$Vaughan's throw to 1B trying for the DP hit Bartell in the "
-com,"head and knocked him unconscious, but he recovered and stayed"
-com,"in the game"
 play,8,1,allee101,??,,S.1-2
 play,8,1,hendh101,??,,S.2-3;1-2
 play,8,1,hursd101,??,,99(1)/FO.3-H;2-3
@@ -2397,7 +2395,7 @@ play,3,0,wanep101,??,,99
 play,3,1,darrg101,??,,K
 play,3,1,jeffi101,??,,99
 play,3,1,moorj104,??,,99
-com,"$10 minute delay due to rain"
+com,"$10 minute rain delay"
 play,4,0,lindf101,??,,S
 play,4,0,vauga101,??,,W.1-2
 play,4,0,suhrg101,??,,HP.2-3;1-2
@@ -2451,8 +2449,9 @@ play,7,1,moorc101,??,,K
 play,7,1,jeffi101,??,,S
 play,7,1,moorj104,??,,HR/9.1-H
 play,7,1,allee101,??,,99
-com,"$Heavy rain in top of 8th ends the game after Pirates get"
-com,"three hits and a run that are washed out"
+com,"$Game called due to rain in top of 8th (Pirates"
+com,"scored a run in top of 8th that was wiped out when"
+com,"game reverted to end of 7th)"
 data,er,birkr101,4
 data,er,darrg101,5
 data,er,hanss101,3
@@ -2745,8 +2744,9 @@ play,7,0,brane101,??,,K
 play,7,1,davik101,??,,S
 play,7,1,waltb102,??,,HP.1-2
 play,7,1,wilsj105,??,,S.2-3;1-2
-play,7,1,johns101,??,,OA.3XH(99)
-com,"$Pickoff attempt at 1st, runner tried to score from 3rd"
+play,7,1,johns101,??,,OA.3XH(132)
+com,"$Runner out trying to score from 3rd on attempted"
+com,"pickoff at 1st base"
 play,7,1,johns101,??,,99
 play,7,1,bartd101,??,,99
 play,8,0,urbab101,??,,S
@@ -2768,7 +2768,7 @@ sub,higha101,"Andy High",1,4,11
 play,8,1,higha101,??,,S8.2-H;1-2
 play,8,1,camid102,??,,HR/9.2-H;1-H
 play,8,1,davik101,??,,HR
-play,8,1,waltb102,??,,K
+play,8,1,waltb102,??,,K23#
 play,8,1,wilsj105,??,,99
 play,8,1,collp102,??,,99
 play,9,0,smitb110,??,,NP
@@ -2891,7 +2891,7 @@ play,5,0,whitp103,??,,D
 play,5,0,spoha101,??,,99
 play,5,0,mangl101,??,,E5.2-3
 play,5,0,urbab101,??,,99
-play,5,0,mcmam101,??,,S.3-H;1-2
+play,5,0,mcmam101,??,,S.3-H(UR);1-2
 play,5,0,thomt105,??,,99
 play,5,1,allee101,??,,D
 play,5,1,moorj104,??,,S.2-3
@@ -2931,7 +2931,7 @@ play,7,0,whitp103,??,,E5.1-2
 play,7,0,spoha101,??,,99
 play,7,1,davik101,??,,D
 play,7,1,waltb102,??,,D.2-H
-play,7,1,todda101,??,,E7.2-H(NR)
+play,7,1,todda101,??,,E7.2-H(NR)(UR)
 play,7,1,davic103,??,,99
 play,7,1,bartd101,??,,99
 play,7,1,chiol101,??,,NP
@@ -2966,10 +2966,10 @@ play,9,1,allee101,??,,S.3-H;2-H
 play,9,1,moorj104,??,,7/F
 data,er,browb106,4
 data,er,mangl101,4
-data,er,rhemf101,2
+data,er,rhemf101,1
 data,er,betth101,3
 data,er,holle101,5
-data,er,grabr101,3
+data,er,grabr101,2
 data,er,hanss101,5
 data,er,davic103,3
 id,PHI193407220
@@ -3124,9 +3124,9 @@ play,11,0,rootc101,??,,99/SH.1-2
 play,11,0,hermb101,??,,PO2(E1).2-3
 play,11,0,hermb101,??,,W
 play,11,0,englw101,??,,99
-com,"ej,corrr101,C,klemb901,Arguing balls and strikes"
-com,"$Chicago coach Corriden ejected by HP umpire Klem for"
-com,"arguing balls and strikes"
+com,"ej,corrr101,C,klemb901,Balls and strikes"
+com,"$Chicago coach Red Corriden ejected by HP umpire Klem"
+com,"for arguing balls and strikes"
 play,11,1,davik101,??,,S
 play,11,1,haslm101,??,,3(B)4(1)/BP/DP
 play,11,1,todda101,??,,99
@@ -3367,7 +3367,7 @@ play,4,0,frenl101,??,,99/SH.2-3;1-2
 play,4,0,wanel101,??,,PO2(99)
 play,4,1,moorj104,??,,99
 play,4,1,allee101,??,,T7/F7DW
-com,"Lindstrom crashed into wall"
+com,"$LFer Lindstrom injured crashing into wall"
 play,4,1,camid102,??,,NP
 sub,jensw102,"Woody Jensen",0,2,7
 play,4,1,camid102,??,,K
@@ -3830,7 +3830,7 @@ play,7,1,wilsj105,??,,99
 play,7,1,hanss101,??,,NP
 sub,higha101,"Andy High",1,8,11
 play,7,1,higha101,??,,99
-com,"$Game called for darkness"
+com,"$Game called on account of darkness"
 data,er,rhemf101,4
 data,er,smitb110,0
 data,er,waltb102,1
@@ -4472,9 +4472,10 @@ play,1,0,urbab101,??,,S7
 play,1,0,malll101,??,,S8.1-3;B-2(E8/TH)
 play,1,0,jordb101,??,,FC1/TH3.3-H(RBI);2-2;B-1
 com,"ej,frenl101,P,quige901,Catch/trap call"
-com,"$Pirates pitcher French ejected by HP umpire Quigley for arguing that"
-com,"he caught Jordan's liner and doubled-off Urbanski at 3rd; umpire"
-com,"ruled that French trapped liner and allowed Urbanski's run to count"
+com,"$Pirates pitcher French ejected by HP umpire Quigley"
+com,"for arguing he caught Jordan's liner and doubled-off"
+com,"Urbanski at 3rd (umpire ruled that French trapped liner"
+com,"and allowed Urbanski's run to count)"
 play,1,0,bergw101,??,,NP
 sub,birkr101,"Ralph Birkofer",1,9,1
 play,1,0,bergw101,??,,64(1)3/GDP.2-3
@@ -4630,8 +4631,8 @@ play,2,0,hartg103,??,,99
 play,2,0,stait101,??,,S5.1-2
 play,2,0,jurgb101,??,,K
 play,2,0,weavj101,??,,HP.2-3;1-2
-com,"$Ball bounces off Weaver and hits Padden's throwing hand;"
-com,"Padden left game"
+com,"$Hit by pitch deflected off batter Weaver and injured"
+com,"catcher's Padden's throwing hand"
 play,2,0,hacks101,??,,NP
 sub,grace101,"Earl Grace",1,8,2
 play,2,0,hacks101,??,,W.3-H;2-3;1-2
@@ -4672,8 +4673,7 @@ play,6,0,hacks101,??,,3/FL
 play,6,0,hermb101,??,,9
 play,6,1,jensw102,??,,99
 play,6,1,wanep101,??,,W
-play,6,1,vauga101,??,,CS2(26)
-com,"Need an out on the bases, so guessing a CS here"
+play,6,1,vauga101,??,,CS2(26)#
 play,6,1,vauga101,??,,99
 play,7,0,cuylk101,??,,K
 play,7,0,kleic101,??,,HR/9
@@ -4803,7 +4803,7 @@ play,5,1,rothj101,??,,SB2
 play,5,1,rothj101,??,,99
 play,6,0,lindf101,??,,NP
 sub,frisf101,"Frankie Frisch",1,2,5
-com,"$Martin strained back"
+com,"$Martin left game with injured back"
 play,6,0,lindf101,??,,99
 play,6,0,vauga101,??,,S9
 play,6,0,suhrg101,??,,99
@@ -4918,7 +4918,7 @@ play,1,1,delab102,??,,99
 play,2,0,lavac101,??,,W
 play,2,0,paddt101,20,,NP
 sub,walkb101,"Bill Walker",1,9,1
-com,"sub with 2-0 count"
+com,"$Walker entered game with 2-0 count"
 play,2,0,paddt101,??,,W.1-2
 play,2,0,hoytw101,??,,99/SH.2-3;1-2
 play,2,0,wanel101,??,,8/L.3-H

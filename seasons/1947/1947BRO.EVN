@@ -818,8 +818,10 @@ play,2,0,mizej101,32,BFBSFBB,W
 play,2,0,coopw102,01,CH,HP.1-2
 play,2,0,lafaj101,31,BBBCB,W.2-3;1-2
 play,2,0,thomb105,22,BCBSFFX,S8/G.3-H;2-3;1-2
-play,2,0,lohrj101,10,BX,8/NDP.3-H;2X3(254)
-com,"runner caught off base and run down; no DP"
+play,2,0,lohrj101,10,BX,8/F.3-H
+play,2,0,voisb101,22,BFSBS,OA.2X3(254);1-2
+com,"Voiselle missed bunt and Lafata trapped and rundown"
+com,"between 2nd and 3rd"
 play,2,0,voisb101,22,BFSBS,K
 play,2,1,walkd101,31,BBBCB,W
 play,2,1,hermg101,22,BCBSX,S.1-2
@@ -2402,7 +2404,7 @@ play,3,1,reisp101,30,BBBB,W
 play,3,1,walkd101,20,BBX,3/G
 play,4,0,schuh101,12,CBFX,S8/L
 play,4,0,handl101,00,X,46(1)/FO
-play,4,0,verbe101,01,FX,64E3.1X2(36)
+play,4,0,verbe101,01,FX,64E3.1X3(36)
 com,"$Pee Wee Reese threw to Stan Rojek who threw to Jackie Robinson;"
 com,"it looked like a double play but Robinson dropped the ball; umpire"
 com,"George Barr ruled that Rojek had not stepped on 2B; Robinson threw"
@@ -4573,7 +4575,7 @@ play,3,1,edwab101,00,X,E5/G
 play,3,1,jorgs101,02,SFS,K
 play,3,1,branr103,22,BBSCS,K
 play,3,1,stane101,31,CBBBB,W.1-2
-play,3,1,robij103,10,BS,CS3(E2)
+play,3,1,robij103,10,BS,PO2(E2).2-3
 play,3,1,robij103,22,BS.BFFX,13
 play,4,0,rignb101,11,BFX,53
 play,4,0,kerrb101,02,FCX,3/FL
@@ -4584,7 +4586,7 @@ play,4,1,walkd101,00,X,E1/TH1/SH.2-H(NR);1-3;BX1(93)
 com,"$Dixie Walker stumbled and did not touch 1B"
 play,4,1,reesp101,30,.IIII,IW
 play,4,1,edwab101,01,FX,HR/7.3-H;1-H
-play,4,1,jorgs101,11,FBX,4
+play,4,1,jorgs101,11,FBX,4/P
 play,4,1,branr103,32,CBBCBB,W
 play,4,1,stane101,32,CCFBBBB,W.1-2
 play,4,1,robij103,00,,NP
@@ -4620,23 +4622,23 @@ sub,ayerb101,"Bill Ayers",0,9,1
 play,6,1,furic101,32,.BBBCFB,W
 play,6,1,walkd101,00,B,WP.1-2
 play,6,1,walkd101,30,B.BBB,W
-play,6,1,reesp101,00,X,6
+play,6,1,reesp101,00,X,6/P
 play,6,1,edwab101,10,BB,WP.2-3;1-2
 play,6,1,edwab101,20,BB.X,8/DP.3-H;2X3(836)
 play,7,0,marsw101,01,.CX,9
 play,7,0,coopw102,00,X,S6
-play,7,0,gords101,22,BBCSX,4
+play,7,0,gords101,22,BBCSX,4/P
 play,7,0,lohrj101,22,BBCFC,K
 play,7,1,jorgs101,02,SFC,K
 play,7,1,branr103,00,X,7
-play,7,1,stane101,00,X,4
+play,7,1,stane101,00,X,4/P
 play,8,0,ayerb101,00,,NP
 sub,lafaj101,"Joe Lafata",0,9,11
 play,8,0,lafaj101,22,.CBFBFFS,K
 play,8,0,rignb101,32,BFFBBX,S9
 play,8,0,kerrb101,00,X,D7.1-3
 play,8,0,thomb105,22,.SBFBFS,K
-play,8,0,mizej101,32,BBBCCFX,5
+play,8,0,mizej101,32,BBBCCFX,5/P
 play,8,1,robij103,00,,NP
 sub,hansa101,"Andy Hansen",0,9,1
 play,8,1,robij103,31,.BFBBX,53
@@ -9118,7 +9120,7 @@ play,4,1,walkd101,22,BBCCX,D9
 play,4,1,reesp101,12,CBFX,S9.2-3
 play,4,1,jorgs101,00,,NP
 sub,dierc101,"Chuck Diering",0,6,9
-play,4,1,jorgs101,00,.X,3(B)2(3)/GDP
+play,4,1,jorgs101,00,.X,3/DP.3XH(32)
 play,5,0,marim101,00,,NP
 sub,dockg101,"George Dockins",1,9,1
 play,5,0,marim101,32,.CBBBCX,T8
@@ -9616,8 +9618,7 @@ play,4,1,edwab101,02,SFX,9/L
 play,4,1,walkd101,12,CBCX,16(1)3/GDP
 play,5,0,raffk101,32,SBBFBFS,K
 play,5,0,baumf101,11,BCX,S1
-play,5,0,tatut101,10,.B1,PO1(136)#
-com,"missing fielding credit"
+play,5,0,tatut101,10,.B1,PO1(143)
 play,5,0,tatut101,22,.B1..BCSX,4/L
 play,5,1,reesp101,32,BBBCCX,9
 play,5,1,mikse101,20,BBX,8/L
@@ -9658,8 +9659,9 @@ sub,caseh101,"Hugh Casey",1,9,1
 play,8,0,lamar101,00,.,NP
 sub,adamb103,"Bobby Adams",0,4,12
 play,8,0,lamar101,11,..LBX,14/SH.2-3;1-2
-play,8,0,mille104,01,CX,E5/TH.3-H(NR)(UR);2-3;BX2(59)#
-com,"missing assists"
+play,8,0,mille104,01,CX,E5/THH.3-H(NR)(UR);2-3;BX3(219)
+com,"Young was run back to 3rd and then Miller tagged out"
+com,"as he was trying to advance to 3rd"
 play,8,0,zienb101,00,.,NP
 sub,galaa101,"Augie Galan",0,8,11
 play,8,0,galaa101,30,..IIII,IW
@@ -10638,7 +10640,7 @@ play,7,1,edwab101,00,,NP
 sub,passc101,"Claude Passeau",0,9,1
 play,7,1,edwab101,02,.CSS,K
 play,7,1,mikse101,02,CSX,S8
-play,7,1,behrh101,01,M1,OA.1X2(24)
+play,7,1,behrh101,01,M1,PO1(23645)#
 play,7,1,behrh101,02,M1.CX,43
 play,8,0,waite101,01,CX,S7
 play,8,0,pafka101,21,BCBX,8/L
